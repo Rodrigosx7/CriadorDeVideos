@@ -1,0 +1,257 @@
+[
+ {
+  "palavra": "O",
+  "inicio": 0.42,
+  "fim": 0.46
+ },
+ {
+  "palavra": "gerador",
+  "inicio": 0.46,
+  "fim": 0.82
+ },
+ {
+  "palavra": "fica",
+  "inicio": 0.82,
+  "fim": 1.02
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 1.02,
+  "fim": 1.42
+ },
+ {
+  "palavra": "ao",
+  "inicio": 1.42,
+  "fim": 1.6
+ },
+ {
+  "palavra": "ar",
+  "inicio": 1.6,
+  "fim": 1.74
+ },
+ {
+  "palavra": "livre,",
+  "inicio": 1.74,
+  "fim": 2.06
+ },
+ {
+  "palavra": "longe",
+  "inicio": 2.38,
+  "fim": 2.62
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.62,
+  "fim": 2.78
+ },
+ {
+  "palavra": "portas,",
+  "inicio": 2.78,
+  "fim": 3.3
+ },
+ {
+  "palavra": "janelas",
+  "inicio": 3.5,
+  "fim": 3.92
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.92,
+  "fim": 4.2
+ },
+ {
+  "palavra": "entradas",
+  "inicio": 4.2,
+  "fim": 4.58
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.58,
+  "fim": 4.78
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 4.78,
+  "fim": 4.98
+ },
+ {
+  "palavra": "O",
+  "inicio": 5.62,
+  "fim": 5.655
+ },
+ {
+  "palavra": "escapamento",
+  "inicio": 5.655,
+  "fim": 6.14
+ },
+ {
+  "palavra": "solta",
+  "inicio": 6.14,
+  "fim": 6.52
+ },
+ {
+  "palavra": "monóxido",
+  "inicio": 6.52,
+  "fim": 7.12
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.12,
+  "fim": 7.24
+ },
+ {
+  "palavra": "carbono,",
+  "inicio": 7.24,
+  "fim": 7.8
+ },
+ {
+  "palavra": "um",
+  "inicio": 8.06,
+  "fim": 8.16
+ },
+ {
+  "palavra": "gás",
+  "inicio": 8.16,
+  "fim": 8.42
+ },
+ {
+  "palavra": "tóxico",
+  "inicio": 8.48,
+  "fim": 8.84
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.92,
+  "fim": 9.12
+ },
+ {
+  "palavra": "sem",
+  "inicio": 9.12,
+  "fim": 9.3
+ },
+ {
+  "palavra": "cheiro.",
+  "inicio": 9.3,
+  "fim": 9.66
+ },
+ {
+  "palavra": "Da",
+  "inicio": 10.4,
+  "fim": 10.48
+ },
+ {
+  "palavra": "gasolina",
+  "inicio": 10.48,
+  "fim": 10.96
+ },
+ {
+  "palavra": "até",
+  "inicio": 10.96,
+  "fim": 11.22
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.22,
+  "fim": 11.3
+ },
+ {
+  "palavra": "luz,",
+  "inicio": 11.3,
+  "fim": 11.62
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.92,
+  "fim": 11.96
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 11.96,
+  "fim": 12.14
+ },
+ {
+  "palavra": "é",
+  "inicio": 12.14,
+  "fim": 12.38
+ },
+ {
+  "palavra": "esse.",
+  "inicio": 12.38,
+  "fim": 12.7
+ },
+ {
+  "palavra": "A",
+  "inicio": 13.34,
+  "fim": 13.42
+ },
+ {
+  "palavra": "combustão",
+  "inicio": 13.42,
+  "fim": 13.86
+ },
+ {
+  "palavra": "move",
+  "inicio": 13.86,
+  "fim": 14.12
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.12,
+  "fim": 14.22
+ },
+ {
+  "palavra": "pistão,",
+  "inicio": 14.22,
+  "fim": 14.76
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.02,
+  "fim": 15.06
+ },
+ {
+  "palavra": "eixo",
+  "inicio": 15.06,
+  "fim": 15.26
+ },
+ {
+  "palavra": "gira",
+  "inicio": 15.26,
+  "fim": 15.68
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.68,
+  "fim": 16.02
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.02,
+  "fim": 16.1
+ },
+ {
+  "palavra": "alternador",
+  "inicio": 16.1,
+  "fim": 16.62
+ },
+ {
+  "palavra": "entrega",
+  "inicio": 16.62,
+  "fim": 17.06
+ },
+ {
+  "palavra": "energia",
+  "inicio": 17.06,
+  "fim": 17.46
+ },
+ {
+  "palavra": "à",
+  "inicio": 17.46,
+  "fim": 17.64
+ },
+ {
+  "palavra": "tomada.",
+  "inicio": 17.64,
+  "fim": 18.06
+ }
+]

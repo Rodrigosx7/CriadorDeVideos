@@ -1,0 +1,27 @@
+build/
+__pycache__/
+*.pyc
+exportacoes/*.mp4
+episodios/*/build/
+.env
+ferramentas/.venv-voz/
+_arquivo-*/
+
+CONTA NAO ABRIR.txt
+.claude/settings.local.json
+ideias/referencias-audio/
+
+# videos e exportacoes (nao subir)
+exportacoes/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.blend
+*.blend1
+node_modules/
+.venv*/
+**/out/
+*.env
+.env.*

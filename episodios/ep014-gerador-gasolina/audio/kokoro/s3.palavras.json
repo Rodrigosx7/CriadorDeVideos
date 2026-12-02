@@ -1,0 +1,252 @@
+[
+ {
+  "palavra": "Olha",
+  "inicio": 0.48,
+  "fim": 0.66
+ },
+ {
+  "palavra": "os",
+  "inicio": 0.66,
+  "fim": 0.8
+ },
+ {
+  "palavra": "quatro",
+  "inicio": 0.82,
+  "fim": 0.98
+ },
+ {
+  "palavra": "tempos.",
+  "inicio": 0.98,
+  "fim": 1.36
+ },
+ {
+  "palavra": "O",
+  "inicio": 1.92,
+  "fim": 1.98
+ },
+ {
+  "palavra": "pistão",
+  "inicio": 1.98,
+  "fim": 2.3
+ },
+ {
+  "palavra": "desce",
+  "inicio": 2.3,
+  "fim": 2.76
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.76,
+  "fim": 2.86
+ },
+ {
+  "palavra": "puxa",
+  "inicio": 2.86,
+  "fim": 3.18
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.18,
+  "fim": 3.26
+ },
+ {
+  "palavra": "mistura.",
+  "inicio": 3.26,
+  "fim": 3.74
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 4.16,
+  "fim": 4.32
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 4.32,
+  "fim": 4.8
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.8,
+  "fim": 5.08
+ },
+ {
+  "palavra": "comprime",
+  "inicio": 5.08,
+  "fim": 5.46
+ },
+ {
+  "palavra": "tudo.",
+  "inicio": 5.46,
+  "fim": 5.78
+ },
+ {
+  "palavra": "Perto",
+  "inicio": 6.38,
+  "fim": 6.6
+ },
+ {
+  "palavra": "do",
+  "inicio": 6.64,
+  "fim": 6.76
+ },
+ {
+  "palavra": "topo,",
+  "inicio": 6.76,
+  "fim": 7.44
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.44,
+  "fim": 7.48
+ },
+ {
+  "palavra": "vela",
+  "inicio": 7.48,
+  "fim": 7.74
+ },
+ {
+  "palavra": "solta",
+  "inicio": 7.74,
+  "fim": 8.06
+ },
+ {
+  "palavra": "uma",
+  "inicio": 8.06,
+  "fim": 8.18
+ },
+ {
+  "palavra": "faísca.",
+  "inicio": 8.18,
+  "fim": 8.62
+ },
+ {
+  "palavra": "Os",
+  "inicio": 9.3,
+  "fim": 9.42
+ },
+ {
+  "palavra": "gases",
+  "inicio": 9.42,
+  "fim": 9.7
+ },
+ {
+  "palavra": "se",
+  "inicio": 9.7,
+  "fim": 9.96
+ },
+ {
+  "palavra": "expandem",
+  "inicio": 9.96,
+  "fim": 10.48
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.48,
+  "fim": 10.78
+ },
+ {
+  "palavra": "empurram",
+  "inicio": 10.78,
+  "fim": 11.24
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.24,
+  "fim": 11.34
+ },
+ {
+  "palavra": "pistão",
+  "inicio": 11.34,
+  "fim": 11.66
+ },
+ {
+  "palavra": "pra",
+  "inicio": 11.66,
+  "fim": 11.78
+ },
+ {
+  "palavra": "baixo.",
+  "inicio": 11.78,
+  "fim": 12.14
+ },
+ {
+  "palavra": "A",
+  "inicio": 12.72,
+  "fim": 12.8
+ },
+ {
+  "palavra": "válvula",
+  "inicio": 12.8,
+  "fim": 13.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.16,
+  "fim": 13.3
+ },
+ {
+  "palavra": "escape",
+  "inicio": 13.3,
+  "fim": 13.54
+ },
+ {
+  "palavra": "abre",
+  "inicio": 13.54,
+  "fim": 13.96
+ },
+ {
+  "palavra": "e,",
+  "inicio": 13.96,
+  "fim": 14.38
+ },
+ {
+  "palavra": "na",
+  "inicio": 14.44,
+  "fim": 14.475
+ },
+ {
+  "palavra": "subida",
+  "inicio": 14.475,
+  "fim": 14.8
+ },
+ {
+  "palavra": "seguinte,",
+  "inicio": 14.8,
+  "fim": 15.34
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.66,
+  "fim": 15.695
+ },
+ {
+  "palavra": "pistão",
+  "inicio": 15.695,
+  "fim": 16.0
+ },
+ {
+  "palavra": "expulsa",
+  "inicio": 16.0,
+  "fim": 16.48
+ },
+ {
+  "palavra": "os",
+  "inicio": 16.48,
+  "fim": 16.6
+ },
+ {
+  "palavra": "gases",
+  "inicio": 16.6,
+  "fim": 16.92
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 16.92,
+  "fim": 17.18
+ },
+ {
+  "palavra": "escapamento.",
+  "inicio": 17.18,
+  "fim": 17.78
+ }
+]

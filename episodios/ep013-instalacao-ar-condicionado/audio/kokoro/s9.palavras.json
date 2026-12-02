@@ -1,0 +1,347 @@
+[
+ {
+  "palavra": "Só",
+  "inicio": 0.21,
+  "fim": 0.33
+ },
+ {
+  "palavra": "então",
+  "inicio": 0.33,
+  "fim": 0.75
+ },
+ {
+  "palavra": "ele",
+  "inicio": 0.75,
+  "fim": 1.03
+ },
+ {
+  "palavra": "abre",
+  "inicio": 1.03,
+  "fim": 1.29
+ },
+ {
+  "palavra": "as",
+  "inicio": 1.29,
+  "fim": 1.45
+ },
+ {
+  "palavra": "duas",
+  "inicio": 1.45,
+  "fim": 1.71
+ },
+ {
+  "palavra": "válvulas",
+  "inicio": 1.71,
+  "fim": 2.25
+ },
+ {
+  "palavra": "da",
+  "inicio": 2.25,
+  "fim": 2.41
+ },
+ {
+  "palavra": "unidade",
+  "inicio": 2.41,
+  "fim": 2.73
+ },
+ {
+  "palavra": "externa",
+  "inicio": 2.73,
+  "fim": 3.31
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.31,
+  "fim": 3.49
+ },
+ {
+  "palavra": "libera",
+  "inicio": 3.49,
+  "fim": 3.91
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.91,
+  "fim": 3.97
+ },
+ {
+  "palavra": "refrigerante",
+  "inicio": 3.97,
+  "fim": 4.51
+ },
+ {
+  "palavra": "que",
+  "inicio": 4.51,
+  "fim": 4.75
+ },
+ {
+  "palavra": "já",
+  "inicio": 4.75,
+  "fim": 4.97
+ },
+ {
+  "palavra": "veio",
+  "inicio": 4.97,
+  "fim": 5.21
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.21,
+  "fim": 5.35
+ },
+ {
+  "palavra": "fábrica.",
+  "inicio": 5.35,
+  "fim": 5.63
+ },
+ {
+  "palavra": "Confere",
+  "inicio": 6.17,
+  "fim": 6.55
+ },
+ {
+  "palavra": "se",
+  "inicio": 6.55,
+  "fim": 6.77
+ },
+ {
+  "palavra": "há",
+  "inicio": 6.77,
+  "fim": 6.87
+ },
+ {
+  "palavra": "fuga",
+  "inicio": 6.87,
+  "fim": 7.13
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.13,
+  "fim": 7.27
+ },
+ {
+  "palavra": "refrigerante",
+  "inicio": 7.27,
+  "fim": 7.93
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.93,
+  "fim": 8.19
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 8.35,
+  "fim": 8.59
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.59,
+  "fim": 8.67
+ },
+ {
+  "palavra": "isolamento",
+  "inicio": 8.67,
+  "fim": 9.11
+ },
+ {
+  "palavra": "das",
+  "inicio": 9.11,
+  "fim": 9.37
+ },
+ {
+  "palavra": "uniões.",
+  "inicio": 9.37,
+  "fim": 10.02
+ },
+ {
+  "palavra": "Liga",
+  "inicio": 10.27,
+  "fim": 10.49
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.49,
+  "fim": 10.65
+ },
+ {
+  "palavra": "ar",
+  "inicio": 10.65,
+  "fim": 10.87
+ },
+ {
+  "palavra": "e,",
+  "inicio": 10.87,
+  "fim": 10.97
+ },
+ {
+  "palavra": "depois",
+  "inicio": 11.39,
+  "fim": 11.43
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.43,
+  "fim": 11.55
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 11.55,
+  "fim": 11.77
+ },
+ {
+  "palavra": "minutos,",
+  "inicio": 11.77,
+  "fim": 12.32
+ },
+ {
+  "palavra": "mede",
+  "inicio": 12.47,
+  "fim": 12.87
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.87,
+  "fim": 12.87
+ },
+ {
+  "palavra": "temperatura",
+  "inicio": 12.87,
+  "fim": 13.37
+ },
+ {
+  "palavra": "na",
+  "inicio": 13.49,
+  "fim": 13.59
+ },
+ {
+  "palavra": "entrada",
+  "inicio": 13.59,
+  "fim": 13.93
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.93,
+  "fim": 14.29
+ },
+ {
+  "palavra": "na",
+  "inicio": 14.29,
+  "fim": 14.39
+ },
+ {
+  "palavra": "saída.",
+  "inicio": 14.39,
+  "fim": 14.73
+ },
+ {
+  "palavra": "Pronto.",
+  "inicio": 15.33,
+  "fim": 15.49
+ },
+ {
+  "palavra": "A",
+  "inicio": 15.91,
+  "fim": 16.05
+ },
+ {
+  "palavra": "parede",
+  "inicio": 16.09,
+  "fim": 16.37
+ },
+ {
+  "palavra": "vazia",
+  "inicio": 16.37,
+  "fim": 16.81
+ },
+ {
+  "palavra": "do",
+  "inicio": 16.81,
+  "fim": 16.89
+ },
+ {
+  "palavra": "começo",
+  "inicio": 16.89,
+  "fim": 17.25
+ },
+ {
+  "palavra": "agora",
+  "inicio": 17.25,
+  "fim": 17.85
+ },
+ {
+  "palavra": "tem",
+  "inicio": 17.85,
+  "fim": 18.17
+ },
+ {
+  "palavra": "um",
+  "inicio": 18.17,
+  "fim": 18.35
+ },
+ {
+  "palavra": "ar-condicionado",
+  "inicio": 18.35,
+  "fim": 19.17
+ },
+ {
+  "palavra": "funcionando.",
+  "inicio": 19.17,
+  "fim": 19.67
+ },
+ {
+  "palavra": "Qual",
+  "inicio": 20.41,
+  "fim": 20.51
+ },
+ {
+  "palavra": "aparelho",
+  "inicio": 20.51,
+  "fim": 20.95
+ },
+ {
+  "palavra": "você",
+  "inicio": 20.95,
+  "fim": 21.13
+ },
+ {
+  "palavra": "quer",
+  "inicio": 21.13,
+  "fim": 21.33
+ },
+ {
+  "palavra": "ver",
+  "inicio": 21.33,
+  "fim": 21.53
+ },
+ {
+  "palavra": "por",
+  "inicio": 21.53,
+  "fim": 21.73
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 21.73,
+  "fim": 22.07
+ },
+ {
+  "palavra": "no",
+  "inicio": 22.07,
+  "fim": 22.27
+ },
+ {
+  "palavra": "próximo?",
+  "inicio": 22.27,
+  "fim": 22.57
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 23.11,
+  "fim": 23.39
+ },
+ {
+  "palavra": "aí.",
+  "inicio": 23.39,
+  "fim": 23.65
+ }
+]

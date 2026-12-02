@@ -1,0 +1,188 @@
+{
+  "id": "ep015",
+  "slug": "arco-eletrico",
+  "titulo": "Como a eletricidade atravessa o ar?",
+  "titulo_destaque": "ar",
+  "variante": "Arco elétrico no dia a dia: faísca ao tirar o plugue (tomada NBR 14136), raio e solda com eletrodo revestido E6013",
+  "carrossel": true,
+  "estilo": "bonecos",
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "pausa_entre_segmentos": 0.22,
+  "cauda_final": 1.2,
+  "voz_planejada": {
+    "servico": "ElevenLabs",
+    "nome": "Mário - Excited, Constant and Cheerful",
+    "tag": "[excited]",
+    "modelo": "Eleven v3"
+  },
+  "voz": "importada:narracao.mp3",
+  "segmentos": [
+    {
+      "id": "s1",
+      "cena": "gancho",
+      "texto": "Se você já tirou um plugue da tomada e viu uma faisquinha azul, você viu a eletricidade atravessar o ar. Só que o ar é isolante. Então como ela passou?",
+      "etiqueta": "",
+      "duracao": 9.735,
+      "sfx": [
+        {
+          "tipo": "faisca",
+          "palavra": "faisquinha",
+          "db": -18,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "cena": "erro_rebobina",
+      "texto": "E se o ar conduzisse eletricidade? Todo fio ia vazar corrente pro ar, e nenhum interruptor ia conseguir cortar a corrente. Volta! O ar quase não tem elétron solto. Ele segura a corrente. Mas só até um limite.",
+      "etiqueta": "✕ E SE O AR CONDUZISSE?",
+      "duracao": 13.495,
+      "sfx": [
+        {
+          "tipo": "faisca",
+          "palavra": "vazar",
+          "db": -22,
+          "dur": 1.5
+        },
+        {
+          "tipo": "rebobinar",
+          "palavra": "Volta!",
+          "db": -20
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "cena": "contato_derrete",
+      "texto": "Olha em câmera lenta. Quando você puxa o plugue, o contato entre o pino e a tomada vai diminuindo, até sobrar um pontinho. Toda a corrente passa por ali, o metal esquenta, derrete, e vira uma pontezinha de metal líquido. E é aqui que fica bizarro.",
+      "etiqueta": "● CONTATO DERRETE",
+      "duracao": 16.11,
+      "sfx": [
+        {
+          "tipo": "raiox",
+          "palavra": "Olha",
+          "db": -22
+        },
+        {
+          "tipo": "slowmo",
+          "palavra": "lenta.",
+          "db": -22
+        },
+        {
+          "tipo": "suspense",
+          "palavra": "bizarro.",
+          "t": -1.0,
+          "db": -24
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "cena": "ponte_explode",
+      "texto": "A ponte explode. A folga se enche de íons de metal e de ar a quase cinco mil graus. E aí começa uma avalanche.",
+      "etiqueta": "● ~4.700 °C",
+      "duracao": 8.46,
+      "sfx": [
+        {
+          "tipo": "impacto",
+          "palavra": "explode.",
+          "db": -16
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "cena": "avalanche",
+      "texto": "E a eletricidade empurra os elétrons que sobram soltos. Cada um bate numa molécula de ar e arranca mais um. Viram dois, depois quatro, depois oito. É tipo boliche, só que cada pino derrubado vira uma bola nova.",
+      "etiqueta": "● AVALANCHE",
+      "duracao": 13.23
+    },
+    {
+      "id": "s6",
+      "cena": "plasma",
+      "texto": "Com tanto elétron solto, o ar vira plasma, um gás cheio de partículas com carga. E plasma conduz. Abriu o caminho. Por isso a faísca brilha e estala.",
+      "etiqueta": "● PLASMA",
+      "duracao": 10.525,
+      "sfx": [
+        {
+          "tipo": "zumbido",
+          "palavra": "plasma,",
+          "db": -28,
+          "dur": 4
+        },
+        {
+          "tipo": "faisca",
+          "palavra": "estala.",
+          "db": -16,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "cena": "raio",
+      "texto": "Mas quanta força precisa pra rasgar o ar? Cerca de três mil volts pra cada milímetro de ar seco. E quando a tensão é gigante, o caminho pode ter quilômetros: é o raio. O ar em volta chega a uns vinte e oito mil graus, cinco vezes mais quente que a superfície do Sol. O trovão é esse ar estourando pra fora.",
+      "etiqueta": "● 3 KV/MM",
+      "duracao": 20.665,
+      "sfx": [
+        {
+          "tipo": "slowmo",
+          "palavra": "raio.",
+          "t": -0.3,
+          "db": -20
+        },
+        {
+          "tipo": "impacto",
+          "palavra": "trovão",
+          "db": -12
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "cena": "solda_explodida",
+      "texto": "Agora, o detalhe que ninguém te conta. Depois que o arco abre, ele se mantém com pouca tensão. O arco de solda fica em uns vinte volts, mas com uns cem ampères ou mais. O soldador encosta o eletrodo na peça e afasta, igual ao plugue. O revestimento queima e solta um gás que protege o metal. E o arco chega a uns seis mil graus ou mais, parecido com a superfície do Sol.",
+      "etiqueta": "● SOLDA: ~20 V",
+      "duracao": 23.4,
+      "sfx": [
+        {
+          "tipo": "faisca",
+          "palavra": "afasta,",
+          "db": -20,
+          "dur": 2.5
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "cena": "seguranca",
+      "texto": "Por isso o soldador usa máscara: o arco solta uma luz fortíssima e ultravioleta, que queima os olhos. E um arco acidental num quadro elétrico pode passar de dezenove mil graus. Então, arco em quadro é com eletricista.",
+      "etiqueta": "✕ ARCO = PERIGO",
+      "duracao": 14.155,
+      "sfx": [
+        {
+          "tipo": "buzz",
+          "palavra": "dezenove",
+          "db": -22
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "cena": "final",
+      "texto": "Então a faisquinha da tomada é parente do raio, em miniatura. Que aparelho você quer ver por dentro no próximo? Comenta aí. E repara no próximo plugue que você tirar da tomada.",
+      "etiqueta": "",
+      "cta_tela": "Qual aparelho a gente abre no próximo?",
+      "duracao": 10.581
+    }
+  ],
+  "musica": {
+    "faixa": "cur_uplifting",
+    "db": -27
+  },
+  "titulo_segundos": 3.4,
+  "titulo_tamanho": 69
+}

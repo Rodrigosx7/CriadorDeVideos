@@ -1,0 +1,212 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.2,
+  "fim": 0.28
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.28,
+  "fim": 0.32
+ },
+ {
+  "palavra": "uma",
+  "inicio": 0.32,
+  "fim": 0.48
+ },
+ {
+  "palavra": "conexão",
+  "inicio": 0.48,
+  "fim": 0.94
+ },
+ {
+  "palavra": "do",
+  "inicio": 0.94,
+  "fim": 1.08
+ },
+ {
+  "palavra": "cobre",
+  "inicio": 1.08,
+  "fim": 1.42
+ },
+ {
+  "palavra": "estiver",
+  "inicio": 1.42,
+  "fim": 1.66
+ },
+ {
+  "palavra": "vazando?",
+  "inicio": 1.76,
+  "fim": 2.14
+ },
+ {
+  "palavra": "O",
+  "inicio": 2.72,
+  "fim": 2.72
+ },
+ {
+  "palavra": "refrigerista",
+  "inicio": 2.72,
+  "fim": 3.4
+ },
+ {
+  "palavra": "pressuriza",
+  "inicio": 3.4,
+  "fim": 4.0
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.0,
+  "fim": 4.22
+ },
+ {
+  "palavra": "linha",
+  "inicio": 4.22,
+  "fim": 4.38
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.38,
+  "fim": 4.6
+ },
+ {
+  "palavra": "nitrogênio",
+  "inicio": 4.6,
+  "fim": 5.18
+ },
+ {
+  "palavra": "seco.",
+  "inicio": 5.18,
+  "fim": 5.56
+ },
+ {
+  "palavra": "Se",
+  "inicio": 6.02,
+  "fim": 6.06
+ },
+ {
+  "palavra": "aparecerem",
+  "inicio": 6.06,
+  "fim": 6.56
+ },
+ {
+  "palavra": "bolhas",
+  "inicio": 6.56,
+  "fim": 7.02
+ },
+ {
+  "palavra": "no",
+  "inicio": 7.02,
+  "fim": 7.2
+ },
+ {
+  "palavra": "líquido",
+  "inicio": 7.2,
+  "fim": 7.48
+ },
+ {
+  "palavra": "detector,",
+  "inicio": 7.48,
+  "fim": 8.4
+ },
+ {
+  "palavra": "ele",
+  "inicio": 8.4,
+  "fim": 8.48
+ },
+ {
+  "palavra": "achou",
+  "inicio": 8.48,
+  "fim": 8.86
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.86,
+  "fim": 8.96
+ },
+ {
+  "palavra": "vazamento.",
+  "inicio": 8.96,
+  "fim": 9.28
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 9.88,
+  "fim": 10.06
+ },
+ {
+  "palavra": "ele",
+  "inicio": 10.06,
+  "fim": 10.36
+ },
+ {
+  "palavra": "corrige",
+  "inicio": 10.36,
+  "fim": 10.84
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.84,
+  "fim": 10.94
+ },
+ {
+  "palavra": "conexão",
+  "inicio": 10.94,
+  "fim": 11.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.4,
+  "fim": 11.7
+ },
+ {
+  "palavra": "repete",
+  "inicio": 11.7,
+  "fim": 12.12
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.12,
+  "fim": 12.26
+ },
+ {
+  "palavra": "teste.",
+  "inicio": 12.26,
+  "fim": 12.94
+ },
+ {
+  "palavra": "Com",
+  "inicio": 12.96,
+  "fim": 13.06
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.06,
+  "fim": 13.14
+ },
+ {
+  "palavra": "vedação",
+  "inicio": 13.14,
+  "fim": 13.52
+ },
+ {
+  "palavra": "conferida,",
+  "inicio": 13.52,
+  "fim": 14.4
+ },
+ {
+  "palavra": "retira",
+  "inicio": 14.56,
+  "fim": 14.76
+ },
+ {
+  "palavra": "o",
+  "inicio": 14.76,
+  "fim": 14.84
+ },
+ {
+  "palavra": "nitrogênio.",
+  "inicio": 14.84,
+  "fim": 15.34
+ }
+]

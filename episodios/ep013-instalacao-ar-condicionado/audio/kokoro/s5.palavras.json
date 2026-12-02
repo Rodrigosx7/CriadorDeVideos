@@ -1,0 +1,317 @@
+[
+ {
+  "palavra": "Com",
+  "inicio": 0.23,
+  "fim": 0.33
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.33,
+  "fim": 0.43
+ },
+ {
+  "palavra": "energia",
+  "inicio": 0.43,
+  "fim": 0.73
+ },
+ {
+  "palavra": "desligada,",
+  "inicio": 0.73,
+  "fim": 1.48
+ },
+ {
+  "palavra": "ele",
+  "inicio": 1.69,
+  "fim": 1.77
+ },
+ {
+  "palavra": "conecta",
+  "inicio": 1.77,
+  "fim": 2.31
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.31,
+  "fim": 2.41
+ },
+ {
+  "palavra": "cabo",
+  "inicio": 2.41,
+  "fim": 2.61
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.61,
+  "fim": 2.79
+ },
+ {
+  "palavra": "alimentação",
+  "inicio": 2.79,
+  "fim": 3.31
+ },
+ {
+  "palavra": "do",
+  "inicio": 3.31,
+  "fim": 3.47
+ },
+ {
+  "palavra": "circuito",
+  "inicio": 3.47,
+  "fim": 3.91
+ },
+ {
+  "palavra": "exclusivo,",
+  "inicio": 3.91,
+  "fim": 4.41
+ },
+ {
+  "palavra": "liga",
+  "inicio": 4.93,
+  "fim": 5.09
+ },
+ {
+  "palavra": "os",
+  "inicio": 5.09,
+  "fim": 5.29
+ },
+ {
+  "palavra": "fios",
+  "inicio": 5.41,
+  "fim": 5.55
+ },
+ {
+  "palavra": "entre",
+  "inicio": 5.55,
+  "fim": 5.85
+ },
+ {
+  "palavra": "as",
+  "inicio": 5.85,
+  "fim": 6.01
+ },
+ {
+  "palavra": "unidades,",
+  "inicio": 6.01,
+  "fim": 6.49
+ },
+ {
+  "palavra": "conecta",
+  "inicio": 6.87,
+  "fim": 7.29
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.29,
+  "fim": 7.41
+ },
+ {
+  "palavra": "terra",
+  "inicio": 7.45,
+  "fim": 7.63
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.63,
+  "fim": 8.01
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 8.17,
+  "fim": 8.37
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.37,
+  "fim": 8.55
+ },
+ {
+  "palavra": "tampa.",
+  "inicio": 8.55,
+  "fim": 9.05
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 9.45,
+  "fim": 9.45
+ },
+ {
+  "palavra": "encaixa",
+  "inicio": 9.45,
+  "fim": 10.15
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.15,
+  "fim": 10.27
+ },
+ {
+  "palavra": "mangueira",
+  "inicio": 10.27,
+  "fim": 10.63
+ },
+ {
+  "palavra": "na",
+  "inicio": 10.63,
+  "fim": 10.75
+ },
+ {
+  "palavra": "saída",
+  "inicio": 10.75,
+  "fim": 11.11
+ },
+ {
+  "palavra": "da",
+  "inicio": 11.11,
+  "fim": 11.27
+ },
+ {
+  "palavra": "bandeja.",
+  "inicio": 11.27,
+  "fim": 11.67
+ },
+ {
+  "palavra": "E",
+  "inicio": 12.25,
+  "fim": 12.25
+ },
+ {
+  "palavra": "se",
+  "inicio": 12.25,
+  "fim": 12.31
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.31,
+  "fim": 12.45
+ },
+ {
+  "palavra": "dreno",
+  "inicio": 12.45,
+  "fim": 12.61
+ },
+ {
+  "palavra": "subir",
+  "inicio": 12.87,
+  "fim": 12.97
+ },
+ {
+  "palavra": "no",
+  "inicio": 12.97,
+  "fim": 13.19
+ },
+ {
+  "palavra": "meio",
+  "inicio": 13.19,
+  "fim": 13.45
+ },
+ {
+  "palavra": "do",
+  "inicio": 13.45,
+  "fim": 13.57
+ },
+ {
+  "palavra": "caminho?",
+  "inicio": 13.57,
+  "fim": 13.92
+ },
+ {
+  "palavra": "A",
+  "inicio": 14.41,
+  "fim": 14.51
+ },
+ {
+  "palavra": "água",
+  "inicio": 14.51,
+  "fim": 14.69
+ },
+ {
+  "palavra": "pode",
+  "inicio": 14.69,
+  "fim": 14.95
+ },
+ {
+  "palavra": "pingar",
+  "inicio": 14.95,
+  "fim": 15.29
+ },
+ {
+  "palavra": "dentro.",
+  "inicio": 15.29,
+  "fim": 15.67
+ },
+ {
+  "palavra": "Rebobina!",
+  "inicio": 16.07,
+  "fim": 16.87
+ },
+ {
+  "palavra": "Como",
+  "inicio": 17.37,
+  "fim": 17.51
+ },
+ {
+  "palavra": "uma",
+  "inicio": 17.51,
+  "fim": 17.69
+ },
+ {
+  "palavra": "mangueira",
+  "inicio": 17.69,
+  "fim": 18.11
+ },
+ {
+  "palavra": "no",
+  "inicio": 18.13,
+  "fim": 18.23
+ },
+ {
+  "palavra": "quintal,",
+  "inicio": 18.23,
+  "fim": 18.91
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.95,
+  "fim": 18.99
+ },
+ {
+  "palavra": "dreno",
+  "inicio": 18.99,
+  "fim": 19.23
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 19.23,
+  "fim": 19.61
+ },
+ {
+  "palavra": "de",
+  "inicio": 19.61,
+  "fim": 19.83
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 19.89,
+  "fim": 20.05
+ },
+ {
+  "palavra": "livre",
+  "inicio": 20.05,
+  "fim": 20.59
+ },
+ {
+  "palavra": "e",
+  "inicio": 20.59,
+  "fim": 20.87
+ },
+ {
+  "palavra": "em",
+  "inicio": 20.87,
+  "fim": 21.01
+ },
+ {
+  "palavra": "descida.",
+  "inicio": 21.01,
+  "fim": 21.47
+ }
+]

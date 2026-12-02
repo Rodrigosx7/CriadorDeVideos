@@ -1,0 +1,192 @@
+[
+ {
+  "palavra": "Ainda",
+  "inicio": 0.22,
+  "fim": 0.42
+ },
+ {
+  "palavra": "tem",
+  "inicio": 0.42,
+  "fim": 0.72
+ },
+ {
+  "palavra": "ar",
+  "inicio": 0.72,
+  "fim": 0.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 0.94,
+  "fim": 1.18
+ },
+ {
+  "palavra": "pode",
+  "inicio": 1.22,
+  "fim": 1.36
+ },
+ {
+  "palavra": "ter",
+  "inicio": 1.36,
+  "fim": 1.58
+ },
+ {
+  "palavra": "umidade",
+  "inicio": 1.58,
+  "fim": 2.0
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 2.0,
+  "fim": 2.38
+ },
+ {
+  "palavra": "dos",
+  "inicio": 2.38,
+  "fim": 2.68
+ },
+ {
+  "palavra": "tubos.",
+  "inicio": 2.68,
+  "fim": 2.92
+ },
+ {
+  "palavra": "A",
+  "inicio": 3.38,
+  "fim": 3.48
+ },
+ {
+  "palavra": "bomba",
+  "inicio": 3.48,
+  "fim": 3.84
+ },
+ {
+  "palavra": "baixa",
+  "inicio": 3.84,
+  "fim": 4.18
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.18,
+  "fim": 4.32
+ },
+ {
+  "palavra": "pressão,",
+  "inicio": 4.32,
+  "fim": 4.8
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.1,
+  "fim": 5.1
+ },
+ {
+  "palavra": "água",
+  "inicio": 5.1,
+  "fim": 5.32
+ },
+ {
+  "palavra": "que",
+  "inicio": 5.36,
+  "fim": 5.46
+ },
+ {
+  "palavra": "sobrou",
+  "inicio": 5.46,
+  "fim": 5.78
+ },
+ {
+  "palavra": "evapora,",
+  "inicio": 5.78,
+  "fim": 6.33
+ },
+ {
+  "palavra": "e",
+  "inicio": 6.6,
+  "fim": 6.7
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.7,
+  "fim": 6.82
+ },
+ {
+  "palavra": "bomba",
+  "inicio": 6.82,
+  "fim": 7.1
+ },
+ {
+  "palavra": "retira",
+  "inicio": 7.1,
+  "fim": 7.54
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.54,
+  "fim": 7.62
+ },
+ {
+  "palavra": "vapor",
+  "inicio": 7.62,
+  "fim": 7.88
+ },
+ {
+  "palavra": "junto",
+  "inicio": 7.88,
+  "fim": 8.34
+ },
+ {
+  "palavra": "com",
+  "inicio": 8.34,
+  "fim": 8.62
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.62,
+  "fim": 8.76
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 8.76,
+  "fim": 8.88
+ },
+ {
+  "palavra": "O",
+  "inicio": 9.32,
+  "fim": 9.32
+ },
+ {
+  "palavra": "vacuômetro",
+  "inicio": 9.32,
+  "fim": 9.92
+ },
+ {
+  "palavra": "mostra",
+  "inicio": 9.96,
+  "fim": 10.18
+ },
+ {
+  "palavra": "até",
+  "inicio": 10.18,
+  "fim": 10.66
+ },
+ {
+  "palavra": "onde",
+  "inicio": 10.66,
+  "fim": 10.94
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.94,
+  "fim": 11.04
+ },
+ {
+  "palavra": "pressão",
+  "inicio": 11.04,
+  "fim": 11.36
+ },
+ {
+  "palavra": "caiu.",
+  "inicio": 11.36,
+  "fim": 11.72
+ }
+]

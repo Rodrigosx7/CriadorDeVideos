@@ -1,0 +1,262 @@
+[
+ {
+  "palavra": "Olha",
+  "inicio": 0.31,
+  "fim": 0.45
+ },
+ {
+  "palavra": "uma",
+  "inicio": 0.45,
+  "fim": 0.61
+ },
+ {
+  "palavra": "volta",
+  "inicio": 0.61,
+  "fim": 0.91
+ },
+ {
+  "palavra": "em",
+  "inicio": 0.91,
+  "fim": 1.05
+ },
+ {
+  "palavra": "câmera",
+  "inicio": 1.09,
+  "fim": 1.23
+ },
+ {
+  "palavra": "lenta.",
+  "inicio": 1.23,
+  "fim": 1.59
+ },
+ {
+  "palavra": "Nesse",
+  "inicio": 2.35,
+  "fim": 2.53
+ },
+ {
+  "palavra": "alternador,",
+  "inicio": 2.53,
+  "fim": 3.19
+ },
+ {
+  "palavra": "dois",
+  "inicio": 3.49,
+  "fim": 3.65
+ },
+ {
+  "palavra": "polos",
+  "inicio": 3.65,
+  "fim": 4.11
+ },
+ {
+  "palavra": "dão",
+  "inicio": 4.11,
+  "fim": 4.25
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.25,
+  "fim": 4.45
+ },
+ {
+  "palavra": "ciclo",
+  "inicio": 4.49,
+  "fim": 4.65
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.65,
+  "fim": 4.79
+ },
+ {
+  "palavra": "tensão",
+  "inicio": 4.79,
+  "fim": 5.11
+ },
+ {
+  "palavra": "alternada",
+  "inicio": 5.11,
+  "fim": 5.61
+ },
+ {
+  "palavra": "por",
+  "inicio": 5.61,
+  "fim": 5.81
+ },
+ {
+  "palavra": "volta.",
+  "inicio": 5.81,
+  "fim": 6.07
+ },
+ {
+  "palavra": "A",
+  "inicio": 6.89,
+  "fim": 6.99
+ },
+ {
+  "palavra": "três",
+  "inicio": 6.99,
+  "fim": 7.21
+ },
+ {
+  "palavra": "mil",
+  "inicio": 7.21,
+  "fim": 7.43
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.43,
+  "fim": 7.59
+ },
+ {
+  "palavra": "seiscentas",
+  "inicio": 7.59,
+  "fim": 8.07
+ },
+ {
+  "palavra": "rotações",
+  "inicio": 8.07,
+  "fim": 8.53
+ },
+ {
+  "palavra": "por",
+  "inicio": 8.53,
+  "fim": 8.77
+ },
+ {
+  "palavra": "minuto,",
+  "inicio": 8.77,
+  "fim": 9.11
+ },
+ {
+  "palavra": "isso",
+  "inicio": 9.57,
+  "fim": 9.75
+ },
+ {
+  "palavra": "dá",
+  "inicio": 9.75,
+  "fim": 9.93
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 9.93,
+  "fim": 10.39
+ },
+ {
+  "palavra": "ciclos",
+  "inicio": 10.39,
+  "fim": 10.83
+ },
+ {
+  "palavra": "por",
+  "inicio": 10.93,
+  "fim": 11.03
+ },
+ {
+  "palavra": "segundo.",
+  "inicio": 11.03,
+  "fim": 11.51
+ },
+ {
+  "palavra": "Com",
+  "inicio": 12.19,
+  "fim": 12.29
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.29,
+  "fim": 12.39
+ },
+ {
+  "palavra": "lâmpada",
+  "inicio": 12.39,
+  "fim": 12.69
+ },
+ {
+  "palavra": "ligada,",
+  "inicio": 12.69,
+  "fim": 13.17
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.51,
+  "fim": 13.55
+ },
+ {
+  "palavra": "circuito",
+  "inicio": 13.55,
+  "fim": 13.95
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 13.95,
+  "fim": 14.31
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.31,
+  "fim": 14.41
+ },
+ {
+  "palavra": "passa",
+  "inicio": 14.41,
+  "fim": 14.63
+ },
+ {
+  "palavra": "corrente.",
+  "inicio": 14.63,
+  "fim": 15.19
+ },
+ {
+  "palavra": "E",
+  "inicio": 15.73,
+  "fim": 15.83
+ },
+ {
+  "palavra": "ligar",
+  "inicio": 15.83,
+  "fim": 16.05
+ },
+ {
+  "palavra": "outra",
+  "inicio": 16.05,
+  "fim": 16.29
+ },
+ {
+  "palavra": "lâmpada",
+  "inicio": 16.29,
+  "fim": 16.73
+ },
+ {
+  "palavra": "muda",
+  "inicio": 16.73,
+  "fim": 17.33
+ },
+ {
+  "palavra": "até",
+  "inicio": 17.33,
+  "fim": 17.51
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.51,
+  "fim": 17.59
+ },
+ {
+  "palavra": "trabalho",
+  "inicio": 17.59,
+  "fim": 17.91
+ },
+ {
+  "palavra": "do",
+  "inicio": 17.91,
+  "fim": 18.05
+ },
+ {
+  "palavra": "motor.",
+  "inicio": 18.05,
+  "fim": 18.45
+ }
+]

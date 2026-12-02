@@ -1,0 +1,122 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.28,
+  "fim": 0.28
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 0.28,
+  "fim": 0.52
+ },
+ {
+  "palavra": "explode.",
+  "inicio": 0.52,
+  "fim": 1.12
+ },
+ {
+  "palavra": "A",
+  "inicio": 1.28,
+  "fim": 1.32
+ },
+ {
+  "palavra": "folga",
+  "inicio": 1.32,
+  "fim": 1.66
+ },
+ {
+  "palavra": "se",
+  "inicio": 1.66,
+  "fim": 1.84
+ },
+ {
+  "palavra": "enche",
+  "inicio": 1.84,
+  "fim": 2.04
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.04,
+  "fim": 2.14
+ },
+ {
+  "palavra": "íons",
+  "inicio": 2.14,
+  "fim": 2.38
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.38,
+  "fim": 2.52
+ },
+ {
+  "palavra": "metal",
+  "inicio": 2.52,
+  "fim": 2.9
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.9,
+  "fim": 3.06
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.06,
+  "fim": 3.18
+ },
+ {
+  "palavra": "ar",
+  "inicio": 3.18,
+  "fim": 3.26
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.26,
+  "fim": 3.34
+ },
+ {
+  "palavra": "quase",
+  "inicio": 3.34,
+  "fim": 3.52
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 3.52,
+  "fim": 3.88
+ },
+ {
+  "palavra": "mil",
+  "inicio": 3.88,
+  "fim": 4.04
+ },
+ {
+  "palavra": "graus.",
+  "inicio": 4.04,
+  "fim": 4.42
+ },
+ {
+  "palavra": "E",
+  "inicio": 4.88,
+  "fim": 4.94
+ },
+ {
+  "palavra": "aí",
+  "inicio": 4.94,
+  "fim": 5.1
+ },
+ {
+  "palavra": "começa",
+  "inicio": 5.1,
+  "fim": 5.38
+ },
+ {
+  "palavra": "uma",
+  "inicio": 5.38,
+  "fim": 5.68
+ },
+ {
+  "palavra": "avalanche.",
+  "inicio": 5.68,
+  "fim": 6.13
+ }
+]

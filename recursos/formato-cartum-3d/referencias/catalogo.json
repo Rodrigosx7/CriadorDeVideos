@@ -1,0 +1,2691 @@
+{
+ "feito": "2026-11-12T18:38:05.658Z",
+ "itens": [
+  {
+   "id": "cenarios/duelo-cidade",
+   "categoria": "cenarios",
+   "chave": "duelo-cidade",
+   "nome": "Cidade do faroeste",
+   "sobre": "Rua de terra com fachadas, postes e cânion. Tem 4 luzes: meio-dia, fim de tarde, pôr do sol e noite.",
+   "foto": "fotos/cenarios-duelo-cidade.jpg",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "sets/cidade.js de videos/duelo",
+   "pedir": "usa cidade do faroeste, do vídeo duelo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/duelo-saloon",
+   "categoria": "cenarios",
+   "chave": "duelo-saloon",
+   "nome": "Saloon por dentro",
+   "sobre": "Balcão de madeira, garrafas e luz quente.",
+   "foto": "fotos/cenarios-duelo-saloon.jpg",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "sets/saloon.js de videos/duelo",
+   "pedir": "usa saloon por dentro, do vídeo duelo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/duelo-cabeca",
+   "categoria": "cenarios",
+   "chave": "duelo-cabeca",
+   "nome": "Repartição da cabeça",
+   "sobre": "O escritório dentro da cabeça do personagem, com tubos, mesa e papéis.",
+   "foto": "fotos/cenarios-duelo-cabeca.jpg",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "sets/cabeca.js de videos/duelo",
+   "pedir": "usa repartição da cabeça, do vídeo duelo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/jarro-fora",
+   "categoria": "cenarios",
+   "chave": "jarro-fora",
+   "nome": "Estrada e montanhas da China",
+   "sobre": "Montanhas, floresta, estrada de terra, aldeia e a fachada do palácio.",
+   "foto": "fotos/cenarios-jarro-fora.jpg",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "sets/fora.js de videos/jarro",
+   "pedir": "usa estrada e montanhas da china, do vídeo jarro, no vídeo novo"
+  },
+  {
+   "id": "cenarios/jarro-palacio",
+   "categoria": "cenarios",
+   "chave": "jarro-palacio",
+   "nome": "Palácio por dentro",
+   "sobre": "Salão com tapete, colunas vermelhas, biombos e luz de velas.",
+   "foto": "fotos/cenarios-jarro-palacio.jpg",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "sets/palacio.js de videos/jarro",
+   "pedir": "usa palácio por dentro, do vídeo jarro, no vídeo novo"
+  },
+  {
+   "id": "cenarios/jarro-terra",
+   "categoria": "cenarios",
+   "chave": "jarro-terra",
+   "nome": "Terra em corte",
+   "sobre": "As camadas do chão, com a onda do terremoto passando.",
+   "foto": "fotos/cenarios-jarro-terra.jpg",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "sets/terra.js de videos/jarro",
+   "pedir": "usa terra em corte, do vídeo jarro, no vídeo novo"
+  },
+  {
+   "id": "cenarios/ferrovia-canion",
+   "categoria": "cenarios",
+   "chave": "ferrovia-canion",
+   "nome": "Cânion e viaduto",
+   "sobre": "Paredão de pedra, viaduto em arcos, mar de nuvens, túneis gêmeos e os trilhos.",
+   "foto": "fotos/cenarios-ferrovia-canion.jpg",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "sets/canion.js de videos/ferrovia",
+   "pedir": "usa cânion e viaduto, do vídeo ferrovia, no vídeo novo"
+  },
+  {
+   "id": "cenarios/ferrovia-interior",
+   "categoria": "cenarios",
+   "chave": "ferrovia-interior",
+   "nome": "Estação",
+   "sobre": "Plataforma de madeira, relógio e placas das duas linhas.",
+   "foto": "fotos/cenarios-ferrovia-interior.jpg",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "sets/interior.js de videos/ferrovia",
+   "pedir": "usa estação, do vídeo ferrovia, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-rio",
+   "categoria": "cenarios",
+   "chave": "avesso-rio",
+   "nome": "Copacabana",
+   "sobre": "Calçadão de ondas, mar, morros e relógio. A neve sobe e desce com um controle só.",
+   "foto": "fotos/cenarios-avesso-rio.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/rio.js de videos/avesso",
+   "pedir": "usa copacabana, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-siberia",
+   "categoria": "cenarios",
+   "chave": "avesso-siberia",
+   "nome": "Cidade da Sibéria",
+   "sobre": "Casas sobre estacas, tubulação, placar de temperatura e a frente de gelo que anda pela rua.",
+   "foto": "fotos/cenarios-avesso-siberia.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/siberia.js de videos/avesso",
+   "pedir": "usa cidade da sibéria, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-marAberto",
+   "categoria": "cenarios",
+   "chave": "avesso-marAberto",
+   "nome": "Mar aberto",
+   "sobre": "Oceano visto de cima, com os navios e a esteira.",
+   "foto": "fotos/cenarios-avesso-marAberto.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/mar.js de videos/avesso",
+   "pedir": "usa mar aberto, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-globo",
+   "categoria": "cenarios",
+   "chave": "avesso-globo",
+   "nome": "O globo",
+   "sobre": "A Terra desenhada à mão, com os polos em brasa e o Equador de gelo.",
+   "foto": "fotos/cenarios-avesso-globo.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/mar.js de videos/avesso",
+   "pedir": "usa o globo, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-polos",
+   "categoria": "cenarios",
+   "chave": "avesso-polos",
+   "nome": "Polos e deserto",
+   "sobre": "Gelo, praia da Antártida e o Saara com neve.",
+   "foto": "fotos/cenarios-avesso-polos.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/mar.js de videos/avesso",
+   "pedir": "usa polos e deserto, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/avesso-porao",
+   "categoria": "cenarios",
+   "chave": "avesso-porao",
+   "nome": "Porão do navio",
+   "sobre": "A escada, a porta NÃO ENTRE, as engrenagens e a alavanca de frio e calor.",
+   "foto": "fotos/cenarios-avesso-porao.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "sets/mar.js de videos/avesso",
+   "pedir": "usa porão do navio, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-mata",
+   "categoria": "cenarios",
+   "chave": "bala-mata",
+   "nome": "Mata à noite",
+   "sobre": "Pinheiros, tronco caído e um lampião que pisca. Toda a luz vem dele.",
+   "foto": "fotos/cenarios-bala-mata.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa mata à noite, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-acampamento",
+   "categoria": "cenarios",
+   "chave": "bala-acampamento",
+   "nome": "Acampamento do exército",
+   "sobre": "Barracas em fila, pinheiros, a mesa do sargento e o pelotão marchando, de dia ou ao amanhecer.",
+   "foto": "fotos/cenarios-bala-acampamento.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa acampamento do exército, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-quartel",
+   "categoria": "cenarios",
+   "chave": "bala-quartel",
+   "nome": "Porteira do quartel",
+   "sobre": "Paliçada de madeira com uma porteira de duas folhas que fecha com um controle só.",
+   "foto": "fotos/cenarios-bala-quartel.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa porteira do quartel, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-sitio",
+   "categoria": "cenarios",
+   "chave": "bala-sitio",
+   "nome": "Sítio da roupa",
+   "sobre": "Casa de toras, varal e o monte de roupa dobrada que sobe com um controle só.",
+   "foto": "fotos/cenarios-bala-sitio.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa sítio da roupa, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-batalha",
+   "categoria": "cenarios",
+   "chave": "bala-batalha",
+   "nome": "Campo de batalha",
+   "sobre": "Campo ao entardecer, com fumaça e a fila de casacas vermelhas lá no fundo.",
+   "foto": "fotos/cenarios-bala-batalha.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa campo de batalha, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-barraca",
+   "categoria": "cenarios",
+   "chave": "bala-barraca",
+   "nome": "Barraca-hospital",
+   "sobre": "Lona por fora e por dentro, macas e a luz de lampião.",
+   "foto": "fotos/cenarios-bala-barraca.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa barraca-hospital, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-rua",
+   "categoria": "cenarios",
+   "chave": "bala-rua",
+   "nome": "Rua da Filadélfia",
+   "sobre": "Calçamento de pedra, prédios de tijolo e o Congresso fechando a rua, com o ar tremendo de calor.",
+   "foto": "fotos/cenarios-bala-rua.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa rua da filadélfia, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-quarto",
+   "categoria": "cenarios",
+   "chave": "bala-quarto",
+   "nome": "Quarto do médico",
+   "sobre": "Papel de parede, cama e a luz da janela.",
+   "foto": "fotos/cenarios-bala-quarto.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa quarto do médico, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-casinha",
+   "categoria": "cenarios",
+   "chave": "bala-casinha",
+   "nome": "Casinha de toras",
+   "sobre": "Mesa com a panela, porta que abre com a luz de fora e quem chega em silhueta.",
+   "foto": "fotos/cenarios-bala-casinha.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa casinha de toras, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/bala-escritorio",
+   "categoria": "cenarios",
+   "chave": "bala-escritorio",
+   "nome": "Escrivaninha à luz de vela",
+   "sobre": "Estante de livros e mesa de escrever, com o clima de carta importante.",
+   "foto": "fotos/cenarios-bala-escritorio.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "sets/colonia.js de videos/bala",
+   "pedir": "usa escrivaninha à luz de vela, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-mercado",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-mercado",
+   "nome": "Corredor do mercado",
+   "sobre": "Prateleiras de produtos inventados, placas penduradas, o caixa e o carrinho com a torre de pacotes de arroz.",
+   "foto": "fotos/cenarios-arroz-da-vo-mercado.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa corredor do mercado, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-cidadeDeCima",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-cidadeDeCima",
+   "nome": "A cidade vista de cima",
+   "sobre": "Milhares de casinhas e os pontinhos vermelhos das mordidas, que se espalham com um controle só.",
+   "foto": "fotos/cenarios-arroz-da-vo-cidadeDeCima.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa a cidade vista de cima, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-ruaDoBairro",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-ruaDoBairro",
+   "nome": "Rua do bairro",
+   "sobre": "Casas com muro e portão, postes acesos, fios, árvores, o ônibus e a caçamba, de noite com a lua vermelha ou de dia.",
+   "foto": "fotos/cenarios-arroz-da-vo-ruaDoBairro.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa rua do bairro, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-quartoGamer",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-quartoGamer",
+   "nome": "Quarto gamer",
+   "sobre": "Dois monitores, fita de LED, cadeira gamer, cama, o calendário que muda de dia, os potes de miojo que se empilham e a janela.",
+   "foto": "fotos/cenarios-arroz-da-vo-quartoGamer.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa quarto gamer, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-corredor",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-corredor",
+   "nome": "Corredor do prédio",
+   "sobre": "Lâmpada fria, as portas dos apartamentos e a porta do quarto, que abre.",
+   "foto": "fotos/cenarios-arroz-da-vo-corredor.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa corredor do prédio, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-casaDaVo",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-casaDaVo",
+   "nome": "Casa da vó",
+   "sobre": "Papel de parede florido, sofá com capa, poltrona, crochê, TV, cozinha com filtro de barro, parede de fotos e o bordado PROIBIDO DIZER: PODE ENTRAR.",
+   "foto": "fotos/cenarios-arroz-da-vo-casaDaVo.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa casa da vó, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-despensa",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-despensa",
+   "nome": "Despensa de arroz",
+   "sobre": "A estante cheia de pacotes de 5 kg, e o pacote que cai e espalha.",
+   "foto": "fotos/cenarios-arroz-da-vo-despensa.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa despensa de arroz, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-varanda",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-varanda",
+   "nome": "Varanda e quintal",
+   "sobre": "Piso de lajota, jardim, muro com portão e a rua da frente, de dia ou de noite.",
+   "foto": "fotos/cenarios-arroz-da-vo-varanda.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo",
+   "pedir": "usa varanda e quintal, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-pontoChuva",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-pontoChuva",
+   "nome": "Ponto de ônibus na chuva",
+   "sobre": "O abrigo com o banco e o anúncio aceso, a placa do ônibus, o relógio digital, um único poste amarelo, o asfalto molhado com poças e as lojas fechadas do outro lado, de noite com chuva.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-pontoChuva.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa ponto de ônibus na chuva, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-mundoParado",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-mundoParado",
+   "nome": "O mundo parado",
+   "sobre": "A mesma rua com o tempo parado: as gotas paradas no ar brilhando no poste, o carro congelado na poça com a água espirrada como vidro e o pombo no meio do voo.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-mundoParado.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa o mundo parado, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-avenidaParada",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-avenidaParada",
+   "nome": "Avenida parada",
+   "sobre": "A avenida com o trânsito congelado: ônibus, carros de farol aceso, gente de guarda-chuva, a menina do balão e a chuva parada, com o túnel que a corrida abre nas gotas.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-avenidaParada.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa avenida parada, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-corredorHospital",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-corredorHospital",
+   "nome": "Corredor do hospital",
+   "sobre": "Luz fria, azulejo verde, corrimão, cadeiras de espera, relógio de parede, a porta do quarto 07 e as portas do centro cirúrgico, que abrem.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-corredorHospital.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa corredor do hospital, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-quartoBia",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-quartoBia",
+   "nome": "Quarto do hospital",
+   "sobre": "A maca com o soro, o monitor com o batimento, as cortinas e a janela de chuva com as luzes da cidade borradas lá fora.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-quartoBia.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa quarto do hospital, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/vendedor-de-minutos-pontoDia",
+   "categoria": "cenarios",
+   "chave": "vendedor-de-minutos-pontoDia",
+   "nome": "Ponto de ônibus de dia",
+   "sobre": "O mesmo ponto onze anos depois, num dia nublado, sem chuva, com o chão ainda molhado.",
+   "foto": "fotos/cenarios-vendedor-de-minutos-pontoDia.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "sets/ponto.js de videos/vendedor-de-minutos",
+   "pedir": "usa ponto de ônibus de dia, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "cenarios/arroz-da-vo-en-bairro",
+   "categoria": "cenarios",
+   "chave": "arroz-da-vo-en-bairro",
+   "nome": "Bairro",
+   "sobre": "",
+   "foto": null,
+   "videos": [
+    "arroz-da-vo-en"
+   ],
+   "uso": "sets/bairro.js de videos/arroz-da-vo-en",
+   "pedir": "usa bairro, do vídeo arroz-da-vo-en, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-cemiterio",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-cemiterio",
+   "nome": "Cemitério vitoriano",
+   "sobre": "Lápides tortas em fileiras, sinos em postes, a árvore seca, a capela com o relógio, a guarita do vigia, a lua e a neblina rasteira.",
+   "foto": "fotos/cenarios-sino-do-cemiterio-cemiterio.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa cemitério vitoriano, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-ruaLondres",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-ruaLondres",
+   "nome": "Rua de Londres",
+   "sobre": "Paralelepípedo, sobrados de tijolo com janelas acesas, lampiões a gás e o muro de grade de lanças do cemitério.",
+   "foto": "fotos/cenarios-sino-do-cemiterio-ruaLondres.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa rua de londres, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-portaoCemiterio",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-portaoCemiterio",
+   "nome": "Portão do cemitério",
+   "sobre": "O portão de ferro que abre (S.portao), os pilares com lampião e a placa BLACKMOOR CEMETERY.",
+   "foto": "fotos/cenarios-sino-do-cemiterio-portaoCemiterio.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa portão do cemitério, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-terraEmCorte",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-terraEmCorte",
+   "nome": "Terra em corte com caixão",
+   "sobre": "A terra cortada ao meio: o caixão aberto pro lado, a corda até o cano e o sino no poste lá em cima. Tem a versão com o poço cavado (S.corteCavado) e a tampa que abre (S.tampaCorte).",
+   "foto": "fotos/cenarios-sino-do-cemiterio-terraEmCorte.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa terra em corte com caixão, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-pocoCavado",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-pocoCavado",
+   "nome": "Cova sendo cavada",
+   "sobre": "O mesmo corte, com o poço aberto em cima do caixão, a terra que baixa e o monte que cresce do lado.",
+   "foto": "fotos/cenarios-sino-do-cemiterio-pocoCavado.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa cova sendo cavada, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-ringue",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-ringue",
+   "nome": "Ringue vitoriano",
+   "sobre": "Salão de tijolo com o ringue de cordas, lustres a gás, cartazes e a mesa com o sino de boxe e o martelinho.",
+   "foto": "fotos/cenarios-sino-do-cemiterio-ringue.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa ringue vitoriano, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/sino-do-cemiterio-relogioCapela",
+   "categoria": "cenarios",
+   "chave": "sino-do-cemiterio-relogioCapela",
+   "nome": "Relógio da capela",
+   "sobre": "O mostrador de números romanos, com os ponteiros que andam (S.relogio).",
+   "foto": "fotos/cenarios-sino-do-cemiterio-relogioCapela.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "sets/cemiterio.js de videos/sino-do-cemiterio",
+   "pedir": "usa relógio da capela, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "cenarios/turco-do-xadrez-salao",
+   "categoria": "cenarios",
+   "chave": "turco-do-xadrez-salao",
+   "nome": "Salão do palácio de Viena",
+   "sobre": "Salão barroco de noite: piso de taco em espinha, tapete vermelho, paredes creme com molduras douradas, janelões e espelhos, três lustres de velas, candelabros e o trono de dossel vermelho no fundo.",
+   "foto": "fotos/cenarios-turco-do-xadrez-salao.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "sets/salao.js de videos/turco-do-xadrez",
+   "pedir": "usa salão do palácio de viena, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "cenarios/turco-do-xadrez-turcoArmario",
+   "categoria": "cenarios",
+   "chave": "turco-do-xadrez-turcoArmario",
+   "nome": "O Turco e o armário",
+   "sobre": "O armário de mogno com tabuleiro em cima, portas que abrem (S.portas), gaveta, engrenagens que giram e as 32 peças que andam (S.pecaCasa).",
+   "foto": "fotos/cenarios-turco-do-xadrez-turcoArmario.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "sets/salao.js de videos/turco-do-xadrez",
+   "pedir": "usa o turco e o armário, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "cenarios/turco-do-xadrez-armarioPorDentro",
+   "categoria": "cenarios",
+   "chave": "turco-do-xadrez-armarioPorDentro",
+   "nome": "O armário por dentro",
+   "sobre": "O corte do armário (S.corte): o forro de veludo, o banco de rodinhas no trilho, os ímãs embaixo das casas numeradas e a alavanca.",
+   "foto": "fotos/cenarios-turco-do-xadrez-armarioPorDentro.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "sets/salao.js de videos/turco-do-xadrez",
+   "pedir": "usa o armário por dentro, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "cenarios/turco-do-xadrez-museuIncendio",
+   "categoria": "cenarios",
+   "chave": "turco-do-xadrez-museuIncendio",
+   "nome": "Depósito do museu pegando fogo",
+   "sobre": "Depósito de tijolo com caixotes e prateleiras de vasos, com as labaredas (S.fogo).",
+   "foto": "fotos/cenarios-turco-do-xadrez-museuIncendio.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "sets/salao.js de videos/turco-do-xadrez",
+   "pedir": "usa depósito do museu pegando fogo, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "cenarios/turco-do-xadrez-cemiterio",
+   "categoria": "cenarios",
+   "chave": "turco-do-xadrez-cemiterio",
+   "nome": "Cemiterio",
+   "sobre": "",
+   "foto": null,
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "sets/cemiterio.js de videos/turco-do-xadrez",
+   "pedir": "usa cemiterio, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "cenarios/guerra-de-toledo-mapaGrandesLagos",
+   "categoria": "cenarios",
+   "chave": "guerra-de-toledo-mapaGrandesLagos",
+   "nome": "Mapa gigante dos Grandes Lagos",
+   "sobre": "Pergaminho de 1835 no chão de uma sala escura, com Michigan, Ohio, Wisconsin e os lagos; os bonecos andam em cima como gigantes. Tem a faixa de Toledo que acende (S.faixa), a cidadezinha (S.toledo) e o holofote (S.holofote).",
+   "foto": "fotos/cenarios-guerra-de-toledo-mapaGrandesLagos.jpg",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "sets/mapa.js de videos/guerra-de-toledo",
+   "pedir": "usa mapa gigante dos grandes lagos, do vídeo guerra-de-toledo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/guerra-de-toledo-peninsulaGelada",
+   "categoria": "cenarios",
+   "chave": "guerra-de-toledo-peninsulaGelada",
+   "nome": "A península congelada",
+   "sobre": "O bloco de neve com pinheirinhos em cima do mapa (S.up): derrete, racha com luz de cobre e solta pedras de cobre e de ferro.",
+   "foto": "fotos/cenarios-guerra-de-toledo-peninsulaGelada.jpg",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "sets/mapa.js de videos/guerra-de-toledo",
+   "pedir": "usa a península congelada, do vídeo guerra-de-toledo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/guerra-de-toledo-cabanaStickney",
+   "categoria": "cenarios",
+   "chave": "guerra-de-toledo-cabanaStickney",
+   "nome": "Cabana de troncos (sem varal)",
+   "sobre": "A casa de troncos do sítio, com a porta que abre e a janela de cortina vermelha.",
+   "foto": "fotos/cenarios-guerra-de-toledo-cabanaStickney.jpg",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "sets/colonia.js de videos/guerra-de-toledo",
+   "pedir": "usa cabana de troncos (sem varal), do vídeo guerra-de-toledo, no vídeo novo"
+  },
+  {
+   "id": "cenarios/guerra-de-toledo-campoFutebol",
+   "categoria": "cenarios",
+   "chave": "guerra-de-toledo-campoFutebol",
+   "nome": "Campo de futebol antigo",
+   "sobre": "O campo de batalha riscado com as linhas de jarda e as traves amarelas.",
+   "foto": "fotos/cenarios-guerra-de-toledo-campoFutebol.jpg",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "sets/colonia.js de videos/guerra-de-toledo",
+   "pedir": "usa campo de futebol antigo, do vídeo guerra-de-toledo, no vídeo novo"
+  },
+  {
+   "id": "pecas/jarro-jarro",
+   "categoria": "pecas",
+   "chave": "jarro-jarro",
+   "nome": "O jarro dos dragões",
+   "sobre": "Modelo de metal que abre ao meio, com dragões, sapos e o pêndulo.",
+   "foto": "fotos/pecas-jarro-jarro.jpg",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "lib/jarro.js de videos/jarro",
+   "pedir": "usa o jarro dos dragões, do vídeo jarro, no vídeo novo"
+  },
+  {
+   "id": "pecas/ferrovia-trem",
+   "categoria": "pecas",
+   "chave": "ferrovia-trem",
+   "nome": "Trem a vapor",
+   "sobre": "Locomotiva e vagões com fumaça, em lib/trem.js.",
+   "foto": "fotos/pecas-ferrovia-trem.jpg",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "criaTrem, de lib/trem.js em videos/ferrovia",
+   "pedir": "usa trem a vapor, do vídeo ferrovia, no vídeo novo"
+  },
+  {
+   "id": "pecas/avesso-navio",
+   "categoria": "pecas",
+   "chave": "avesso-navio",
+   "nome": "Frota de navios",
+   "sobre": "Um navio de geometria única, repetido em instâncias.",
+   "foto": "fotos/pecas-avesso-navio.jpg",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "criaFrota, de lib/mundo.js em videos/avesso",
+   "pedir": "usa frota de navios, do vídeo avesso, no vídeo novo"
+  },
+  {
+   "id": "pecas/bala-lupaDaBala",
+   "categoria": "pecas",
+   "chave": "bala-lupaDaBala",
+   "nome": "A lupa com a bala dormindo",
+   "sobre": "Uma lupa na coxa, com a bala de travesseiro lá dentro. Serve de piada pra qualquer coisa escondida.",
+   "foto": "fotos/pecas-bala-lupaDaBala.jpg",
+   "videos": [
+    "bala"
+   ],
+   "uso": "bolhaBala, de film.js em videos/bala",
+   "pedir": "usa a lupa com a bala dormindo, do vídeo bala, no vídeo novo"
+  },
+  {
+   "id": "pecas/arroz-da-vo-arrozVoando",
+   "categoria": "pecas",
+   "chave": "arroz-da-vo-arrozVoando",
+   "nome": "Arroz voando",
+   "sobre": "Grãos que saem da mão num fio, caem no chão e formam o montinho.",
+   "foto": "fotos/pecas-arroz-da-vo-arrozVoando.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "S.arroz, de sets/bairro.js em videos/arroz-da-vo",
+   "pedir": "usa arroz voando, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "pecas/arroz-da-vo-sombrinha",
+   "categoria": "pecas",
+   "chave": "arroz-da-vo-sombrinha",
+   "nome": "A sombrinha que abre",
+   "sobre": "Item de mão: fechada é um rolinho com cabo de gancho; aberta vira cúpula de gomos.",
+   "foto": "fotos/pecas-arroz-da-vo-sombrinha.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "tipo 'sombrinha', de lib/boneco.js em videos/arroz-da-vo",
+   "pedir": "usa a sombrinha que abre, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "pecas/arroz-da-vo-olhoMagico",
+   "categoria": "pecas",
+   "chave": "arroz-da-vo-olhoMagico",
+   "nome": "Pelo olho mágico",
+   "sobre": "A máscara redonda com reflexo por cima da lente bem aberta.",
+   "foto": "fotos/pecas-arroz-da-vo-olhoMagico.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "olhoMagico, de film.js em videos/arroz-da-vo",
+   "pedir": "usa pelo olho mágico, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "pecas/arroz-da-vo-telaDoCelular",
+   "categoria": "pecas",
+   "chave": "arroz-da-vo-telaDoCelular",
+   "nome": "A foto na tela do celular",
+   "sobre": "A moldura do celular, com o botão de foto, por cima da cena.",
+   "foto": "fotos/pecas-arroz-da-vo-telaDoCelular.jpg",
+   "videos": [
+    "arroz-da-vo"
+   ],
+   "uso": "telaCelular, de film.js em videos/arroz-da-vo",
+   "pedir": "usa a foto na tela do celular, do vídeo arroz-da-vo, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-chuvaParada",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-chuvaParada",
+   "nome": "A chuva que para no ar",
+   "sobre": "Gotas em 3D com relógio próprio: caem riscando, desaceleram e ficam paradas, redondas e brilhando na luz do poste; dá pra abrir um túnel nelas.",
+   "foto": "fotos/pecas-vendedor-de-minutos-chuvaParada.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "S.chuva, de sets/ponto.js em videos/vendedor-de-minutos",
+   "pedir": "usa a chuva que para no ar, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-bilheteCinza",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-bilheteCinza",
+   "nome": "O bilhete que vira cinza",
+   "sobre": "Item de mão: o bilhete de 1 minuto com carimbo e canhoto, que vira (mostra o verso escrito à mão) e queima da ponta, com a borda acesa e as cinzas subindo.",
+   "foto": "fotos/pecas-vendedor-de-minutos-bilheteCinza.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "tipo 'bilhete', de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa o bilhete que vira cinza, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-placaPapelao",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-placaPapelao",
+   "nome": "A placa de papelão",
+   "sobre": "Item de mão: a placa MINUTOS / R$ 5 escrita a pincel, molhada nas bordas.",
+   "foto": "fotos/pecas-vendedor-de-minutos-placaPapelao.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "tipo 'placa', de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa a placa de papelão, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-pulseira",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-pulseira",
+   "nome": "A pulseirinha de miçangas",
+   "sobre": "No pulso de qualquer boneco, com as cores e o quanto desbotou.",
+   "foto": "fotos/pecas-vendedor-de-minutos-pulseira.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "pulseira, de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa a pulseirinha de miçangas, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-envelhecer",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-envelhecer",
+   "nome": "Envelhecendo na frente da câmera",
+   "sobre": "Uma ficha no meio do caminho entre duas: o cabelo embranquece, as rugas aparecem e a roupa desbota.",
+   "foto": "fotos/pecas-vendedor-de-minutos-envelhecer.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "mixFicha, de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa envelhecendo na frente da câmera, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-cachorro",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-cachorro",
+   "nome": "O vira-lata caramelo pulando",
+   "sobre": "O cachorro no meio do pulo, de orelha voando e língua de fora.",
+   "foto": "fotos/pecas-vendedor-de-minutos-cachorro.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "ficha 'cachorro', de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa o vira-lata caramelo pulando, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-pombo",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-pombo",
+   "nome": "O pombo no meio do voo",
+   "sobre": "O pombo de olho arregalado, parado com as asas abertas.",
+   "foto": "fotos/pecas-vendedor-de-minutos-pombo.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "ficha 'pombo', de lib/boneco.js em videos/vendedor-de-minutos",
+   "pedir": "usa o pombo no meio do voo, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/vendedor-de-minutos-maca",
+   "categoria": "pecas",
+   "chave": "vendedor-de-minutos-maca",
+   "nome": "A maca com o soro",
+   "sobre": "A maca de hospital que anda, com o suporte do soro e a bolsa.",
+   "foto": "fotos/pecas-vendedor-de-minutos-maca.jpg",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "S.maca, de sets/ponto.js em videos/vendedor-de-minutos",
+   "pedir": "usa a maca com o soro, do vídeo vendedor-de-minutos, no vídeo novo"
+  },
+  {
+   "id": "pecas/sino-do-cemiterio-sinoTumulo",
+   "categoria": "pecas",
+   "chave": "sino-do-cemiterio-sinoTumulo",
+   "nome": "Sino de caixão",
+   "sobre": "Sino de bronze torneado num poste de ferro, que balança com o badalo.",
+   "foto": "fotos/pecas-sino-do-cemiterio-sinoTumulo.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "criaSino, de sets/cemiterio.js em videos/sino-do-cemiterio",
+   "pedir": "usa sino de caixão, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "pecas/sino-do-cemiterio-jornalVitoriano",
+   "categoria": "pecas",
+   "chave": "sino-do-cemiterio-jornalVitoriano",
+   "nome": "Jornal que voa",
+   "sobre": "The Daily Gloom, com manchete trocável.",
+   "foto": "fotos/pecas-sino-do-cemiterio-jornalVitoriano.jpg",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "texJornal e S.jornais, de sets/cemiterio.js",
+   "pedir": "usa jornal que voa, do vídeo sino-do-cemiterio, no vídeo novo"
+  },
+  {
+   "id": "pecas/turco-do-xadrez-xadrez3d",
+   "categoria": "pecas",
+   "chave": "turco-do-xadrez-xadrez3d",
+   "nome": "Peças de xadrez",
+   "sobre": "As 32 peças torneadas (peão, torre, cavalo, bispo, dama e rei), brancas e escuras.",
+   "foto": "fotos/pecas-turco-do-xadrez-xadrez3d.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "geoPeca e S.pecas, de sets/salao.js em videos/turco-do-xadrez",
+   "pedir": "usa peças de xadrez, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "pecas/turco-do-xadrez-engrenagens",
+   "categoria": "pecas",
+   "chave": "turco-do-xadrez-engrenagens",
+   "nome": "Engrenagens de latão",
+   "sobre": "Rodas dentadas que giram com o tempo (S.engrenagens).",
+   "foto": "fotos/pecas-turco-do-xadrez-engrenagens.jpg",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "geoEngrenagem, de sets/salao.js",
+   "pedir": "usa engrenagens de latão, do vídeo turco-do-xadrez, no vídeo novo"
+  },
+  {
+   "id": "pecas/guerra-de-toledo-cordaCaboGuerra",
+   "categoria": "pecas",
+   "chave": "guerra-de-toledo-cordaCaboGuerra",
+   "nome": "Cabo de guerra",
+   "sobre": "A corda que liga dois pontos do mundo (S.corda).",
+   "foto": "fotos/pecas-guerra-de-toledo-cordaCaboGuerra.jpg",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "S.corda, de sets/mapa.js em videos/guerra-de-toledo",
+   "pedir": "usa cabo de guerra, do vídeo guerra-de-toledo, no vídeo novo"
+  },
+  {
+   "id": "personagens/lerdao",
+   "categoria": "personagens",
+   "chave": "lerdao",
+   "nome": "Lerdão",
+   "foto": "elenco/lerdao.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.lerdao, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Lerdão no vídeo"
+  },
+  {
+   "id": "personagens/voce",
+   "categoria": "personagens",
+   "chave": "voce",
+   "nome": "Você",
+   "foto": "elenco/voce.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.voce, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Você no vídeo"
+  },
+  {
+   "id": "personagens/cartola",
+   "categoria": "personagens",
+   "chave": "cartola",
+   "nome": "Homem de cartola",
+   "foto": "elenco/cartola.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.cartola, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Homem de cartola no vídeo"
+  },
+  {
+   "id": "personagens/xadrez",
+   "categoria": "personagens",
+   "chave": "xadrez",
+   "nome": "Camisa xadrez",
+   "foto": "elenco/xadrez.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.xadrez, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Camisa xadrez no vídeo"
+  },
+  {
+   "id": "personagens/moca",
+   "categoria": "personagens",
+   "chave": "moca",
+   "nome": "A moça",
+   "foto": "elenco/moca.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.moca, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa a moça no vídeo"
+  },
+  {
+   "id": "personagens/barman",
+   "categoria": "personagens",
+   "chave": "barman",
+   "nome": "O barman",
+   "foto": "elenco/barman.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.barman, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o barman no vídeo"
+  },
+  {
+   "id": "personagens/escrivao",
+   "categoria": "personagens",
+   "chave": "escrivao",
+   "nome": "O escrivão",
+   "foto": "elenco/escrivao.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.escrivao, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o escrivão no vídeo"
+  },
+  {
+   "id": "personagens/escrivaoVelho",
+   "categoria": "personagens",
+   "chave": "escrivaoVelho",
+   "nome": "O escrivão velho",
+   "foto": "elenco/escrivaoVelho.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.escrivaoVelho, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o escrivão velho no vídeo"
+  },
+  {
+   "id": "personagens/zhang",
+   "categoria": "personagens",
+   "chave": "zhang",
+   "nome": "Zhang Heng",
+   "foto": "elenco/zhang.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.zhang, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Zhang Heng no vídeo"
+  },
+  {
+   "id": "personagens/imperador",
+   "categoria": "personagens",
+   "chave": "imperador",
+   "nome": "O imperador",
+   "foto": "elenco/imperador.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.imperador, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o imperador no vídeo"
+  },
+  {
+   "id": "personagens/gordo",
+   "categoria": "personagens",
+   "chave": "gordo",
+   "nome": "Ministro gordo",
+   "foto": "elenco/gordo.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.gordo, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ministro gordo no vídeo"
+  },
+  {
+   "id": "personagens/magro",
+   "categoria": "personagens",
+   "chave": "magro",
+   "nome": "Ministro magro",
+   "foto": "elenco/magro.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.magro, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ministro magro no vídeo"
+  },
+  {
+   "id": "personagens/guarda",
+   "categoria": "personagens",
+   "chave": "guarda",
+   "nome": "O guarda",
+   "foto": "elenco/guarda.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.guarda, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o guarda no vídeo"
+  },
+  {
+   "id": "personagens/mensageiro",
+   "categoria": "personagens",
+   "chave": "mensageiro",
+   "nome": "O mensageiro",
+   "foto": "elenco/mensageiro.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.mensageiro, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o mensageiro no vídeo"
+  },
+  {
+   "id": "personagens/heroi",
+   "categoria": "personagens",
+   "chave": "heroi",
+   "nome": "O engenheiro",
+   "foto": "elenco/heroi.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.heroi, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o engenheiro no vídeo"
+  },
+  {
+   "id": "personagens/chefe",
+   "categoria": "personagens",
+   "chave": "chefe",
+   "nome": "O chefe",
+   "foto": "elenco/chefe.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.chefe, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o chefe no vídeo"
+  },
+  {
+   "id": "personagens/rival",
+   "categoria": "personagens",
+   "chave": "rival",
+   "nome": "O rival",
+   "foto": "elenco/rival.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.rival, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o rival no vídeo"
+  },
+  {
+   "id": "personagens/soldador",
+   "categoria": "personagens",
+   "chave": "soldador",
+   "nome": "O soldador",
+   "foto": "elenco/soldador.png",
+   "videos": [],
+   "uso": "FICHAS.soldador, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o soldador no vídeo"
+  },
+  {
+   "id": "personagens/ze",
+   "categoria": "personagens",
+   "chave": "ze",
+   "nome": "Zé",
+   "foto": "elenco/ze.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ze, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Zé no vídeo"
+  },
+  {
+   "id": "personagens/ivan",
+   "categoria": "personagens",
+   "chave": "ivan",
+   "nome": "Ivan",
+   "foto": "elenco/ivan.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ivan, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ivan no vídeo"
+  },
+  {
+   "id": "personagens/velhinho",
+   "categoria": "personagens",
+   "chave": "velhinho",
+   "nome": "O velhinho",
+   "foto": "elenco/velhinho.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.velhinho, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o velhinho no vídeo"
+  },
+  {
+   "id": "personagens/soldada",
+   "categoria": "personagens",
+   "chave": "soldada",
+   "nome": "Soldada",
+   "foto": "elenco/soldada.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.soldada, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Soldada no vídeo"
+  },
+  {
+   "id": "personagens/mocinha",
+   "categoria": "personagens",
+   "chave": "mocinha",
+   "nome": "Mocinha",
+   "foto": "elenco/mocinha.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.mocinha, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Mocinha no vídeo"
+  },
+  {
+   "id": "personagens/sarg",
+   "categoria": "personagens",
+   "chave": "sarg",
+   "nome": "Sarg",
+   "foto": "elenco/sarg.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.sarg, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Sarg no vídeo"
+  },
+  {
+   "id": "personagens/barb1",
+   "categoria": "personagens",
+   "chave": "barb1",
+   "nome": "Barb1",
+   "foto": "elenco/barb1.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.barb1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Barb1 no vídeo"
+  },
+  {
+   "id": "personagens/barb2",
+   "categoria": "personagens",
+   "chave": "barb2",
+   "nome": "Barb2",
+   "foto": "elenco/barb2.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.barb2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Barb2 no vídeo"
+  },
+  {
+   "id": "personagens/barb3",
+   "categoria": "personagens",
+   "chave": "barb3",
+   "nome": "Barb3",
+   "foto": "elenco/barb3.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.barb3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Barb3 no vídeo"
+  },
+  {
+   "id": "personagens/barb4",
+   "categoria": "personagens",
+   "chave": "barb4",
+   "nome": "Barb4",
+   "foto": "elenco/barb4.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.barb4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Barb4 no vídeo"
+  },
+  {
+   "id": "personagens/ing1",
+   "categoria": "personagens",
+   "chave": "ing1",
+   "nome": "Ing1",
+   "foto": "elenco/ing1.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.ing1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ing1 no vídeo"
+  },
+  {
+   "id": "personagens/medico",
+   "categoria": "personagens",
+   "chave": "medico",
+   "nome": "Medico",
+   "foto": "elenco/medico.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.medico, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Medico no vídeo"
+  },
+  {
+   "id": "personagens/doutor",
+   "categoria": "personagens",
+   "chave": "doutor",
+   "nome": "Doutor",
+   "foto": "elenco/doutor.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.doutor, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Doutor no vídeo"
+  },
+  {
+   "id": "personagens/revere",
+   "categoria": "personagens",
+   "chave": "revere",
+   "nome": "Revere",
+   "foto": "elenco/revere.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.revere, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Revere no vídeo"
+  },
+  {
+   "id": "personagens/velhinha",
+   "categoria": "personagens",
+   "chave": "velhinha",
+   "nome": "Velhinha",
+   "foto": "elenco/velhinha.png",
+   "videos": [
+    "bala"
+   ],
+   "uso": "FICHAS.velhinha, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Velhinha no vídeo"
+  },
+  {
+   "id": "personagens/vo",
+   "categoria": "personagens",
+   "chave": "vo",
+   "nome": "Vo",
+   "foto": "elenco/vo.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.vo, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Vo no vídeo"
+  },
+  {
+   "id": "personagens/juninho",
+   "categoria": "personagens",
+   "chave": "juninho",
+   "nome": "Juninho",
+   "foto": "elenco/juninho.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en",
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.juninho, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Juninho no vídeo"
+  },
+  {
+   "id": "personagens/valdir",
+   "categoria": "personagens",
+   "chave": "valdir",
+   "nome": "Valdir",
+   "foto": "elenco/valdir.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.valdir, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Valdir no vídeo"
+  },
+  {
+   "id": "personagens/caixa",
+   "categoria": "personagens",
+   "chave": "caixa",
+   "nome": "Caixa",
+   "foto": "elenco/caixa.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.caixa, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Caixa no vídeo"
+  },
+  {
+   "id": "personagens/z1",
+   "categoria": "personagens",
+   "chave": "z1",
+   "nome": "Z1",
+   "foto": "elenco/z1.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z1 no vídeo"
+  },
+  {
+   "id": "personagens/z2",
+   "categoria": "personagens",
+   "chave": "z2",
+   "nome": "Z2",
+   "foto": "elenco/z2.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z2 no vídeo"
+  },
+  {
+   "id": "personagens/z3",
+   "categoria": "personagens",
+   "chave": "z3",
+   "nome": "Z3",
+   "foto": "elenco/z3.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z3 no vídeo"
+  },
+  {
+   "id": "personagens/z4",
+   "categoria": "personagens",
+   "chave": "z4",
+   "nome": "Z4",
+   "foto": "elenco/z4.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z4 no vídeo"
+  },
+  {
+   "id": "personagens/z5",
+   "categoria": "personagens",
+   "chave": "z5",
+   "nome": "Z5",
+   "foto": "elenco/z5.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z5, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z5 no vídeo"
+  },
+  {
+   "id": "personagens/z6",
+   "categoria": "personagens",
+   "chave": "z6",
+   "nome": "Z6",
+   "foto": "elenco/z6.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z6, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z6 no vídeo"
+  },
+  {
+   "id": "personagens/z7",
+   "categoria": "personagens",
+   "chave": "z7",
+   "nome": "Z7",
+   "foto": "elenco/z7.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.z7, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z7 no vídeo"
+  },
+  {
+   "id": "personagens/z8",
+   "categoria": "personagens",
+   "chave": "z8",
+   "nome": "Z8",
+   "foto": "elenco/z8.png",
+   "videos": [],
+   "uso": "FICHAS.z8, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Z8 no vídeo"
+  },
+  {
+   "id": "personagens/valdirZ",
+   "categoria": "personagens",
+   "chave": "valdirZ",
+   "nome": "ValdirZ",
+   "foto": "elenco/valdirZ.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.valdirZ, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa ValdirZ no vídeo"
+  },
+  {
+   "id": "personagens/gravura",
+   "categoria": "personagens",
+   "chave": "gravura",
+   "nome": "Gravura",
+   "foto": "elenco/gravura.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.gravura, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Gravura no vídeo"
+  },
+  {
+   "id": "personagens/valdirMeio",
+   "categoria": "personagens",
+   "chave": "valdirMeio",
+   "nome": "ValdirMeio",
+   "foto": "elenco/valdirMeio.png",
+   "videos": [
+    "arroz-da-vo",
+    "arroz-da-vo-en"
+   ],
+   "uso": "FICHAS.valdirMeio, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa ValdirMeio no vídeo"
+  },
+  {
+   "id": "personagens/rafael",
+   "categoria": "personagens",
+   "chave": "rafael",
+   "nome": "Rafael",
+   "foto": "elenco/rafael.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.rafael, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Rafael no vídeo"
+  },
+  {
+   "id": "personagens/rafaelVelho",
+   "categoria": "personagens",
+   "chave": "rafaelVelho",
+   "nome": "RafaelVelho",
+   "foto": "elenco/rafaelVelho.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.rafaelVelho, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa RafaelVelho no vídeo"
+  },
+  {
+   "id": "personagens/velho",
+   "categoria": "personagens",
+   "chave": "velho",
+   "nome": "Velho",
+   "foto": "elenco/velho.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.velho, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Velho no vídeo"
+  },
+  {
+   "id": "personagens/bia",
+   "categoria": "personagens",
+   "chave": "bia",
+   "nome": "Bia",
+   "foto": "elenco/bia.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.bia, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Bia no vídeo"
+  },
+  {
+   "id": "personagens/bia18",
+   "categoria": "personagens",
+   "chave": "bia18",
+   "nome": "Bia18",
+   "foto": "elenco/bia18.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.bia18, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Bia18 no vídeo"
+  },
+  {
+   "id": "personagens/homem",
+   "categoria": "personagens",
+   "chave": "homem",
+   "nome": "Homem",
+   "foto": "elenco/homem.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.homem, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Homem no vídeo"
+  },
+  {
+   "id": "personagens/enf1",
+   "categoria": "personagens",
+   "chave": "enf1",
+   "nome": "Enf1",
+   "foto": "elenco/enf1.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.enf1, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Enf1 no vídeo"
+  },
+  {
+   "id": "personagens/enf2",
+   "categoria": "personagens",
+   "chave": "enf2",
+   "nome": "Enf2",
+   "foto": "elenco/enf2.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.enf2, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Enf2 no vídeo"
+  },
+  {
+   "id": "personagens/enfermeira",
+   "categoria": "personagens",
+   "chave": "enfermeira",
+   "nome": "Enfermeira",
+   "foto": "elenco/enfermeira.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.enfermeira, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Enfermeira no vídeo"
+  },
+  {
+   "id": "personagens/ped1",
+   "categoria": "personagens",
+   "chave": "ped1",
+   "nome": "Ped1",
+   "foto": "elenco/ped1.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.ped1, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Ped1 no vídeo"
+  },
+  {
+   "id": "personagens/ped2",
+   "categoria": "personagens",
+   "chave": "ped2",
+   "nome": "Ped2",
+   "foto": "elenco/ped2.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.ped2, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Ped2 no vídeo"
+  },
+  {
+   "id": "personagens/ped3",
+   "categoria": "personagens",
+   "chave": "ped3",
+   "nome": "Ped3",
+   "foto": "elenco/ped3.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.ped3, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Ped3 no vídeo"
+  },
+  {
+   "id": "personagens/ped4",
+   "categoria": "personagens",
+   "chave": "ped4",
+   "nome": "Ped4",
+   "foto": "elenco/ped4.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.ped4, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Ped4 no vídeo"
+  },
+  {
+   "id": "personagens/crianca",
+   "categoria": "personagens",
+   "chave": "crianca",
+   "nome": "Crianca",
+   "foto": "elenco/crianca.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.crianca, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Crianca no vídeo"
+  },
+  {
+   "id": "personagens/cachorro",
+   "categoria": "personagens",
+   "chave": "cachorro",
+   "nome": "Cachorro",
+   "foto": "elenco/cachorro.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.cachorro, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Cachorro no vídeo"
+  },
+  {
+   "id": "personagens/pombo",
+   "categoria": "personagens",
+   "chave": "pombo",
+   "nome": "Pombo",
+   "foto": "elenco/pombo.png",
+   "videos": [
+    "vendedor-de-minutos"
+   ],
+   "uso": "FICHAS.pombo, do lib/boneco.js de videos/vendedor-de-minutos",
+   "pedir": "usa Pombo no vídeo"
+  },
+  {
+   "id": "personagens/silas",
+   "categoria": "personagens",
+   "chave": "silas",
+   "nome": "Silas, o vigia",
+   "foto": "elenco/silas.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.silas, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Silas, o vigia no vídeo"
+  },
+  {
+   "id": "personagens/grimsby",
+   "categoria": "personagens",
+   "chave": "grimsby",
+   "nome": "Sr. Grimsby",
+   "foto": "elenco/grimsby.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.grimsby, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Sr. Grimsby no vídeo"
+  },
+  {
+   "id": "personagens/bull",
+   "categoria": "personagens",
+   "chave": "bull",
+   "nome": "Bull Briggs",
+   "foto": "elenco/bull.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.bull, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Bull Briggs no vídeo"
+  },
+  {
+   "id": "personagens/bullRingue",
+   "categoria": "personagens",
+   "chave": "bullRingue",
+   "nome": "Bull Briggs no ringue",
+   "foto": "elenco/bullRingue.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.bullRingue, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Bull Briggs no ringue no vídeo"
+  },
+  {
+   "id": "personagens/morto",
+   "categoria": "personagens",
+   "chave": "morto",
+   "nome": "O morto do caixão",
+   "foto": "elenco/morto.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.morto, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o morto do caixão no vídeo"
+  },
+  {
+   "id": "personagens/doutorV",
+   "categoria": "personagens",
+   "chave": "doutorV",
+   "nome": "O doutor de monóculo",
+   "foto": "elenco/doutorV.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.doutorV, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o doutor de monóculo no vídeo"
+  },
+  {
+   "id": "personagens/juiz",
+   "categoria": "personagens",
+   "chave": "juiz",
+   "nome": "O juiz de boxe",
+   "foto": "elenco/juiz.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.juiz, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o juiz de boxe no vídeo"
+  },
+  {
+   "id": "personagens/pugil",
+   "categoria": "personagens",
+   "chave": "pugil",
+   "nome": "O pugilista",
+   "foto": "elenco/pugil.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.pugil, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o pugilista no vídeo"
+  },
+  {
+   "id": "personagens/corvo",
+   "categoria": "personagens",
+   "chave": "corvo",
+   "nome": "Corvo",
+   "foto": "elenco/corvo.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.corvo, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Corvo no vídeo"
+  },
+  {
+   "id": "personagens/gato",
+   "categoria": "personagens",
+   "chave": "gato",
+   "nome": "Gatinho",
+   "foto": "elenco/gato.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.gato, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Gatinho no vídeo"
+  },
+  {
+   "id": "personagens/kempelen",
+   "categoria": "personagens",
+   "chave": "kempelen",
+   "nome": "Wolfgang von Kempelen",
+   "foto": "elenco/kempelen.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.kempelen, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Wolfgang von Kempelen no vídeo"
+  },
+  {
+   "id": "personagens/imperatriz",
+   "categoria": "personagens",
+   "chave": "imperatriz",
+   "nome": "A imperatriz Maria Teresa",
+   "foto": "elenco/imperatriz.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.imperatriz, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa a imperatriz maria teresa no vídeo"
+  },
+  {
+   "id": "personagens/magico",
+   "categoria": "personagens",
+   "chave": "magico",
+   "nome": "O mágico francês",
+   "foto": "elenco/magico.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.magico, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o mágico francês no vídeo"
+  },
+  {
+   "id": "personagens/turco",
+   "categoria": "personagens",
+   "chave": "turco",
+   "nome": "O Turco (boneco de madeira)",
+   "foto": "elenco/turco.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.turco, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o turco (boneco de madeira) no vídeo"
+  },
+  {
+   "id": "personagens/operador",
+   "categoria": "personagens",
+   "chave": "operador",
+   "nome": "O mestre escondido",
+   "foto": "elenco/operador.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.operador, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o mestre escondido no vídeo"
+  },
+  {
+   "id": "personagens/napoleao",
+   "categoria": "personagens",
+   "chave": "napoleao",
+   "nome": "Napoleão",
+   "foto": "elenco/napoleao.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.napoleao, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Napoleão no vídeo"
+  },
+  {
+   "id": "personagens/franklin",
+   "categoria": "personagens",
+   "chave": "franklin",
+   "nome": "Benjamin Franklin",
+   "foto": "elenco/franklin.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.franklin, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Benjamin Franklin no vídeo"
+  },
+  {
+   "id": "personagens/maelzel",
+   "categoria": "personagens",
+   "chave": "maelzel",
+   "nome": "Maelzel, o showman",
+   "foto": "elenco/maelzel.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.maelzel, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Maelzel, o showman no vídeo"
+  },
+  {
+   "id": "personagens/poe",
+   "categoria": "personagens",
+   "chave": "poe",
+   "nome": "Edgar Allan Poe",
+   "foto": "elenco/poe.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.poe, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Edgar Allan Poe no vídeo"
+  },
+  {
+   "id": "personagens/bracoTurco",
+   "categoria": "personagens",
+   "chave": "bracoTurco",
+   "nome": "O braço do Turco",
+   "foto": "elenco/bracoTurco.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.bracoTurco, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o braço do turco no vídeo"
+  },
+  {
+   "id": "personagens/mason",
+   "categoria": "personagens",
+   "chave": "mason",
+   "nome": "Stevens T. Mason",
+   "foto": "elenco/mason.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.mason, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Stevens T. Mason no vídeo"
+  },
+  {
+   "id": "personagens/lucas",
+   "categoria": "personagens",
+   "chave": "lucas",
+   "nome": "Robert Lucas",
+   "foto": "elenco/lucas.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.lucas, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Robert Lucas no vídeo"
+  },
+  {
+   "id": "personagens/wood",
+   "categoria": "personagens",
+   "chave": "wood",
+   "nome": "Joseph Wood, ajudante de xerife",
+   "foto": "elenco/wood.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.wood, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Joseph Wood, ajudante de xerife no vídeo"
+  },
+  {
+   "id": "personagens/one",
+   "categoria": "personagens",
+   "chave": "one",
+   "nome": "One Stickney",
+   "foto": "elenco/one.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.one, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa One Stickney no vídeo"
+  },
+  {
+   "id": "personagens/two",
+   "categoria": "personagens",
+   "chave": "two",
+   "nome": "Two Stickney",
+   "foto": "elenco/two.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.two, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Two Stickney no vídeo"
+  },
+  {
+   "id": "personagens/stickney",
+   "categoria": "personagens",
+   "chave": "stickney",
+   "nome": "Major Stickney",
+   "foto": "elenco/stickney.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.stickney, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Major Stickney no vídeo"
+  },
+  {
+   "id": "personagens/wisco",
+   "categoria": "personagens",
+   "chave": "wisco",
+   "nome": "O rapaz de Wisconsin",
+   "foto": "elenco/wisco.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.wisco, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa o rapaz de wisconsin no vídeo"
+  },
+  {
+   "id": "personagens/masonBola",
+   "categoria": "personagens",
+   "chave": "masonBola",
+   "nome": "Mason de capacete",
+   "foto": "elenco/masonBola.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.masonBola, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Mason de capacete no vídeo"
+  },
+  {
+   "id": "personagens/lucasBola",
+   "categoria": "personagens",
+   "chave": "lucasBola",
+   "nome": "Lucas de capacete",
+   "foto": "elenco/lucasBola.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.lucasBola, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Lucas de capacete no vídeo"
+  },
+  {
+   "id": "bichos/cavalo",
+   "categoria": "bichos",
+   "chave": "cavalo",
+   "nome": "Cavalo",
+   "foto": "elenco/cavalo.png",
+   "videos": [
+    "jarro",
+    "bala"
+   ],
+   "uso": "FICHAS.cavalo, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Cavalo no vídeo"
+  },
+  {
+   "id": "bichos/pinguim",
+   "categoria": "bichos",
+   "chave": "pinguim",
+   "nome": "Pinguim",
+   "foto": "elenco/pinguim.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.pinguim, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Pinguim no vídeo"
+  },
+  {
+   "id": "bichos/camelo",
+   "categoria": "bichos",
+   "chave": "camelo",
+   "nome": "Camelo",
+   "foto": "elenco/camelo.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.camelo, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Camelo no vídeo"
+  },
+  {
+   "id": "figurantes/povo1",
+   "categoria": "figurantes",
+   "chave": "povo1",
+   "nome": "Gente da cidade 1",
+   "foto": "elenco/povo1.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.povo1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Gente da cidade 1 no vídeo"
+  },
+  {
+   "id": "figurantes/povo2",
+   "categoria": "figurantes",
+   "chave": "povo2",
+   "nome": "Gente da cidade 2",
+   "foto": "elenco/povo2.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.povo2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Gente da cidade 2 no vídeo"
+  },
+  {
+   "id": "figurantes/povo3",
+   "categoria": "figurantes",
+   "chave": "povo3",
+   "nome": "Gente da cidade 3",
+   "foto": "elenco/povo3.png",
+   "videos": [
+    "duelo"
+   ],
+   "uso": "FICHAS.povo3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Gente da cidade 3 no vídeo"
+  },
+  {
+   "id": "figurantes/ministro3",
+   "categoria": "figurantes",
+   "chave": "ministro3",
+   "nome": "Ministro 3",
+   "foto": "elenco/ministro3.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.ministro3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ministro 3 no vídeo"
+  },
+  {
+   "id": "figurantes/ministro4",
+   "categoria": "figurantes",
+   "chave": "ministro4",
+   "nome": "Ministro 4",
+   "foto": "elenco/ministro4.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.ministro4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ministro 4 no vídeo"
+  },
+  {
+   "id": "figurantes/ministro5",
+   "categoria": "figurantes",
+   "chave": "ministro5",
+   "nome": "Ministro 5",
+   "foto": "elenco/ministro5.png",
+   "videos": [
+    "jarro"
+   ],
+   "uso": "FICHAS.ministro5, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Ministro 5 no vídeo"
+  },
+  {
+   "id": "figurantes/velho1",
+   "categoria": "figurantes",
+   "chave": "velho1",
+   "nome": "Velho do vilarejo 1",
+   "foto": "elenco/velho1.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.velho1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Velho do vilarejo 1 no vídeo"
+  },
+  {
+   "id": "figurantes/velho2",
+   "categoria": "figurantes",
+   "chave": "velho2",
+   "nome": "Velho do vilarejo 2",
+   "foto": "elenco/velho2.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.velho2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Velho do vilarejo 2 no vídeo"
+  },
+  {
+   "id": "figurantes/velho3",
+   "categoria": "figurantes",
+   "chave": "velho3",
+   "nome": "Velho do vilarejo 3",
+   "foto": "elenco/velho3.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.velho3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Velho do vilarejo 3 no vídeo"
+  },
+  {
+   "id": "figurantes/pass1",
+   "categoria": "figurantes",
+   "chave": "pass1",
+   "nome": "Passageiro 1",
+   "foto": "elenco/pass1.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 1 no vídeo"
+  },
+  {
+   "id": "figurantes/pass2",
+   "categoria": "figurantes",
+   "chave": "pass2",
+   "nome": "Passageiro 2",
+   "foto": "elenco/pass2.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 2 no vídeo"
+  },
+  {
+   "id": "figurantes/pass3",
+   "categoria": "figurantes",
+   "chave": "pass3",
+   "nome": "Passageiro 3",
+   "foto": "elenco/pass3.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 3 no vídeo"
+  },
+  {
+   "id": "figurantes/pass4",
+   "categoria": "figurantes",
+   "chave": "pass4",
+   "nome": "Passageiro 4",
+   "foto": "elenco/pass4.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 4 no vídeo"
+  },
+  {
+   "id": "figurantes/pass5",
+   "categoria": "figurantes",
+   "chave": "pass5",
+   "nome": "Passageiro 5",
+   "foto": "elenco/pass5.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass5, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 5 no vídeo"
+  },
+  {
+   "id": "figurantes/pass6",
+   "categoria": "figurantes",
+   "chave": "pass6",
+   "nome": "Passageiro 6",
+   "foto": "elenco/pass6.png",
+   "videos": [
+    "ferrovia"
+   ],
+   "uso": "FICHAS.pass6, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Passageiro 6 no vídeo"
+  },
+  {
+   "id": "figurantes/sib1",
+   "categoria": "figurantes",
+   "chave": "sib1",
+   "nome": "Siberiano 1",
+   "foto": "elenco/sib1.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.sib1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Siberiano 1 no vídeo"
+  },
+  {
+   "id": "figurantes/sib2",
+   "categoria": "figurantes",
+   "chave": "sib2",
+   "nome": "Siberiano 2",
+   "foto": "elenco/sib2.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.sib2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Siberiano 2 no vídeo"
+  },
+  {
+   "id": "figurantes/sib3",
+   "categoria": "figurantes",
+   "chave": "sib3",
+   "nome": "Siberiano 3",
+   "foto": "elenco/sib3.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.sib3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Siberiano 3 no vídeo"
+  },
+  {
+   "id": "figurantes/sib4",
+   "categoria": "figurantes",
+   "chave": "sib4",
+   "nome": "Siberiano 4",
+   "foto": "elenco/sib4.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.sib4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Siberiano 4 no vídeo"
+  },
+  {
+   "id": "figurantes/rio1",
+   "categoria": "figurantes",
+   "chave": "rio1",
+   "nome": "Carioca 1",
+   "foto": "elenco/rio1.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.rio1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Carioca 1 no vídeo"
+  },
+  {
+   "id": "figurantes/rio2",
+   "categoria": "figurantes",
+   "chave": "rio2",
+   "nome": "Carioca 2",
+   "foto": "elenco/rio2.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.rio2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Carioca 2 no vídeo"
+  },
+  {
+   "id": "figurantes/rio3",
+   "categoria": "figurantes",
+   "chave": "rio3",
+   "nome": "Carioca 3",
+   "foto": "elenco/rio3.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.rio3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Carioca 3 no vídeo"
+  },
+  {
+   "id": "figurantes/rio4",
+   "categoria": "figurantes",
+   "chave": "rio4",
+   "nome": "Carioca 4",
+   "foto": "elenco/rio4.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.rio4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Carioca 4 no vídeo"
+  },
+  {
+   "id": "figurantes/ban1",
+   "categoria": "figurantes",
+   "chave": "ban1",
+   "nome": "Banhista 1",
+   "foto": "elenco/ban1.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ban1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Banhista 1 no vídeo"
+  },
+  {
+   "id": "figurantes/ban2",
+   "categoria": "figurantes",
+   "chave": "ban2",
+   "nome": "Banhista 2",
+   "foto": "elenco/ban2.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ban2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Banhista 2 no vídeo"
+  },
+  {
+   "id": "figurantes/ban3",
+   "categoria": "figurantes",
+   "chave": "ban3",
+   "nome": "Banhista 3",
+   "foto": "elenco/ban3.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ban3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Banhista 3 no vídeo"
+  },
+  {
+   "id": "figurantes/ban4",
+   "categoria": "figurantes",
+   "chave": "ban4",
+   "nome": "Banhista 4",
+   "foto": "elenco/ban4.png",
+   "videos": [
+    "avesso"
+   ],
+   "uso": "FICHAS.ban4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Banhista 4 no vídeo"
+  },
+  {
+   "id": "figurantes/vit1",
+   "categoria": "figurantes",
+   "chave": "vit1",
+   "nome": "Londrino 1",
+   "foto": "elenco/vit1.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.vit1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 1 no vídeo"
+  },
+  {
+   "id": "figurantes/vit2",
+   "categoria": "figurantes",
+   "chave": "vit2",
+   "nome": "Londrino 2",
+   "foto": "elenco/vit2.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.vit2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 2 no vídeo"
+  },
+  {
+   "id": "figurantes/vit3",
+   "categoria": "figurantes",
+   "chave": "vit3",
+   "nome": "Londrino 3",
+   "foto": "elenco/vit3.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.vit3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 3 no vídeo"
+  },
+  {
+   "id": "figurantes/vit4",
+   "categoria": "figurantes",
+   "chave": "vit4",
+   "nome": "Londrino 4",
+   "foto": "elenco/vit4.png",
+   "videos": [
+    "sino-do-cemiterio",
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.vit4, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 4 no vídeo"
+  },
+  {
+   "id": "figurantes/vit5",
+   "categoria": "figurantes",
+   "chave": "vit5",
+   "nome": "Londrino 5",
+   "foto": "elenco/vit5.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.vit5, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 5 no vídeo"
+  },
+  {
+   "id": "figurantes/vit6",
+   "categoria": "figurantes",
+   "chave": "vit6",
+   "nome": "Londrino 6",
+   "foto": "elenco/vit6.png",
+   "videos": [
+    "sino-do-cemiterio"
+   ],
+   "uso": "FICHAS.vit6, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Londrino 6 no vídeo"
+  },
+  {
+   "id": "figurantes/nobre1",
+   "categoria": "figurantes",
+   "chave": "nobre1",
+   "nome": "Nobre da corte 1",
+   "foto": "elenco/nobre1.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.nobre1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Nobre da corte 1 no vídeo"
+  },
+  {
+   "id": "figurantes/nobre2",
+   "categoria": "figurantes",
+   "chave": "nobre2",
+   "nome": "Nobre da corte 2",
+   "foto": "elenco/nobre2.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.nobre2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Nobre da corte 2 no vídeo"
+  },
+  {
+   "id": "figurantes/nobre3",
+   "categoria": "figurantes",
+   "chave": "nobre3",
+   "nome": "Nobre da corte 3",
+   "foto": "elenco/nobre3.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.nobre3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Nobre da corte 3 no vídeo"
+  },
+  {
+   "id": "figurantes/dama1",
+   "categoria": "figurantes",
+   "chave": "dama1",
+   "nome": "Dama da corte 1",
+   "foto": "elenco/dama1.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.dama1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Dama da corte 1 no vídeo"
+  },
+  {
+   "id": "figurantes/dama2",
+   "categoria": "figurantes",
+   "chave": "dama2",
+   "nome": "Dama da corte 2",
+   "foto": "elenco/dama2.png",
+   "videos": [
+    "turco-do-xadrez"
+   ],
+   "uso": "FICHAS.dama2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Dama da corte 2 no vídeo"
+  },
+  {
+   "id": "figurantes/filha1",
+   "categoria": "figurantes",
+   "chave": "filha1",
+   "nome": "Filha do Stickney 1",
+   "foto": "elenco/filha1.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.filha1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Filha do Stickney 1 no vídeo"
+  },
+  {
+   "id": "figurantes/filha2",
+   "categoria": "figurantes",
+   "chave": "filha2",
+   "nome": "Filha do Stickney 2",
+   "foto": "elenco/filha2.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.filha2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Filha do Stickney 2 no vídeo"
+  },
+  {
+   "id": "figurantes/filha3",
+   "categoria": "figurantes",
+   "chave": "filha3",
+   "nome": "Filha do Stickney 3",
+   "foto": "elenco/filha3.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.filha3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Filha do Stickney 3 no vídeo"
+  },
+  {
+   "id": "figurantes/agrim1",
+   "categoria": "figurantes",
+   "chave": "agrim1",
+   "nome": "Agrimensor 1",
+   "foto": "elenco/agrim1.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.agrim1, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Agrimensor 1 no vídeo"
+  },
+  {
+   "id": "figurantes/agrim2",
+   "categoria": "figurantes",
+   "chave": "agrim2",
+   "nome": "Agrimensor 2",
+   "foto": "elenco/agrim2.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.agrim2, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Agrimensor 2 no vídeo"
+  },
+  {
+   "id": "figurantes/agrim3",
+   "categoria": "figurantes",
+   "chave": "agrim3",
+   "nome": "Agrimensor 3",
+   "foto": "elenco/agrim3.png",
+   "videos": [
+    "guerra-de-toledo"
+   ],
+   "uso": "FICHAS.agrim3, do lib/boneco.js de videos/guerra-de-toledo",
+   "pedir": "usa Agrimensor 3 no vídeo"
+  }
+ ]
+}

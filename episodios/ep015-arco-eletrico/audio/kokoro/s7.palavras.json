@@ -1,0 +1,312 @@
+[
+ {
+  "palavra": "Mas",
+  "inicio": 0.245,
+  "fim": 0.345
+ },
+ {
+  "palavra": "quanta",
+  "inicio": 0.345,
+  "fim": 0.905
+ },
+ {
+  "palavra": "força",
+  "inicio": 0.905,
+  "fim": 1.205
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 1.205,
+  "fim": 1.745
+ },
+ {
+  "palavra": "pra",
+  "inicio": 1.745,
+  "fim": 1.985
+ },
+ {
+  "palavra": "rasgar",
+  "inicio": 1.985,
+  "fim": 2.465
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.465,
+  "fim": 2.705
+ },
+ {
+  "palavra": "ar?",
+  "inicio": 2.705,
+  "fim": 2.825
+ },
+ {
+  "palavra": "Cerca",
+  "inicio": 3.365,
+  "fim": 3.645
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.645,
+  "fim": 3.785
+ },
+ {
+  "palavra": "três",
+  "inicio": 3.785,
+  "fim": 4.165
+ },
+ {
+  "palavra": "mil",
+  "inicio": 4.165,
+  "fim": 4.405
+ },
+ {
+  "palavra": "volts",
+  "inicio": 4.405,
+  "fim": 4.825
+ },
+ {
+  "palavra": "pra",
+  "inicio": 4.825,
+  "fim": 5.065
+ },
+ {
+  "palavra": "cada",
+  "inicio": 5.265,
+  "fim": 5.405
+ },
+ {
+  "palavra": "milímetro",
+  "inicio": 5.865,
+  "fim": 5.965
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.965,
+  "fim": 6.165
+ },
+ {
+  "palavra": "ar",
+  "inicio": 6.165,
+  "fim": 6.305
+ },
+ {
+  "palavra": "seco.",
+  "inicio": 6.305,
+  "fim": 6.645
+ },
+ {
+  "palavra": "E",
+  "inicio": 7.165,
+  "fim": 7.165
+ },
+ {
+  "palavra": "quando",
+  "inicio": 7.225,
+  "fim": 7.325
+ },
+ {
+  "palavra": "a",
+  "inicio": 7.325,
+  "fim": 7.465
+ },
+ {
+  "palavra": "tensão",
+  "inicio": 7.465,
+  "fim": 7.785
+ },
+ {
+  "palavra": "é",
+  "inicio": 7.785,
+  "fim": 7.885
+ },
+ {
+  "palavra": "gigante,",
+  "inicio": 7.885,
+  "fim": 8.235
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.705,
+  "fim": 8.705
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 8.745,
+  "fim": 8.925
+ },
+ {
+  "palavra": "pode",
+  "inicio": 8.925,
+  "fim": 9.205
+ },
+ {
+  "palavra": "ter",
+  "inicio": 9.205,
+  "fim": 9.445
+ },
+ {
+  "palavra": "quilômetros:",
+  "inicio": 9.445,
+  "fim": 10.045
+ },
+ {
+  "palavra": "é",
+  "inicio": 10.725,
+  "fim": 10.805
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.805,
+  "fim": 10.905
+ },
+ {
+  "palavra": "raio.",
+  "inicio": 10.905,
+  "fim": 11.155
+ },
+ {
+  "palavra": "O",
+  "inicio": 11.805,
+  "fim": 11.905
+ },
+ {
+  "palavra": "ar",
+  "inicio": 11.905,
+  "fim": 12.045
+ },
+ {
+  "palavra": "em",
+  "inicio": 12.045,
+  "fim": 12.205
+ },
+ {
+  "palavra": "volta",
+  "inicio": 12.205,
+  "fim": 12.445
+ },
+ {
+  "palavra": "chega",
+  "inicio": 12.445,
+  "fim": 12.765
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.765,
+  "fim": 12.905
+ },
+ {
+  "palavra": "uns",
+  "inicio": 12.905,
+  "fim": 13.065
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 13.065,
+  "fim": 13.365
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.445,
+  "fim": 13.565
+ },
+ {
+  "palavra": "oito",
+  "inicio": 13.625,
+  "fim": 13.725
+ },
+ {
+  "palavra": "mil",
+  "inicio": 13.725,
+  "fim": 14.085
+ },
+ {
+  "palavra": "graus,",
+  "inicio": 14.085,
+  "fim": 14.485
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 14.905,
+  "fim": 15.205
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 15.285,
+  "fim": 15.605
+ },
+ {
+  "palavra": "mais",
+  "inicio": 15.605,
+  "fim": 15.865
+ },
+ {
+  "palavra": "quente",
+  "inicio": 15.865,
+  "fim": 16.285
+ },
+ {
+  "palavra": "que",
+  "inicio": 16.285,
+  "fim": 16.425
+ },
+ {
+  "palavra": "a",
+  "inicio": 16.425,
+  "fim": 16.505
+ },
+ {
+  "palavra": "superfície",
+  "inicio": 16.685,
+  "fim": 17.025
+ },
+ {
+  "palavra": "do",
+  "inicio": 17.025,
+  "fim": 17.165
+ },
+ {
+  "palavra": "Sol.",
+  "inicio": 17.165,
+  "fim": 17.585
+ },
+ {
+  "palavra": "O",
+  "inicio": 17.965,
+  "fim": 18.065
+ },
+ {
+  "palavra": "trovão",
+  "inicio": 18.085,
+  "fim": 18.465
+ },
+ {
+  "palavra": "é",
+  "inicio": 18.465,
+  "fim": 18.725
+ },
+ {
+  "palavra": "esse",
+  "inicio": 18.725,
+  "fim": 18.965
+ },
+ {
+  "palavra": "ar",
+  "inicio": 18.965,
+  "fim": 19.185
+ },
+ {
+  "palavra": "estourando",
+  "inicio": 19.185,
+  "fim": 19.825
+ },
+ {
+  "palavra": "pra",
+  "inicio": 19.825,
+  "fim": 20.005
+ },
+ {
+  "palavra": "fora.",
+  "inicio": 20.005,
+  "fim": 20.405
+ }
+]

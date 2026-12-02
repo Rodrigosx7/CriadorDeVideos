@@ -1,0 +1,192 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.3,
+  "fim": 0.3
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.3,
+  "fim": 0.4
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.4,
+  "fim": 0.48
+ },
+ {
+  "palavra": "ar",
+  "inicio": 0.48,
+  "fim": 0.58
+ },
+ {
+  "palavra": "conduzisse",
+  "inicio": 0.58,
+  "fim": 1.1
+ },
+ {
+  "palavra": "eletricidade?",
+  "inicio": 1.1,
+  "fim": 1.35
+ },
+ {
+  "palavra": "Todo",
+  "inicio": 2.28,
+  "fim": 2.38
+ },
+ {
+  "palavra": "fio",
+  "inicio": 2.38,
+  "fim": 2.72
+ },
+ {
+  "palavra": "ia",
+  "inicio": 2.72,
+  "fim": 2.82
+ },
+ {
+  "palavra": "vazar",
+  "inicio": 2.82,
+  "fim": 3.08
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 3.08,
+  "fim": 3.52
+ },
+ {
+  "palavra": "pro",
+  "inicio": 3.62,
+  "fim": 3.72
+ },
+ {
+  "palavra": "ar,",
+  "inicio": 3.72,
+  "fim": 4.02
+ },
+ {
+  "palavra": "e",
+  "inicio": 4.06,
+  "fim": 4.14
+ },
+ {
+  "palavra": "nenhum",
+  "inicio": 4.14,
+  "fim": 4.36
+ },
+ {
+  "palavra": "interruptor",
+  "inicio": 4.36,
+  "fim": 5.02
+ },
+ {
+  "palavra": "ia",
+  "inicio": 5.02,
+  "fim": 5.16
+ },
+ {
+  "palavra": "conseguir",
+  "inicio": 5.16,
+  "fim": 5.46
+ },
+ {
+  "palavra": "cortar",
+  "inicio": 5.46,
+  "fim": 5.94
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.98,
+  "fim": 6.14
+ },
+ {
+  "palavra": "corrente.",
+  "inicio": 6.14,
+  "fim": 6.52
+ },
+ {
+  "palavra": "Volta!",
+  "inicio": 7.02,
+  "fim": 7.24
+ },
+ {
+  "palavra": "O",
+  "inicio": 7.58,
+  "fim": 7.6
+ },
+ {
+  "palavra": "ar",
+  "inicio": 7.6,
+  "fim": 7.72
+ },
+ {
+  "palavra": "quase",
+  "inicio": 7.72,
+  "fim": 7.94
+ },
+ {
+  "palavra": "não",
+  "inicio": 7.94,
+  "fim": 8.16
+ },
+ {
+  "palavra": "tem",
+  "inicio": 8.16,
+  "fim": 8.36
+ },
+ {
+  "palavra": "elétron",
+  "inicio": 8.36,
+  "fim": 8.78
+ },
+ {
+  "palavra": "solto.",
+  "inicio": 8.78,
+  "fim": 9.12
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 9.46,
+  "fim": 9.54
+ },
+ {
+  "palavra": "segura",
+  "inicio": 9.54,
+  "fim": 9.9
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.9,
+  "fim": 9.98
+ },
+ {
+  "palavra": "corrente.",
+  "inicio": 9.98,
+  "fim": 10.36
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.72,
+  "fim": 10.82
+ },
+ {
+  "palavra": "só",
+  "inicio": 10.82,
+  "fim": 11.0
+ },
+ {
+  "palavra": "até",
+  "inicio": 11.0,
+  "fim": 11.18
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.18,
+  "fim": 11.3
+ },
+ {
+  "palavra": "limite.",
+  "inicio": 11.3,
+  "fim": 11.74
+ }
+]

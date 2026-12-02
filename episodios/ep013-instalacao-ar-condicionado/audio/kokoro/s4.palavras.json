@@ -1,0 +1,252 @@
+[
+ {
+  "palavra": "O",
+  "inicio": 0.26,
+  "fim": 0.36
+ },
+ {
+  "palavra": "cobre",
+  "inicio": 0.36,
+  "fim": 0.72
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.72,
+  "fim": 0.82
+ },
+ {
+  "palavra": "cortado",
+  "inicio": 1.12,
+  "fim": 1.28
+ },
+ {
+  "palavra": "na",
+  "inicio": 1.28,
+  "fim": 1.46
+ },
+ {
+  "palavra": "medida.",
+  "inicio": 1.46,
+  "fim": 1.91
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 2.48,
+  "fim": 2.48
+ },
+ {
+  "palavra": "tira",
+  "inicio": 2.48,
+  "fim": 2.8
+ },
+ {
+  "palavra": "as",
+  "inicio": 2.8,
+  "fim": 2.92
+ },
+ {
+  "palavra": "rebarbas,",
+  "inicio": 2.92,
+  "fim": 3.54
+ },
+ {
+  "palavra": "passa",
+  "inicio": 3.74,
+  "fim": 3.98
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.98,
+  "fim": 4.22
+ },
+ {
+  "palavra": "porca",
+  "inicio": 4.22,
+  "fim": 4.42
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 4.52,
+  "fim": 4.66
+ },
+ {
+  "palavra": "tubo",
+  "inicio": 4.66,
+  "fim": 5.1
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.18,
+  "fim": 5.3
+ },
+ {
+  "palavra": "usa",
+  "inicio": 5.3,
+  "fim": 5.5
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.5,
+  "fim": 5.62
+ },
+ {
+  "palavra": "flangeador",
+  "inicio": 5.74,
+  "fim": 6.24
+ },
+ {
+  "palavra": "pra",
+  "inicio": 6.24,
+  "fim": 6.5
+ },
+ {
+  "palavra": "abrir",
+  "inicio": 6.5,
+  "fim": 6.78
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.78,
+  "fim": 6.96
+ },
+ {
+  "palavra": "ponta",
+  "inicio": 7.02,
+  "fim": 7.28
+ },
+ {
+  "palavra": "em",
+  "inicio": 7.28,
+  "fim": 7.38
+ },
+ {
+  "palavra": "forma",
+  "inicio": 7.46,
+  "fim": 7.6
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.6,
+  "fim": 7.78
+ },
+ {
+  "palavra": "cone.",
+  "inicio": 7.78,
+  "fim": 8.1
+ },
+ {
+  "palavra": "Nas",
+  "inicio": 8.54,
+  "fim": 8.62
+ },
+ {
+  "palavra": "duas",
+  "inicio": 8.62,
+  "fim": 8.9
+ },
+ {
+  "palavra": "unidades,",
+  "inicio": 8.9,
+  "fim": 9.4
+ },
+ {
+  "palavra": "uma",
+  "inicio": 9.74,
+  "fim": 9.84
+ },
+ {
+  "palavra": "chave",
+  "inicio": 9.84,
+  "fim": 10.26
+ },
+ {
+  "palavra": "segura",
+  "inicio": 10.26,
+  "fim": 10.72
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.72,
+  "fim": 10.82
+ },
+ {
+  "palavra": "conexão",
+  "inicio": 10.82,
+  "fim": 11.3
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.3,
+  "fim": 11.54
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.54,
+  "fim": 11.66
+ },
+ {
+  "palavra": "torquímetro",
+  "inicio": 11.68,
+  "fim": 12.2
+ },
+ {
+  "palavra": "aperta",
+  "inicio": 12.22,
+  "fim": 12.68
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.68,
+  "fim": 12.82
+ },
+ {
+  "palavra": "porca.",
+  "inicio": 12.82,
+  "fim": 13.44
+ },
+ {
+  "palavra": "O",
+  "inicio": 13.46,
+  "fim": 13.56
+ },
+ {
+  "palavra": "cone",
+  "inicio": 13.56,
+  "fim": 13.84
+ },
+ {
+  "palavra": "encosta",
+  "inicio": 13.84,
+  "fim": 14.3
+ },
+ {
+  "palavra": "no",
+  "inicio": 14.3,
+  "fim": 14.54
+ },
+ {
+  "palavra": "assento",
+  "inicio": 14.54,
+  "fim": 14.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.94,
+  "fim": 15.2
+ },
+ {
+  "palavra": "veda",
+  "inicio": 15.2,
+  "fim": 15.54
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.54,
+  "fim": 15.66
+ },
+ {
+  "palavra": "união.",
+  "inicio": 15.66,
+  "fim": 15.9
+ }
+]

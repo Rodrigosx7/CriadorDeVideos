@@ -1,0 +1,202 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.5,
+  "fim": 0.545
+ },
+ {
+  "palavra": "corda",
+  "inicio": 0.6,
+  "fim": 0.92
+ },
+ {
+  "palavra": "dá",
+  "inicio": 0.92,
+  "fim": 1.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.02,
+  "fim": 1.14
+ },
+ {
+  "palavra": "partida.",
+  "inicio": 1.14,
+  "fim": 1.44
+ },
+ {
+  "palavra": "Daí",
+  "inicio": 2.14,
+  "fim": 2.34
+ },
+ {
+  "palavra": "pra",
+  "inicio": 2.34,
+  "fim": 2.44
+ },
+ {
+  "palavra": "frente,",
+  "inicio": 2.44,
+  "fim": 2.88
+ },
+ {
+  "palavra": "quem",
+  "inicio": 3.1,
+  "fim": 3.16
+ },
+ {
+  "palavra": "mantém",
+  "inicio": 3.16,
+  "fim": 3.52
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.52,
+  "fim": 3.6
+ },
+ {
+  "palavra": "motor",
+  "inicio": 3.6,
+  "fim": 3.82
+ },
+ {
+  "palavra": "girando",
+  "inicio": 3.82,
+  "fim": 4.26
+ },
+ {
+  "palavra": "é",
+  "inicio": 4.26,
+  "fim": 4.36
+ },
+ {
+  "palavra": "a",
+  "inicio": 4.36,
+  "fim": 4.44
+ },
+ {
+  "palavra": "gasolina.",
+  "inicio": 4.44,
+  "fim": 4.99
+ },
+ {
+  "palavra": "O",
+  "inicio": 5.68,
+  "fim": 5.76
+ },
+ {
+  "palavra": "tanque",
+  "inicio": 5.76,
+  "fim": 6.14
+ },
+ {
+  "palavra": "alimenta",
+  "inicio": 6.14,
+  "fim": 6.6
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.6,
+  "fim": 6.64
+ },
+ {
+  "palavra": "carburador,",
+  "inicio": 6.64,
+  "fim": 7.3
+ },
+ {
+  "palavra": "que",
+  "inicio": 7.54,
+  "fim": 7.575
+ },
+ {
+  "palavra": "mistura",
+  "inicio": 7.575,
+  "fim": 7.94
+ },
+ {
+  "palavra": "combustível",
+  "inicio": 7.94,
+  "fim": 8.52
+ },
+ {
+  "palavra": "com",
+  "inicio": 8.52,
+  "fim": 8.72
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 8.72,
+  "fim": 9.04
+ },
+ {
+  "palavra": "A",
+  "inicio": 9.56,
+  "fim": 9.62
+ },
+ {
+  "palavra": "mistura",
+  "inicio": 9.62,
+  "fim": 10.0
+ },
+ {
+  "palavra": "entra",
+  "inicio": 10.0,
+  "fim": 10.22
+ },
+ {
+  "palavra": "no",
+  "inicio": 10.22,
+  "fim": 10.38
+ },
+ {
+  "palavra": "cilindro",
+  "inicio": 10.38,
+  "fim": 10.8
+ },
+ {
+  "palavra": "por",
+  "inicio": 10.8,
+  "fim": 10.96
+ },
+ {
+  "palavra": "uma",
+  "inicio": 10.96,
+  "fim": 11.1
+ },
+ {
+  "palavra": "válvula.",
+  "inicio": 11.1,
+  "fim": 11.62
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 12.02,
+  "fim": 12.14
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.14,
+  "fim": 12.26
+ },
+ {
+  "palavra": "que",
+  "inicio": 12.26,
+  "fim": 12.34
+ },
+ {
+  "palavra": "empurra",
+  "inicio": 12.34,
+  "fim": 12.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.74,
+  "fim": 12.8
+ },
+ {
+  "palavra": "pistão?",
+  "inicio": 12.8,
+  "fim": 13.1
+ }
+]

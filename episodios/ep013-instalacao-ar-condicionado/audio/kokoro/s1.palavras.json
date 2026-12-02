@@ -1,0 +1,277 @@
+[
+ {
+  "palavra": "Como",
+  "inicio": 0.2,
+  "fim": 0.22
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.22,
+  "fim": 0.36
+ },
+ {
+  "palavra": "instala",
+  "inicio": 0.36,
+  "fim": 0.74
+ },
+ {
+  "palavra": "um",
+  "inicio": 0.74,
+  "fim": 0.92
+ },
+ {
+  "palavra": "ar-condicionado?",
+  "inicio": 0.92,
+  "fim": 1.37
+ },
+ {
+  "palavra": "O",
+  "inicio": 2.24,
+  "fim": 2.24
+ },
+ {
+  "palavra": "refrigerista",
+  "inicio": 2.24,
+  "fim": 2.88
+ },
+ {
+  "palavra": "chega",
+  "inicio": 2.88,
+  "fim": 3.14
+ },
+ {
+  "palavra": "num",
+  "inicio": 3.14,
+  "fim": 3.3
+ },
+ {
+  "palavra": "quarto",
+  "inicio": 3.3,
+  "fim": 3.66
+ },
+ {
+  "palavra": "com",
+  "inicio": 3.82,
+  "fim": 3.92
+ },
+ {
+  "palavra": "uma",
+  "inicio": 3.92,
+  "fim": 4.1
+ },
+ {
+  "palavra": "parede",
+  "inicio": 4.12,
+  "fim": 4.42
+ },
+ {
+  "palavra": "vazia.",
+  "inicio": 4.42,
+  "fim": 4.9
+ },
+ {
+  "palavra": "Antes",
+  "inicio": 5.64,
+  "fim": 5.64
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.64,
+  "fim": 5.82
+ },
+ {
+  "palavra": "pegar",
+  "inicio": 5.82,
+  "fim": 6.04
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.04,
+  "fim": 6.2
+ },
+ {
+  "palavra": "furadeira,",
+  "inicio": 6.2,
+  "fim": 6.65
+ },
+ {
+  "palavra": "ele",
+  "inicio": 6.96,
+  "fim": 6.98
+ },
+ {
+  "palavra": "decide",
+  "inicio": 6.98,
+  "fim": 7.32
+ },
+ {
+  "palavra": "onde",
+  "inicio": 7.32,
+  "fim": 7.78
+ },
+ {
+  "palavra": "cada",
+  "inicio": 7.78,
+  "fim": 8.14
+ },
+ {
+  "palavra": "unidade",
+  "inicio": 8.14,
+  "fim": 8.62
+ },
+ {
+  "palavra": "vai",
+  "inicio": 8.62,
+  "fim": 8.8
+ },
+ {
+  "palavra": "ficar,",
+  "inicio": 8.8,
+  "fim": 9.24
+ },
+ {
+  "palavra": "mede",
+  "inicio": 9.56,
+  "fim": 9.84
+ },
+ {
+  "palavra": "o",
+  "inicio": 9.84,
+  "fim": 9.92
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 9.92,
+  "fim": 10.08
+ },
+ {
+  "palavra": "dos",
+  "inicio": 10.16,
+  "fim": 10.38
+ },
+ {
+  "palavra": "tubos",
+  "inicio": 10.38,
+  "fim": 10.8
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.8,
+  "fim": 11.04
+ },
+ {
+  "palavra": "vê",
+  "inicio": 11.04,
+  "fim": 11.2
+ },
+ {
+  "palavra": "por",
+  "inicio": 11.2,
+  "fim": 11.46
+ },
+ {
+  "palavra": "onde",
+  "inicio": 11.46,
+  "fim": 11.72
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.72,
+  "fim": 11.84
+ },
+ {
+  "palavra": "água",
+  "inicio": 11.84,
+  "fim": 12.06
+ },
+ {
+  "palavra": "vai",
+  "inicio": 12.06,
+  "fim": 12.24
+ },
+ {
+  "palavra": "sair.",
+  "inicio": 12.24,
+  "fim": 12.52
+ },
+ {
+  "palavra": "Do",
+  "inicio": 13.02,
+  "fim": 13.08
+ },
+ {
+  "palavra": "lado",
+  "inicio": 13.08,
+  "fim": 13.26
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.26,
+  "fim": 13.42
+ },
+ {
+  "palavra": "fora,",
+  "inicio": 13.42,
+  "fim": 13.87
+ },
+ {
+  "palavra": "ele",
+  "inicio": 14.02,
+  "fim": 14.06
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 14.06,
+  "fim": 14.28
+ },
+ {
+  "palavra": "espaço",
+  "inicio": 14.28,
+  "fim": 14.7
+ },
+ {
+  "palavra": "pro",
+  "inicio": 14.7,
+  "fim": 14.96
+ },
+ {
+  "palavra": "ar",
+  "inicio": 14.96,
+  "fim": 15.18
+ },
+ {
+  "palavra": "circular",
+  "inicio": 15.18,
+  "fim": 15.54
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.54,
+  "fim": 15.98
+ },
+ {
+  "palavra": "pra",
+  "inicio": 15.98,
+  "fim": 16.08
+ },
+ {
+  "palavra": "ter",
+  "inicio": 16.08,
+  "fim": 16.28
+ },
+ {
+  "palavra": "acesso",
+  "inicio": 16.28,
+  "fim": 16.62
+ },
+ {
+  "palavra": "às",
+  "inicio": 16.62,
+  "fim": 16.82
+ },
+ {
+  "palavra": "conexões.",
+  "inicio": 16.82,
+  "fim": 17.32
+ }
+]

@@ -1,0 +1,18 @@
+# EP015 — Plano de cenas (bonecos 3D, Mário [excited])
+
+Três ambientes da mesma vizinhança, de uma só geometria: **sala** (reaproveita `casa_brasileira.py` / `sala_apagao_3d.py`), **garagem-oficina do vizinho** (solda) e **céu/bairro visto de cima** (raio). Módulos novos: `tomada_plugue_3d.py` (tomada NBR 14136 em corte, plugue, contatos de mola), `arco_3d.py` (ponte líquida, explosão, elétrons/moléculas, canal de plasma, raio), `solda_3d.py` (inversora, cabos, porta-eletrodo, eletrodo E6013, garra terra, máscara).
+
+| # | Fala (resumo) | Plano | Cenário habitado | Peça e movimento |
+|---|---|---|---|---|
+| 1 | Plugue → faísca → "como passou?" | Aberto → close | Sala de tarde: sofá, tapete, estante com livros, planta, gato no sofá, janela com rua e céu; ventilador ligado na tomada | Boneco puxa o plugue; faísca azul entre pino e tomada; ventilador desacelera; boneco pula de susto, gato acorda |
+| 2 | E se o ar conduzisse? Volta! | Analogia/erro (P&B) → rebobina | Mesma sala, todos os fios da casa visíveis em raio-X nas paredes | Erro: faíscas saindo de fios, abajur e TV para o ar, nada desliga, ✕; rebobina VHS; fios calmos, ar com poucos elétrons azuis parados |
+| 3 | Câmera lenta: contato vira pontinho e derrete | **Raio-X de transição** → corte macro | Tomada na parede em corte (caixa 4x2, fios, espelho) | Pino sai devagar; área de contato da mola encolhe; ponto fica vermelho → laranja → metal líquido em ponte |
+| 4 | A ponte explode, 5 mil graus | Close extremo, câmera lenta | Interior da folga, fundo da caixa | Ponte estoura em gotas; nuvem laranja de vapor metálico e ar quente preenche a folga |
+| 5 | Avalanche, boliche | Analogia (corte para boliche) ↔ micro | Pista de boliche no clube do bairro, outros bonecos jogando, placar | Elétron azul bate em molécula, solta outro: 1→2→4→8 (fluxos coloridos); na pista, cada pino derrubado vira bola |
+| 6 | Vira plasma, conduz, brilha e estala | Travelling lateral pela folga | Volta à tomada em corte | Canal violeta-branco liga pino e contato; corrente amarela flui; flash e onda de som |
+| 7 | 3 kV/mm; raio, 28 mil graus, trovão | **Drone** de cima → **clímax câmera lenta** | Bairro à noite com chuva: casas, postes, carros, árvore, varal; boneco na janela | Etiqueta ● 3 kV/mm sobre régua de ar; nuvem com cargas; líder escalonado desce em passos, streamer sobe da árvore, encontro, retorno brilhante em câmera lenta, anel de ar expandindo (trovão); comparação com Sol ×5 |
+| 8 | Ninguém te conta: solda 20 V, 100 A; vista explodida | Plano aberto oficina → **vista explodida** peça a peça | Garagem do vizinho: bancada, ferramentas na parede, rádio, peças de portão, moto, cachorro na porta | Inversora, cabo, porta-eletrodo, eletrodo revestido, garra terra se separam e destacam um por vez; montado: encosta e afasta o eletrodo, arco abre, gás do revestimento envolve a poça |
+| 9 | Máscara UV; quadro 19 mil graus | Close → plano médio | Oficina (soldador de máscara) e corredor com quadro de luz | Viseira escurece no arco; raios UV roxos batendo na máscara; quadro fechado com etiqueta ✕ PERIGO e boneco apontando "eletricista" |
+| 10 | Raio em miniatura; CTA; loop | Aberto (igual ao s1) | Sala da abertura, gato de novo | Boneco olha o plugue na mão, faísca pequena vira mini-raio desenhado; cartela "Segue @napraticaofc"; volta ao 1º quadro |
+
+Recursos obrigatórios: erro→rebobinar (s2), analogia (s5), raio-X (s3), câmera lenta no clímax (s7), fluxos coloridos (elétrons azuis, corrente amarela, calor laranja), boneco reagindo (todas), mesma geometria (sala/tomada idênticas em s1, s3–6, s10). Tipos de plano: aberto, close, corte macro, analogia, travelling, drone, explodida, clímax.

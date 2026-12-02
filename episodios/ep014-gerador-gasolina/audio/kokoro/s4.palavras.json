@@ -1,0 +1,232 @@
+[
+ {
+  "palavra": "Mas",
+  "inicio": 0.37,
+  "fim": 0.43
+ },
+ {
+  "palavra": "como",
+  "inicio": 0.43,
+  "fim": 0.65
+ },
+ {
+  "palavra": "esse",
+  "inicio": 0.65,
+  "fim": 0.83
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 0.83,
+  "fim": 1.27
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.27,
+  "fim": 1.39
+ },
+ {
+  "palavra": "desce",
+  "inicio": 1.39,
+  "fim": 1.65
+ },
+ {
+  "palavra": "vira",
+  "inicio": 1.65,
+  "fim": 1.89
+ },
+ {
+  "palavra": "giro?",
+  "inicio": 1.89,
+  "fim": 2.27
+ },
+ {
+  "palavra": "Pensa",
+  "inicio": 2.91,
+  "fim": 3.09
+ },
+ {
+  "palavra": "no",
+  "inicio": 3.09,
+  "fim": 3.23
+ },
+ {
+  "palavra": "pedal",
+  "inicio": 3.23,
+  "fim": 3.45
+ },
+ {
+  "palavra": "da",
+  "inicio": 3.45,
+  "fim": 3.61
+ },
+ {
+  "palavra": "bicicleta.",
+  "inicio": 3.61,
+  "fim": 4.06
+ },
+ {
+  "palavra": "Você",
+  "inicio": 4.69,
+  "fim": 4.83
+ },
+ {
+  "palavra": "empurra",
+  "inicio": 4.83,
+  "fim": 5.21
+ },
+ {
+  "palavra": "pra",
+  "inicio": 5.21,
+  "fim": 5.37
+ },
+ {
+  "palavra": "baixo",
+  "inicio": 5.37,
+  "fim": 5.73
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.73,
+  "fim": 6.07
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.07,
+  "fim": 6.15
+ },
+ {
+  "palavra": "manivela",
+  "inicio": 6.15,
+  "fim": 6.55
+ },
+ {
+  "palavra": "gira.",
+  "inicio": 6.55,
+  "fim": 6.95
+ },
+ {
+  "palavra": "Aqui,",
+  "inicio": 7.53,
+  "fim": 7.91
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.19,
+  "fim": 8.27
+ },
+ {
+  "palavra": "biela",
+  "inicio": 8.27,
+  "fim": 8.63
+ },
+ {
+  "palavra": "liga",
+  "inicio": 8.63,
+  "fim": 8.83
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.83,
+  "fim": 8.97
+ },
+ {
+  "palavra": "pistão",
+  "inicio": 8.97,
+  "fim": 9.31
+ },
+ {
+  "palavra": "a",
+  "inicio": 9.31,
+  "fim": 9.41
+ },
+ {
+  "palavra": "um",
+  "inicio": 9.41,
+  "fim": 9.51
+ },
+ {
+  "palavra": "ponto",
+  "inicio": 9.57,
+  "fim": 9.77
+ },
+ {
+  "palavra": "fora",
+  "inicio": 9.77,
+  "fim": 10.07
+ },
+ {
+  "palavra": "do",
+  "inicio": 10.07,
+  "fim": 10.27
+ },
+ {
+  "palavra": "centro",
+  "inicio": 10.27,
+  "fim": 10.53
+ },
+ {
+  "palavra": "do",
+  "inicio": 10.53,
+  "fim": 10.73
+ },
+ {
+  "palavra": "virabrequim.",
+  "inicio": 10.73,
+  "fim": 11.23
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 11.99,
+  "fim": 12.11
+ },
+ {
+  "palavra": "esse",
+  "inicio": 12.11,
+  "fim": 12.35
+ },
+ {
+  "palavra": "eixo",
+  "inicio": 12.37,
+  "fim": 12.59
+ },
+ {
+  "palavra": "gira,",
+  "inicio": 12.59,
+  "fim": 13.19
+ },
+ {
+  "palavra": "ele",
+  "inicio": 13.39,
+  "fim": 13.425
+ },
+ {
+  "palavra": "leva",
+  "inicio": 13.425,
+  "fim": 13.65
+ },
+ {
+  "palavra": "junto",
+  "inicio": 13.65,
+  "fim": 13.95
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.95,
+  "fim": 14.19
+ },
+ {
+  "palavra": "rotor",
+  "inicio": 14.19,
+  "fim": 14.45
+ },
+ {
+  "palavra": "do",
+  "inicio": 14.45,
+  "fim": 14.63
+ },
+ {
+  "palavra": "alternador.",
+  "inicio": 14.63,
+  "fim": 15.23
+ }
+]

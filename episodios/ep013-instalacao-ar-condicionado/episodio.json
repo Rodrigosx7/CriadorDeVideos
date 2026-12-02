@@ -1,0 +1,334 @@
+{
+  "id": "ep013",
+  "slug": "instalacao-ar-condicionado",
+  "titulo": "Como se instala um ar-condicionado?",
+  "titulo_destaque": "instala",
+  "variante": "Split hi-wall residencial inverter LG Dual Inverter Voice S3-Q12JA31K (R32), 12.000 BTU/h, só frio",
+  "carrossel": false,
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "pausa_entre_segmentos": 0.22,
+  "cauda_final": 1.2,
+  "segmentos": [
+    {
+      "id": "s1",
+      "cena": "chegada",
+      "texto": "Como se instala um ar-condicionado? O refrigerista chega num quarto com uma parede vazia. Antes de pegar a furadeira, ele decide onde cada unidade vai ficar, mede o caminho dos tubos e vê por onde a água vai sair. Do lado de fora, ele deixa espaço pro ar circular e pra ter acesso às conexões.",
+      "etiqueta": "",
+      "duracao": 17.59,
+      "textos_tela": [
+        {
+          "texto": "● MARCAÇÃO",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 3.97,
+          "ate": 6.47
+        },
+        {
+          "texto": "Instalação com técnico qualificado",
+          "caixa": [
+            80,
+            430,
+            827,
+            493
+          ],
+          "cor": "navy",
+          "tam": 33,
+          "de": 7.25,
+          "ate": 9.2
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "instala"
+      ]
+    },
+    {
+      "id": "s2",
+      "cena": "suportes",
+      "texto": "Ele encosta a placa na parede, marca os furos e confere a bolha do nível. Fura, coloca as buchas e parafusa a placa. Lá fora, fixa dois suportes metálicos na parede. Com ajuda, apoia a unidade externa nos calços de borracha e parafusa os pés nos suportes.",
+      "etiqueta": "",
+      "duracao": 16.73,
+      "textos_tela": [
+        {
+          "texto": "● SUPORTES",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 9.58,
+          "ate": 11.28
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "suportes"
+      ]
+    },
+    {
+      "id": "s3",
+      "cena": "passagem",
+      "texto": "Agora, como é que um lado conversa com o outro? O refrigerista abre um furo de sessenta e cinco milímetros, com uma leve descida pra fora. Por ali passam dois tubos de cobre, um fino e um grosso, o cabo que liga as unidades e a mangueira do dreno. Ele pendura a unidade interna pelos ganchos da placa e deixa a parte de baixo afastada pra alcançar as conexões.",
+      "etiqueta": "",
+      "sfx": [
+        {
+          "tipo": "raiox",
+          "palavra": "passam",
+          "db": -23
+        }
+      ],
+      "duracao": 21.26,
+      "textos_tela": [
+        {
+          "texto": "● Ø 65 MM",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 4.77,
+          "ate": 7.27
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "tubos"
+      ]
+    },
+    {
+      "id": "s4",
+      "cena": "conexoes",
+      "texto": "O cobre é cortado na medida. Ele tira as rebarbas, passa a porca pelo tubo e usa o flangeador pra abrir a ponta em forma de cone. Nas duas unidades, uma chave segura a conexão e o torquímetro aperta a porca. O cone encosta no assento e veda a união.",
+      "etiqueta": "",
+      "duracao": 16.13,
+      "textos_tela": [
+        {
+          "texto": "● FLANGE",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 5.59,
+          "ate": 7.79
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "cone"
+      ]
+    },
+    {
+      "id": "s5",
+      "cena": "dreno_e_cabo",
+      "texto": "Com a energia desligada, ele conecta o cabo de alimentação do circuito exclusivo, liga os fios entre as unidades, conecta o terra e fecha a tampa. Depois encaixa a mangueira na saída da bandeja. E se o dreno subir no meio do caminho? A água pode pingar dentro. Rebobina! Como uma mangueira no quintal, o dreno precisa de caminho livre e em descida.",
+      "etiqueta": "",
+      "sfx": [
+        {
+          "tipo": "rebobinar",
+          "palavra": "rebobina",
+          "db": -21
+        }
+      ],
+      "duracao": 21.68,
+      "textos_tela": [
+        {
+          "texto": "✕ DRENO SUBINDO",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "vermelho",
+          "tam": 42,
+          "de": 12.72,
+          "ate": 14.42
+        },
+        {
+          "texto": "✓ DRENO EM DESCIDA",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "verde",
+          "tam": 42,
+          "de": 20.86,
+          "ate": 21.68
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "dreno"
+      ]
+    },
+    {
+      "id": "s6",
+      "cena": "acabamento",
+      "texto": "Ele organiza os tubos e veda a passagem na parede. Encaixa a parte de baixo da unidade interna e coloca os parafusos finais. Antes de ligar o aparelho, faz um teste simples: despeja um copo de água atrás do evaporador. A água cai na bandeja, e ele confere se sai pelo dreno lá fora.",
+      "etiqueta": "",
+      "sfx": [
+        {
+          "tipo": "agua_cano",
+          "palavra": "cai",
+          "db": -29,
+          "dur": 2
+        }
+      ],
+      "duracao": 17.31,
+      "textos_tela": [
+        {
+          "texto": "● TESTE DO DRENO",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 11.06,
+          "ate": 12.66
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "água"
+      ]
+    },
+    {
+      "id": "s7",
+      "cena": "estanqueidade",
+      "texto": "E se uma conexão do cobre estiver vazando? O refrigerista pressuriza a linha com nitrogênio seco. Se aparecerem bolhas no líquido detector, ele achou o vazamento. Aí ele corrige a conexão e repete o teste. Com a vedação conferida, retira o nitrogênio.",
+      "etiqueta": "",
+      "duracao": 15.56,
+      "textos_tela": [
+        {
+          "texto": "● ESTANQUEIDADE",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 3.25,
+          "ate": 5.25
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "nitrogênio"
+      ]
+    },
+    {
+      "id": "s8",
+      "cena": "vacuo",
+      "texto": "Ainda tem ar e pode ter umidade dentro dos tubos. A bomba baixa a pressão, a água que sobrou evapora, e a bomba retira o vapor junto com o ar. O vacuômetro mostra até onde a pressão caiu.",
+      "etiqueta": "",
+      "duracao": 11.93,
+      "textos_tela": [
+        {
+          "texto": "● VÁCUO",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 3.33,
+          "ate": 4.98
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "vacuômetro"
+      ],
+      "legenda_x_tempos": [
+        [
+          8.7,
+          12.0,
+          310
+        ]
+      ]
+    },
+    {
+      "id": "s9",
+      "cena": "partida",
+      "texto": "Só então ele abre as duas válvulas da unidade externa e libera o refrigerante que já veio de fábrica. Confere se há fuga de refrigerante e fecha o isolamento das uniões. Liga o ar e, depois de alguns minutos, mede a temperatura na entrada e na saída. Pronto. A parede vazia do começo agora tem um ar-condicionado funcionando. Qual aparelho você quer ver por dentro no próximo? Comenta aí.",
+      "etiqueta": "",
+      "cta_tela": "Qual aparelho você quer ver por dentro?",
+      "sfx": [
+        {
+          "tipo": "slowmo",
+          "palavra": "válvulas",
+          "db": -23
+        }
+      ],
+      "duracao": 23.769,
+      "textos_tela": [
+        {
+          "texto": "● TESTE FINAL",
+          "caixa": [
+            83,
+            478,
+            526,
+            557
+          ],
+          "cor": "navy",
+          "tam": 42,
+          "de": 15.18,
+          "ate": 16.88
+        }
+      ],
+      "legenda_y": 1230,
+      "legenda_destaques": [
+        "válvulas"
+      ],
+      "cta_y": 325,
+      "cta_tamanho": 49,
+      "legenda_x_tempos": [
+        [
+          0.0,
+          8.0,
+          275
+        ]
+      ]
+    }
+  ],
+  "estilo": "bonecos",
+  "voz_planejada": {
+    "servico": "ElevenLabs",
+    "nome": "Mário - Excited, Constant and Cheerful",
+    "tag": "[excited]"
+  },
+  "musica": {
+    "faixa": "cur_uplifting",
+    "db": -26
+  },
+  "voz": "importada:narracao.mp3",
+  "titulo_segundos": 3.1,
+  "titulo_tamanho": 69
+}

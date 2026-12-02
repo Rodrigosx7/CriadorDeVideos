@@ -1,0 +1,372 @@
+[
+ {
+  "palavra": "Agora,",
+  "inicio": 0.26,
+  "fim": 0.68
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.84,
+  "fim": 0.86
+ },
+ {
+  "palavra": "detalhe",
+  "inicio": 0.86,
+  "fim": 1.26
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.26,
+  "fim": 1.4
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 1.4,
+  "fim": 1.72
+ },
+ {
+  "palavra": "te",
+  "inicio": 1.72,
+  "fim": 1.98
+ },
+ {
+  "palavra": "conta.",
+  "inicio": 1.98,
+  "fim": 2.22
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 2.78,
+  "fim": 3.04
+ },
+ {
+  "palavra": "que",
+  "inicio": 3.04,
+  "fim": 3.24
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.24,
+  "fim": 3.36
+ },
+ {
+  "palavra": "arco",
+  "inicio": 3.36,
+  "fim": 3.6
+ },
+ {
+  "palavra": "abre,",
+  "inicio": 3.6,
+  "fim": 4.16
+ },
+ {
+  "palavra": "ele",
+  "inicio": 4.16,
+  "fim": 4.26
+ },
+ {
+  "palavra": "se",
+  "inicio": 4.26,
+  "fim": 4.4
+ },
+ {
+  "palavra": "mantém",
+  "inicio": 4.4,
+  "fim": 4.74
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.74,
+  "fim": 4.88
+ },
+ {
+  "palavra": "pouca",
+  "inicio": 5.1,
+  "fim": 5.32
+ },
+ {
+  "palavra": "tensão.",
+  "inicio": 5.32,
+  "fim": 5.84
+ },
+ {
+  "palavra": "O",
+  "inicio": 6.38,
+  "fim": 6.38
+ },
+ {
+  "palavra": "arco",
+  "inicio": 6.38,
+  "fim": 6.58
+ },
+ {
+  "palavra": "de",
+  "inicio": 6.58,
+  "fim": 6.72
+ },
+ {
+  "palavra": "solda",
+  "inicio": 6.72,
+  "fim": 7.12
+ },
+ {
+  "palavra": "fica",
+  "inicio": 7.24,
+  "fim": 7.34
+ },
+ {
+  "palavra": "em",
+  "inicio": 7.34,
+  "fim": 7.52
+ },
+ {
+  "palavra": "uns",
+  "inicio": 7.52,
+  "fim": 7.72
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 7.72,
+  "fim": 7.98
+ },
+ {
+  "palavra": "volts,",
+  "inicio": 7.98,
+  "fim": 8.34
+ },
+ {
+  "palavra": "mas",
+  "inicio": 8.7,
+  "fim": 8.76
+ },
+ {
+  "palavra": "com",
+  "inicio": 8.76,
+  "fim": 9.0
+ },
+ {
+  "palavra": "uns",
+  "inicio": 9.0,
+  "fim": 9.28
+ },
+ {
+  "palavra": "cem",
+  "inicio": 9.28,
+  "fim": 9.4
+ },
+ {
+  "palavra": "ampères",
+  "inicio": 9.4,
+  "fim": 9.82
+ },
+ {
+  "palavra": "ou",
+  "inicio": 9.82,
+  "fim": 10.06
+ },
+ {
+  "palavra": "mais.",
+  "inicio": 10.06,
+  "fim": 10.32
+ },
+ {
+  "palavra": "O",
+  "inicio": 10.88,
+  "fim": 10.9
+ },
+ {
+  "palavra": "soldador",
+  "inicio": 10.9,
+  "fim": 11.34
+ },
+ {
+  "palavra": "encosta",
+  "inicio": 11.34,
+  "fim": 11.8
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.8,
+  "fim": 11.96
+ },
+ {
+  "palavra": "eletrodo",
+  "inicio": 11.96,
+  "fim": 12.38
+ },
+ {
+  "palavra": "na",
+  "inicio": 12.38,
+  "fim": 12.5
+ },
+ {
+  "palavra": "peça",
+  "inicio": 12.5,
+  "fim": 12.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 12.94,
+  "fim": 13.14
+ },
+ {
+  "palavra": "afasta,",
+  "inicio": 13.14,
+  "fim": 13.56
+ },
+ {
+  "palavra": "igual",
+  "inicio": 13.9,
+  "fim": 14.08
+ },
+ {
+  "palavra": "ao",
+  "inicio": 14.08,
+  "fim": 14.28
+ },
+ {
+  "palavra": "plugue.",
+  "inicio": 14.28,
+  "fim": 14.58
+ },
+ {
+  "palavra": "O",
+  "inicio": 15.02,
+  "fim": 15.08
+ },
+ {
+  "palavra": "revestimento",
+  "inicio": 15.08,
+  "fim": 15.58
+ },
+ {
+  "palavra": "queima",
+  "inicio": 15.58,
+  "fim": 16.12
+ },
+ {
+  "palavra": "e",
+  "inicio": 16.12,
+  "fim": 16.32
+ },
+ {
+  "palavra": "solta",
+  "inicio": 16.32,
+  "fim": 16.66
+ },
+ {
+  "palavra": "um",
+  "inicio": 16.66,
+  "fim": 16.78
+ },
+ {
+  "palavra": "gás",
+  "inicio": 16.78,
+  "fim": 17.04
+ },
+ {
+  "palavra": "que",
+  "inicio": 17.04,
+  "fim": 17.18
+ },
+ {
+  "palavra": "protege",
+  "inicio": 17.28,
+  "fim": 17.7
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.7,
+  "fim": 17.78
+ },
+ {
+  "palavra": "metal.",
+  "inicio": 17.78,
+  "fim": 18.18
+ },
+ {
+  "palavra": "E",
+  "inicio": 18.58,
+  "fim": 18.66
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.66,
+  "fim": 18.76
+ },
+ {
+  "palavra": "arco",
+  "inicio": 18.76,
+  "fim": 19.04
+ },
+ {
+  "palavra": "chega",
+  "inicio": 19.06,
+  "fim": 19.28
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.28,
+  "fim": 19.46
+ },
+ {
+  "palavra": "uns",
+  "inicio": 19.46,
+  "fim": 19.52
+ },
+ {
+  "palavra": "seis",
+  "inicio": 19.52,
+  "fim": 19.88
+ },
+ {
+  "palavra": "mil",
+  "inicio": 19.88,
+  "fim": 20.22
+ },
+ {
+  "palavra": "graus",
+  "inicio": 20.22,
+  "fim": 20.66
+ },
+ {
+  "palavra": "ou",
+  "inicio": 20.66,
+  "fim": 20.9
+ },
+ {
+  "palavra": "mais,",
+  "inicio": 20.9,
+  "fim": 21.36
+ },
+ {
+  "palavra": "parecido",
+  "inicio": 21.58,
+  "fim": 21.98
+ },
+ {
+  "palavra": "com",
+  "inicio": 21.98,
+  "fim": 22.16
+ },
+ {
+  "palavra": "a",
+  "inicio": 22.16,
+  "fim": 22.22
+ },
+ {
+  "palavra": "superfície",
+  "inicio": 22.22,
+  "fim": 22.78
+ },
+ {
+  "palavra": "do",
+  "inicio": 22.78,
+  "fim": 22.92
+ },
+ {
+  "palavra": "Sol.",
+  "inicio": 22.92,
+  "fim": 23.02
+ }
+]

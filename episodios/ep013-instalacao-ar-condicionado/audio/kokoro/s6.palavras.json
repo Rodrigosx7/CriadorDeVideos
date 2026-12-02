@@ -1,0 +1,272 @@
+[
+ {
+  "palavra": "Ele",
+  "inicio": 0.21,
+  "fim": 0.31
+ },
+ {
+  "palavra": "organiza",
+  "inicio": 0.31,
+  "fim": 0.81
+ },
+ {
+  "palavra": "os",
+  "inicio": 0.81,
+  "fim": 0.97
+ },
+ {
+  "palavra": "tubos",
+  "inicio": 1.01,
+  "fim": 1.33
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.33,
+  "fim": 1.55
+ },
+ {
+  "palavra": "veda",
+  "inicio": 1.55,
+  "fim": 1.85
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.85,
+  "fim": 1.95
+ },
+ {
+  "palavra": "passagem",
+  "inicio": 2.01,
+  "fim": 2.45
+ },
+ {
+  "palavra": "na",
+  "inicio": 2.45,
+  "fim": 2.55
+ },
+ {
+  "palavra": "parede.",
+  "inicio": 2.55,
+  "fim": 2.89
+ },
+ {
+  "palavra": "Encaixa",
+  "inicio": 3.57,
+  "fim": 3.83
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.83,
+  "fim": 3.99
+ },
+ {
+  "palavra": "parte",
+  "inicio": 3.99,
+  "fim": 4.15
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.15,
+  "fim": 4.35
+ },
+ {
+  "palavra": "baixo",
+  "inicio": 4.35,
+  "fim": 4.67
+ },
+ {
+  "palavra": "da",
+  "inicio": 4.67,
+  "fim": 4.87
+ },
+ {
+  "palavra": "unidade",
+  "inicio": 4.87,
+  "fim": 5.21
+ },
+ {
+  "palavra": "interna",
+  "inicio": 5.23,
+  "fim": 5.77
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.77,
+  "fim": 5.95
+ },
+ {
+  "palavra": "coloca",
+  "inicio": 6.03,
+  "fim": 6.27
+ },
+ {
+  "palavra": "os",
+  "inicio": 6.27,
+  "fim": 6.47
+ },
+ {
+  "palavra": "parafusos",
+  "inicio": 6.55,
+  "fim": 7.01
+ },
+ {
+  "palavra": "finais.",
+  "inicio": 7.01,
+  "fim": 7.31
+ },
+ {
+  "palavra": "Antes",
+  "inicio": 8.05,
+  "fim": 8.05
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.05,
+  "fim": 8.27
+ },
+ {
+  "palavra": "ligar",
+  "inicio": 8.27,
+  "fim": 8.51
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.51,
+  "fim": 8.59
+ },
+ {
+  "palavra": "aparelho,",
+  "inicio": 8.59,
+  "fim": 9.27
+ },
+ {
+  "palavra": "faz",
+  "inicio": 9.29,
+  "fim": 9.31
+ },
+ {
+  "palavra": "um",
+  "inicio": 9.31,
+  "fim": 9.47
+ },
+ {
+  "palavra": "teste",
+  "inicio": 9.47,
+  "fim": 9.69
+ },
+ {
+  "palavra": "simples:",
+  "inicio": 9.69,
+  "fim": 10.13
+ },
+ {
+  "palavra": "despeja",
+  "inicio": 10.65,
+  "fim": 11.09
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.09,
+  "fim": 11.21
+ },
+ {
+  "palavra": "copo",
+  "inicio": 11.21,
+  "fim": 11.55
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.55,
+  "fim": 11.67
+ },
+ {
+  "palavra": "água",
+  "inicio": 11.67,
+  "fim": 11.95
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 11.95,
+  "fim": 12.39
+ },
+ {
+  "palavra": "do",
+  "inicio": 12.39,
+  "fim": 12.57
+ },
+ {
+  "palavra": "evaporador.",
+  "inicio": 12.57,
+  "fim": 13.17
+ },
+ {
+  "palavra": "A",
+  "inicio": 13.59,
+  "fim": 13.65
+ },
+ {
+  "palavra": "água",
+  "inicio": 13.65,
+  "fim": 13.91
+ },
+ {
+  "palavra": "cai",
+  "inicio": 13.91,
+  "fim": 14.21
+ },
+ {
+  "palavra": "na",
+  "inicio": 14.21,
+  "fim": 14.35
+ },
+ {
+  "palavra": "bandeja,",
+  "inicio": 14.35,
+  "fim": 14.79
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.05,
+  "fim": 15.13
+ },
+ {
+  "palavra": "ele",
+  "inicio": 15.13,
+  "fim": 15.25
+ },
+ {
+  "palavra": "confere",
+  "inicio": 15.25,
+  "fim": 15.67
+ },
+ {
+  "palavra": "se",
+  "inicio": 15.67,
+  "fim": 15.89
+ },
+ {
+  "palavra": "sai",
+  "inicio": 15.89,
+  "fim": 16.13
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 16.13,
+  "fim": 16.35
+ },
+ {
+  "palavra": "dreno",
+  "inicio": 16.35,
+  "fim": 16.59
+ },
+ {
+  "palavra": "lá",
+  "inicio": 16.59,
+  "fim": 16.77
+ },
+ {
+  "palavra": "fora.",
+  "inicio": 16.77,
+  "fim": 17.11
+ }
+]

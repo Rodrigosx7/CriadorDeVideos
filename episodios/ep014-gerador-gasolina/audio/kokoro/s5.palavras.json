@@ -1,0 +1,247 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.36,
+  "fim": 0.44
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.44,
+  "fim": 0.5
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.5,
+  "fim": 0.6
+ },
+ {
+  "palavra": "rotor",
+  "inicio": 0.6,
+  "fim": 0.78
+ },
+ {
+  "palavra": "ficasse",
+  "inicio": 0.78,
+  "fim": 1.2
+ },
+ {
+  "palavra": "parado?",
+  "inicio": 1.2,
+  "fim": 1.6
+ },
+ {
+  "palavra": "Mesmo",
+  "inicio": 2.34,
+  "fim": 2.66
+ },
+ {
+  "palavra": "com",
+  "inicio": 2.66,
+  "fim": 2.82
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.82,
+  "fim": 2.94
+ },
+ {
+  "palavra": "eletroímã",
+  "inicio": 2.94,
+  "fim": 3.48
+ },
+ {
+  "palavra": "ligado,",
+  "inicio": 3.48,
+  "fim": 4.04
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.28,
+  "fim": 4.36
+ },
+ {
+  "palavra": "campo",
+  "inicio": 4.36,
+  "fim": 4.58
+ },
+ {
+  "palavra": "fica",
+  "inicio": 4.58,
+  "fim": 4.86
+ },
+ {
+  "palavra": "parado",
+  "inicio": 4.86,
+  "fim": 5.34
+ },
+ {
+  "palavra": "em",
+  "inicio": 5.34,
+  "fim": 5.48
+ },
+ {
+  "palavra": "relação",
+  "inicio": 5.48,
+  "fim": 5.68
+ },
+ {
+  "palavra": "às",
+  "inicio": 5.68,
+  "fim": 5.94
+ },
+ {
+  "palavra": "bobinas.",
+  "inicio": 5.94,
+  "fim": 6.38
+ },
+ {
+  "palavra": "A",
+  "inicio": 6.98,
+  "fim": 7.08
+ },
+ {
+  "palavra": "lâmpada",
+  "inicio": 7.08,
+  "fim": 7.4
+ },
+ {
+  "palavra": "continua",
+  "inicio": 7.4,
+  "fim": 7.84
+ },
+ {
+  "palavra": "apagada.",
+  "inicio": 7.84,
+  "fim": 8.58
+ },
+ {
+  "palavra": "Volta!",
+  "inicio": 9.28,
+  "fim": 9.54
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 10.02,
+  "fim": 10.2
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 10.2,
+  "fim": 10.5
+ },
+ {
+  "palavra": "o",
+  "inicio": 10.5,
+  "fim": 10.64
+ },
+ {
+  "palavra": "rotor",
+  "inicio": 10.64,
+  "fim": 10.86
+ },
+ {
+  "palavra": "girar.",
+  "inicio": 10.86,
+  "fim": 11.32
+ },
+ {
+  "palavra": "A",
+  "inicio": 11.86,
+  "fim": 11.96
+ },
+ {
+  "palavra": "cada",
+  "inicio": 11.96,
+  "fim": 12.14
+ },
+ {
+  "palavra": "passagem",
+  "inicio": 12.14,
+  "fim": 12.7
+ },
+ {
+  "palavra": "dos",
+  "inicio": 12.7,
+  "fim": 12.8
+ },
+ {
+  "palavra": "polos,",
+  "inicio": 12.8,
+  "fim": 13.2
+ },
+ {
+  "palavra": "muda",
+  "inicio": 13.6,
+  "fim": 13.84
+ },
+ {
+  "palavra": "o",
+  "inicio": 13.84,
+  "fim": 13.92
+ },
+ {
+  "palavra": "fluxo",
+  "inicio": 13.92,
+  "fim": 14.26
+ },
+ {
+  "palavra": "magnético",
+  "inicio": 14.26,
+  "fim": 14.78
+ },
+ {
+  "palavra": "nas",
+  "inicio": 14.78,
+  "fim": 14.96
+ },
+ {
+  "palavra": "bobinas",
+  "inicio": 14.96,
+  "fim": 15.44
+ },
+ {
+  "palavra": "fixas",
+  "inicio": 15.44,
+  "fim": 15.84
+ },
+ {
+  "palavra": "do",
+  "inicio": 15.84,
+  "fim": 15.98
+ },
+ {
+  "palavra": "estator.",
+  "inicio": 15.98,
+  "fim": 16.44
+ },
+ {
+  "palavra": "É",
+  "inicio": 17.1,
+  "fim": 17.2
+ },
+ {
+  "palavra": "aí",
+  "inicio": 17.2,
+  "fim": 17.42
+ },
+ {
+  "palavra": "que",
+  "inicio": 17.42,
+  "fim": 17.54
+ },
+ {
+  "palavra": "aparece",
+  "inicio": 17.54,
+  "fim": 17.82
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.82,
+  "fim": 18.04
+ },
+ {
+  "palavra": "tensão.",
+  "inicio": 18.04,
+  "fim": 18.48
+ }
+]

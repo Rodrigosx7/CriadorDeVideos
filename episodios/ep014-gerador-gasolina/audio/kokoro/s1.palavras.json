@@ -1,0 +1,182 @@
+[
+ {
+  "palavra": "Como",
+  "inicio": 0.08,
+  "fim": 0.3
+ },
+ {
+  "palavra": "gasolina",
+  "inicio": 0.3,
+  "fim": 0.84
+ },
+ {
+  "palavra": "acende",
+  "inicio": 0.84,
+  "fim": 1.22
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.22,
+  "fim": 1.42
+ },
+ {
+  "palavra": "lâmpada?",
+  "inicio": 1.42,
+  "fim": 1.94
+ },
+ {
+  "palavra": "A",
+  "inicio": 2.74,
+  "fim": 2.84
+ },
+ {
+  "palavra": "rua",
+  "inicio": 2.84,
+  "fim": 3.0
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 3.0,
+  "fim": 3.46
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 3.58,
+  "fim": 3.68
+ },
+ {
+  "palavra": "no",
+  "inicio": 3.68,
+  "fim": 3.88
+ },
+ {
+  "palavra": "escuro.",
+  "inicio": 3.88,
+  "fim": 4.26
+ },
+ {
+  "palavra": "No",
+  "inicio": 4.84,
+  "fim": 4.875
+ },
+ {
+  "palavra": "quintal,",
+  "inicio": 4.875,
+  "fim": 5.62
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 5.68,
+  "fim": 5.715
+ },
+ {
+  "palavra": "puxa",
+  "inicio": 5.715,
+  "fim": 6.08
+ },
+ {
+  "palavra": "uma",
+  "inicio": 6.08,
+  "fim": 6.26
+ },
+ {
+  "palavra": "corda,",
+  "inicio": 6.26,
+  "fim": 6.74
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.94,
+  "fim": 7.04
+ },
+ {
+  "palavra": "motor",
+  "inicio": 7.04,
+  "fim": 7.28
+ },
+ {
+  "palavra": "ronca",
+  "inicio": 7.28,
+  "fim": 7.78
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.78,
+  "fim": 8.08
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.08,
+  "fim": 8.2
+ },
+ {
+  "palavra": "lâmpada",
+  "inicio": 8.2,
+  "fim": 8.52
+ },
+ {
+  "palavra": "ligada",
+  "inicio": 8.52,
+  "fim": 8.88
+ },
+ {
+  "palavra": "na",
+  "inicio": 8.88,
+  "fim": 9.02
+ },
+ {
+  "palavra": "tomada",
+  "inicio": 9.02,
+  "fim": 9.4
+ },
+ {
+  "palavra": "do",
+  "inicio": 9.4,
+  "fim": 9.54
+ },
+ {
+  "palavra": "gerador",
+  "inicio": 9.54,
+  "fim": 9.88
+ },
+ {
+  "palavra": "acende.",
+  "inicio": 9.88,
+  "fim": 10.36
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 10.94,
+  "fim": 11.06
+ },
+ {
+  "palavra": "onde,",
+  "inicio": 11.06,
+  "fim": 11.44
+ },
+ {
+  "palavra": "lá",
+  "inicio": 11.54,
+  "fim": 11.575
+ },
+ {
+  "palavra": "dentro,",
+  "inicio": 11.575,
+  "fim": 11.98
+ },
+ {
+  "palavra": "aparece",
+  "inicio": 12.04,
+  "fim": 12.26
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.26,
+  "fim": 12.44
+ },
+ {
+  "palavra": "eletricidade?",
+  "inicio": 12.44,
+  "fim": 12.99
+ }
+]

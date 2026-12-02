@@ -1,0 +1,142 @@
+[
+ {
+  "palavra": "Com",
+  "inicio": 0.29,
+  "fim": 0.29
+ },
+ {
+  "palavra": "tanto",
+  "inicio": 0.29,
+  "fim": 0.67
+ },
+ {
+  "palavra": "elétron",
+  "inicio": 0.67,
+  "fim": 1.09
+ },
+ {
+  "palavra": "solto,",
+  "inicio": 1.09,
+  "fim": 1.79
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.81,
+  "fim": 1.81
+ },
+ {
+  "palavra": "ar",
+  "inicio": 1.81,
+  "fim": 1.95
+ },
+ {
+  "palavra": "vira",
+  "inicio": 1.95,
+  "fim": 2.21
+ },
+ {
+  "palavra": "plasma,",
+  "inicio": 2.21,
+  "fim": 2.69
+ },
+ {
+  "palavra": "um",
+  "inicio": 3.09,
+  "fim": 3.19
+ },
+ {
+  "palavra": "gás",
+  "inicio": 3.19,
+  "fim": 3.43
+ },
+ {
+  "palavra": "cheio",
+  "inicio": 3.43,
+  "fim": 3.91
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.91,
+  "fim": 4.01
+ },
+ {
+  "palavra": "partículas",
+  "inicio": 4.01,
+  "fim": 4.61
+ },
+ {
+  "palavra": "com",
+  "inicio": 4.61,
+  "fim": 4.75
+ },
+ {
+  "palavra": "carga.",
+  "inicio": 4.75,
+  "fim": 5.03
+ },
+ {
+  "palavra": "E",
+  "inicio": 5.59,
+  "fim": 5.65
+ },
+ {
+  "palavra": "plasma",
+  "inicio": 5.71,
+  "fim": 5.99
+ },
+ {
+  "palavra": "conduz.",
+  "inicio": 5.99,
+  "fim": 6.69
+ },
+ {
+  "palavra": "Abriu",
+  "inicio": 7.17,
+  "fim": 7.45
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.45,
+  "fim": 7.51
+ },
+ {
+  "palavra": "caminho.",
+  "inicio": 7.51,
+  "fim": 7.69
+ },
+ {
+  "palavra": "Por",
+  "inicio": 8.23,
+  "fim": 8.35
+ },
+ {
+  "palavra": "isso",
+  "inicio": 8.47,
+  "fim": 8.57
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.57,
+  "fim": 8.71
+ },
+ {
+  "palavra": "faísca",
+  "inicio": 8.75,
+  "fim": 9.11
+ },
+ {
+  "palavra": "brilha",
+  "inicio": 9.11,
+  "fim": 9.65
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.65,
+  "fim": 9.83
+ },
+ {
+  "palavra": "estala.",
+  "inicio": 9.83,
+  "fim": 10.28
+ }
+]

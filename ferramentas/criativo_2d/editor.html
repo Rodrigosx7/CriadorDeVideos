@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editor de Personagem · 2D criativo</title>
+<style>
+:root{--bg:#14161c;--card:#1f222b;--borda:#2e323d;--txt:#eef0f4;--mudo:#9aa1b2;--ac:#ff8a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.4 system-ui,Segoe UI,Roboto,sans-serif}
+header{padding:14px 16px;border-bottom:1px solid var(--borda);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0 auto 0 0}
+button,select,input{font:inherit;color:var(--txt);background:var(--card);border:1px solid var(--borda);border-radius:10px;padding:8px 12px}
+button{cursor:pointer}button:hover{border-color:var(--ac)}
+button.pri{background:var(--ac);border-color:var(--ac);color:#111;font-weight:700}
+main{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:16px;padding:16px;max-width:1200px;margin:auto}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+.palco{background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:10px;position:sticky;top:10px;align-self:start}
+canvas{width:100%;height:auto;border-radius:12px;display:block}
+.poses{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.poses button{padding:5px 10px;font-size:13px}
+.passos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.passos button.on{border-color:var(--ac);color:var(--ac)}
+.painel{background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:16px}
+.grupo{margin-bottom:16px}.grupo h3{margin:0 0 8px;font-size:13px;color:var(--mudo);text-transform:uppercase;letter-spacing:.05em}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button.on{background:var(--ac);color:#111;border-color:var(--ac)}
+.cores{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cor{width:34px;height:34px;border-radius:50%;border:3px solid transparent;padding:0}
+.cor.on{border-color:#fff}
+input[type=color]{width:44px;height:36px;padding:2px}
+.lista{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:6px;background:#262a35;border:1px solid var(--borda);border-radius:999px;padding:4px 10px}
+.chip.on{border-color:var(--ac)}
+.chip button{padding:0 6px;border:none;background:none}
+textarea{width:100%;min-height:90px;background:#0e1015;color:#9fe39f;border:1px solid var(--borda);border-radius:10px;padding:10px;font:12px monospace}
+.dica{color:var(--mudo);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎨 Editor de Personagem · 2D criativo</h1>
+  <button id="sortear">🎲 Sortear</button>
+  <button id="novo">＋ Personagem</button>
+</header>
+<main>
+  <section class="palco">
+    <canvas id="tela" width="720" height="1000"></canvas>
+    <div class="poses" id="poses"></div>
+    <div class="lista" id="lista" style="margin-top:10px"></div>
+  </section>
+  <section>
+    <div class="passos" id="passos"></div>
+    <div class="painel" id="painel"></div>
+  </section>
+</main>
+<script>
+// ===== mesma geometria de ferramentas/criativo_2d/personagem.py =====
+const PADRAO={nome:"Personagem",tipo:"homem",corpo:"medio",expressao:"normal",cabelo:"curto",pele:"#E0A46E",
+ cor_cabelo:"#2B1B12",roupa:"camiseta",cor_roupa:"#2F6FDE",cor_camisa:"#FFFFFF",gravata:"nenhuma",cor_gravata:"#D7263D",
+ oculos:false,bigode:false,chapeu:"nenhum",cor_chapeu:"#333333",ativo:true};
+const OP={tipo:["homem","mulher","menino","menina","idoso","idosa","gato","cachorro"],corpo:["magro","medio","largo"],
+ expressao:["normal","feliz","piscando","malandro","choque","bravo","pensativo"],
+ cabelo:["careca","curto","degrade","risco","topete","arrepiado","longo","coque","rabo","cacheado"],
+ roupa:["camiseta","terno","vestido","moletom","jaleco","macacao"],gravata:["nenhuma","normal","borboleta"],
+ chapeu:["nenhum","chapeu","bone","capacete"]};
+const PELES=["#FCE0C8","#F1C6A0","#E0A46E","#C68650","#8D5A3B","#6B4226","#4A2C1A"];
+const CABELOS=["#111111","#2B1B12","#5A3214","#7A3B12","#C9822B","#E8C547","#D9D9D9","#E2483D","#5B6CFF"];
+const ROUPAS=["#2F6FDE","#2B2B3A","#E2483D","#2DB84D","#F2A93B","#8C6FD1","#FF7AA2","#FFFFFF","#3A3F55"];
+const TEMAS={fofo:{ceu:["#FFE3EC","#FFF6E9"],chao:"#F7C9D4",c:7,cc:"#3B2A35",boch:true,pad:"bolinhas"},
+ dia:{ceu:["#7EC8F7","#D7F0FF"],chao:"#7BC96F",c:7,cc:"#1E1E1E",pad:"nuvens"},
+ noturno:{ceu:["#0B1533","#25305E"],chao:"#1B2347",c:7,cc:"#0A0A12",pad:"estrelas"},
+ caderno:{ceu:["#FBF8EF","#FBF8EF"],chao:"#EDE6D3",c:5,cc:"#3A3A46",pad:"pautas"},
+ gibi:{ceu:["#FFE14D","#FFB627"],chao:"#F28C28",c:11,cc:"#000000",pad:"reticula"},
+ minimalista:{ceu:["#EEF0F3","#EEF0F3"],chao:"#DADDE3",c:0,cc:"#000"},
+ palito:{ceu:["#FFFFFF","#FFFFFF"],chao:"#FFFFFF",c:0,cc:"#111111",palito:true}};
+const NOMES_TEMA={fofo:"Fofo",dia:"Dia colorido",noturno:"Noturno",caderno:"Caderno",gibi:"Gibi",minimalista:"Minimalista",palito:"Boneco palito"};
+
+function esc(c,f=.82){c=c.replace('#','');const v=[0,2,4].map(i=>Math.round(parseInt(c.substr(i,2),16)*f));return '#'+v.map(x=>x.toString(16).padStart(2,'0')).join('')}
+
+class Pena{constructor(ctx,cx,cy,s,lw,cc){Object.assign(this,{ctx,cx,cy,s,lw,cc})}
+ X(x){return this.cx+x*this.s}Y(y){return this.cy+y*this.s}
+ fin(cor,borda=true){const c=this.ctx;if(cor){c.fillStyle=cor;c.fill()}if(borda&&this.lw){c.lineWidth=this.lw*this.s;c.strokeStyle=this.cc;c.lineJoin="round";c.stroke()}}
+ elipse(x0,y0,x1,y1,cor,b=true){const c=this.ctx;c.beginPath();c.ellipse(this.X((x0+x1)/2),this.Y((y0+y1)/2),Math.abs(x1-x0)/2*this.s,Math.abs(y1-y0)/2*this.s,0,0,Math.PI*2);this.fin(cor,b)}
+ circulo(x,y,r,cor,b=true){this.elipse(x-r,y-r,x+r,y+r,cor,b)}
+ ret(x0,y0,x1,y1,cor,r=0,b=true){const c=this.ctx;c.beginPath();c.roundRect(this.X(x0),this.Y(y0),(x1-x0)*this.s,(y1-y0)*this.s,r*this.s);this.fin(cor,b)}
+ poli(pts,cor,b=true){const c=this.ctx;c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(this.X(x),this.Y(y)):c.moveTo(this.X(x),this.Y(y)));c.closePath();this.fin(cor,b)}
+ linha(pts,cor,larg){const c=this.ctx;c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(this.X(x),this.Y(y)):c.moveTo(this.X(x),this.Y(y)));c.strokeStyle=cor;c.lineWidth=larg*this.s;c.lineCap="round";c.lineJoin="round";c.stroke()}
+ membro(pts,cor,larg){if(this.lw)this.linha(pts,this.cc,larg+2*this.lw);this.linha(pts,cor,larg)}
+ arco(x0,y0,x1,y1,a0,a1,larg,cor){const c=this.ctx;c.beginPath();c.ellipse(this.X((x0+x1)/2),this.Y((y0+y1)/2),(x1-x0)/2*this.s,(y1-y0)/2*this.s,0,a0*Math.PI/180,a1*Math.PI/180);c.strokeStyle=cor||this.cc;c.lineWidth=larg*this.s;c.lineCap="butt";c.stroke()}
+ corda(x0,y0,x1,y1,cor,b=true){const c=this.ctx;c.beginPath();c.ellipse(this.X((x0+x1)/2),this.Y((y0+y1)/2),(x1-x0)/2*this.s,(y1-y0)/2*this.s,0,Math.PI,2*Math.PI);c.closePath();this.fin(cor,b)}
+}
+
+function desenhar(ctx,p,cx,cyPe,altPx,tema,boca,fechado,pose,t){
+ const expr=p.expressao,cri=["menino","menina"].includes(p.tipo),ido=["idoso","idosa"].includes(p.tipo);
+ const larg={magro:.8,medio:1,largo:1.3}[p.corpo]||1;
+ const y0=105,y1=cri?215:250,pe=cri?290:335,curva=ido?8:0;
+ const s=altPx/(pe+110);let cy=cyPe-pe*s;
+ if(pose==="comemora")cy-=Math.abs(Math.sin(t*9))*18*s; if(pose==="choque")cy-=10*s;
+ if(tema.palito)return palito(ctx,p,cx,cy,s,tema,boca,fechado,pose,t,expr);
+ const pn=new Pena(ctx,cx,cy,s,tema.c,tema.cc);
+ if(["gato","cachorro"].includes(p.tipo))return bicho(pn,p,tema,boca,fechado,expr,pose,t);
+ const L=70*larg,pele=p.pele,roupa=p.cor_roupa,camisa=p.cor_camisa,calca=p.roupa==="macacao"?roupa:"#3A3F55";
+ cabeloTras(pn,p);
+ if(p.roupa==="vestido"){pn.membro([[-25,y1+20],[-25,pe-12]],pele,22);pn.membro([[25,y1+20],[25,pe-12]],pele,22)}
+ else{pn.membro([[-28,y1-10],[-28-curva,pe-12]],calca,34);pn.membro([[28,y1-10],[28+curva,pe-12]],calca,34)}
+ for(const sx of[-1,1])pn.elipse(sx*28-26+sx*8,pe-26,sx*28+26+sx*8,pe+4,"#2A2A2A");
+ const o=y0+25;
+ const B={parado:[[-L-10,o+105],[L+10,o+105]],aponta:[[-L-10,o+105],[L+95,o-35]],comemora:[[-L-40,o-120],[L+40,o-120]],
+  pensa:[[-L-10,o+105],[28,62]],choque:[[-L-55,o-70],[L+55,o-70]],acena:[[-L-10,o+105],[L+60+15*Math.sin(t*10),o-110]]}[pose]||[[-L-10,o+105],[L+10,o+105]];
+ const manga=p.roupa==="jaleco"?"#F4F6F8":roupa;
+ [-1,1].forEach((sx,k)=>{const m=B[k];const cot=[(sx*(L+4)+m[0])/2+sx*6,(o+m[1])/2+6];pn.membro([[sx*(L-8),o],cot,m],manga,28);pn.circulo(m[0],m[1],17,pele)});
+ if(p.roupa==="vestido")pn.poli([[-L+6,y0],[L-6,y0],[L+30,y1+40],[-L-30,y1+40]],roupa);
+ else if(p.roupa==="jaleco"){pn.ret(-L,y0,L,y1+10,camisa,30);pn.poli([[-L,y0+10],[-12,y0],[-18,y1+45],[-L-8,y1+45]],"#F4F6F8");pn.poli([[L,y0+10],[12,y0],[18,y1+45],[L+8,y1+45]],"#F4F6F8")}
+ else pn.ret(-L,y0,L,y1,roupa,30);
+ if(p.roupa==="terno"){pn.poli([[-26,y0],[26,y0],[0,y0+85]],camisa,false);pn.poli([[-26,y0],[-6,y0+85],[-40,y0+40]],esc(roupa));pn.poli([[26,y0],[6,y0+85],[40,y0+40]],esc(roupa));for(const yb of[y0+100,y0+125])pn.circulo(0,yb,5,esc(roupa,.6),false)}
+ if(p.roupa==="moletom"){pn.ret(-30,y0+70,30,y0+100,esc(roupa),8);pn.arco(-45,y0-15,45,y0+35,20,160,7)}
+ if(p.roupa==="macacao"){pn.ret(-40,y0+25,40,y1,esc(roupa,.9),10);for(const sx of[-1,1])pn.circulo(sx*30,y0+32,6,"#E8C547")}
+ if(p.gravata==="normal")pn.poli([[-10,y0+2],[10,y0+2],[6,y0+16],[14,y0+80],[0,y0+95],[-14,y0+80],[-6,y0+16]],p.cor_gravata);
+ else if(p.gravata==="borboleta"){pn.poli([[0,y0+10],[-30,y0-4],[-30,y0+24]],p.cor_gravata);pn.poli([[0,y0+10],[30,y0-4],[30,y0+24]],p.cor_gravata);pn.circulo(0,y0+10,7,esc(p.cor_gravata))}
+ pn.ret(-20,80,20,y0+8,pele,6,false);pn.circulo(-98,12,20,pele);pn.circulo(98,12,20,pele);
+ const r=1+.012*Math.sin(t*2.4);pn.elipse(-100,-100*r,100,100,pele);
+ if(tema.boch)for(const sx of[-1,1])pn.elipse(sx*58-16,28,sx*58+16,44,"#F59AA8",false);
+ cabeloFrente(pn,p);rosto(pn,p,expr,boca,fechado);
+ if(p.oculos){for(const sx of[-1,1]){ctx.beginPath();ctx.ellipse(pn.X(sx*38),pn.Y(-4),28*s,26*s,0,0,7);ctx.lineWidth=6*s;ctx.strokeStyle="#1E1E1E";ctx.stroke()}pn.linha([[-10,-6],[10,-6]],"#1E1E1E",5)}
+ if(p.bigode)pn.poli([[0,30],[-38,40],[-30,48],[0,40],[30,48],[38,40]],p.cor_cabelo,false);
+ chapeu(pn,p);
+}
+function cabeloTras(pn,p){const c=p.cabelo,cor=p.cor_cabelo;
+ if(c==="longo")pn.ret(-112,-60,112,120,cor,50);else if(c==="rabo")pn.elipse(70,-40,150,110,cor);
+ else if(c==="cacheado")for(let i=0;i<10;i++){const a=Math.PI+i*Math.PI/9;pn.circulo(108*Math.cos(a),-10+95*Math.sin(a)*.95,36,cor)}}
+function cabeloFrente(pn,p){const c=p.cabelo;let cor=p.cor_cabelo;if(["idoso","idosa"].includes(p.tipo)&&cor===PADRAO.cor_cabelo)cor="#D9D9D9";
+ if(c==="careca")return;
+ if(["curto","degrade","risco","topete","longo","rabo","coque","cacheado"].includes(c)){pn.corda(-106,-110,106,60,cor);if(["longo","rabo","coque"].includes(c))pn.poli([[-104,-30],[-40,-95],[-10,-30]],cor,false)}
+ if(c==="degrade")pn.arco(-100,-90,100,40,200,340,5,esc(cor,.6));
+ if(c==="risco")pn.linha([[-55,-85],[-30,-45]],"#F2D7C0",6);
+ if(c==="topete")pn.poli([[-70,-80],[-40,-150],[40,-160],[70,-120],[40,-85]],cor);
+ if(c==="arrepiado"){const pts=[[-100,-20]];for(let i=0;i<9;i++){const a=Math.PI+(i+.5)*Math.PI/9,r=i%2?100:150;pts.push([r*Math.cos(a),-10+r*Math.sin(a)])}pts.push([100,-20]);pn.poli(pts,cor)}
+ if(c==="coque")pn.circulo(0,-125,38,cor);
+ if(c==="cacheado")for(let i=0;i<7;i++)pn.circulo(-75+i*25,-85+(i%2)*10,26,cor);}
+function rosto(pn,p,expr,boca,fechado){const K="#1E1E1E";fechado=fechado||expr==="piscando";
+ for(const sx of[-1,1]){const x=sx*38;
+  if(fechado||(expr==="feliz"&&boca<.15)){pn.arco(x-20,-18,x+20,12,200,340,6,K);continue}
+  if(expr==="choque"){pn.elipse(x-24,-30,x+24,22,"#FFF");pn.circulo(x,-4,6,K,false);continue}
+  if(expr==="malandro"){pn.elipse(x-18,-22,x+18,14,"#FFF");pn.circulo(x+4,0,9,K,false);pn.corda(x-20,-24,x+20,16,p.pele,false);pn.linha([[x-20,-4],[x+20,-4]],K,5);continue}
+  pn.elipse(x-17,-24,x+17,16,"#FFF");pn.circulo(x+3,-2,9,K,false);pn.circulo(x+6,-6,3,"#FFF",false)}
+ if(expr==="bravo"){pn.linha([[-58,-42],[-20,-28]],K,8);pn.linha([[58,-42],[20,-28]],K,8)}
+ else if(expr==="malandro"){pn.linha([[-58,-36],[-20,-36]],K,7);pn.linha([[20,-52],[58,-44]],K,7)}
+ else if(expr==="choque"){pn.linha([[-58,-52],[-20,-58]],K,7);pn.linha([[20,-58],[58,-52]],K,7)}
+ else if(expr==="pensativo")pn.linha([[20,-46],[58,-40]],K,7);
+ if(boca>.08||expr==="choque"){const a=Math.max(boca,expr==="choque"?.7:0),h=6+30*a,lg=expr==="choque"?18:26;pn.elipse(-lg,50-h/2,lg,50+h/2,"#5A1A1A");if(h>18)pn.elipse(-12,50+h/2-12,12,50+h/2-2,"#E86A7A",false)}
+ else if(expr==="bravo")pn.arco(-24,48,24,78,200,340,6,K);
+ else if(expr==="pensativo")pn.linha([[-14,52],[18,46]],K,6);
+ else if(expr==="malandro")pn.arco(-30,20,26,60,10,120,6,K);
+ else pn.arco(-28,18,28,62,20,160,6,K);}
+function chapeu(pn,p){const c=p.chapeu,cor=p.cor_chapeu;
+ if(c==="chapeu"){pn.ret(-135,-95,135,-72,cor,10);pn.ret(-75,-175,75,-85,cor,12);pn.ret(-75,-110,75,-92,"#C9A227",0,false)}
+ else if(c==="bone"){pn.corda(-106,-125,106,30,cor);pn.ret(0,-62,150,-44,esc(cor),9)}
+ else if(c==="capacete"){pn.corda(-112,-135,112,25,"#F2C230");pn.ret(-125,-62,125,-46,"#F2C230",8)}}
+function bicho(pn,p,tema,boca,fechado,expr,pose,t){const cor=p.cor_cabelo!==PADRAO.cor_cabelo?p.cor_cabelo:(p.tipo==="gato"?"#F0A04B":"#B5835A");const pe=335,ab=Math.sin(t*6)*15;
+ pn.membro([[70,260],[140,220],[150+ab,150]],cor,22);pn.elipse(-85,80,85,310,cor);pn.elipse(-50,120,50,290,"#FFF3E2",false);
+ for(const sx of[-1,1])pn.elipse(sx*45-28,pe-45,sx*45+28,pe,cor);
+ if(p.tipo==="gato")for(const sx of[-1,1])pn.poli([[sx*95,-30],[sx*85,-130],[sx*30,-88]],cor);
+ else for(const sx of[-1,1])pn.elipse(sx*85-30,-60,sx*85+30,70,esc(cor,.75));
+ pn.circulo(0,0,100,cor);pn.elipse(-55,10,55,85,"#FFF3E2",false);pn.elipse(-14,18,14,36,"#3A2A2A",false);
+ rosto(pn,{...p,pele:cor},expr,boca,fechado);
+ if(p.tipo==="gato")for(const sx of[-1,1])for(const dy of[0,14])pn.linha([[sx*40,34+dy],[sx*105,26+dy*1.6]],"#3A2A2A",3);
+ chapeu(pn,p);}
+function palito(ctx,p,cx,cy,s,tema,boca,fechado,pose,t,expr){const pn=new Pena(ctx,cx,cy,s,0,"#111");const K="#111";
+ pn.circulo(0,0,90,"#FFF",false);ctx.lineWidth=9*s;ctx.strokeStyle=K;ctx.stroke();
+ pn.linha([[0,90],[0,230]],K,9);pn.linha([[0,230],[-50,335]],K,9);pn.linha([[0,230],[50,335]],K,9);
+ const M={aponta:[[-70,230],[150,60]],comemora:[[-90,0],[90,0]],choque:[[-110,40],[110,40]],pensa:[[-70,230],[20,70]],acena:[[-70,230],[100+15*Math.sin(t*10),10]]}[pose]||[[-70,230],[70,230]];
+ M.forEach(m=>pn.linha([[0,130],m],K,9));rosto(pn,{...p,pele:"#FFF"},expr,boca,fechado);}
+
+function fundo(ctx,W,H,tema,t,chao){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,tema.ceu[0]);g.addColorStop(1,tema.ceu[1]);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ const s=W/1080;
+ if(tema.pad==="bolinhas"){ctx.fillStyle="#FFD0DD";for(let i=0;i<14;i++)for(let j=0;j<26;j++){ctx.beginPath();ctx.arc(i*90*s+(j%2)*45*s,j*80*s,7*s,0,7);ctx.fill()}}
+ if(tema.pad==="estrelas"){ctx.fillStyle="#FFF7D6";for(let k=0;k<90;k++){const x=(k*137.5)%W,y=(k*71.3)%(chao*.8);ctx.beginPath();ctx.arc(x,y,(1.5+2.5*(.5+.5*Math.sin(t*3+x)))*s,0,7);ctx.fill()}}
+ if(tema.pad==="nuvens"){ctx.fillStyle="#FFF";[[120,330],[690,250]].forEach(([x0,y0],k)=>{const x=(x0+t*12)%(W/s+300)-150;[[0,0,60],[55,-25,70],[115,0,55]].forEach(([dx,dy,r])=>{ctx.beginPath();ctx.arc((x+dx)*s,(y0+dy)*s,r*s,0,7);ctx.fill()})})}
+ if(tema.pad==="pautas"){ctx.strokeStyle="#BFD3EE";ctx.lineWidth=3*s;for(let y=160*s;y<H;y+=58*s){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}ctx.strokeStyle="#F0A1A1";ctx.beginPath();ctx.moveTo(110*s,0);ctx.lineTo(110*s,H);ctx.stroke()}
+ if(tema.pad==="reticula"){ctx.fillStyle="#FFCB3D";for(let i=0;i<40;i++)for(let j=0;j<70;j++){ctx.beginPath();ctx.arc(i*30*s+(j%2)*15*s,j*28*s,4*s,0,7);ctx.fill()}}
+ if(!tema.palito){ctx.fillStyle=tema.chao;ctx.fillRect(0,chao,W,H-chao)}
+ ctx.strokeStyle=tema.palito?"#111":tema.cc;ctx.lineWidth=Math.max(tema.c,4)*s;ctx.beginPath();ctx.moveTo(0,chao);ctx.lineTo(W,chao);ctx.stroke();}
+
+// ===== estado / interface =====
+let estado={tema:"fofo",personagens:[{...PADRAO,nome:"Matusalém"}],sel:0,pose:"parado",passo:0};
+try{const s=JSON.parse(localStorage.getItem("np2d"));if(s&&s.personagens)estado={...estado,...s}}catch(e){}
+const salvar=()=>{try{localStorage.setItem("np2d",JSON.stringify(estado))}catch(e){}};
+const P=()=>estado.personagens[estado.sel];
+const PASSOS=["1 Corpo","2 Cabeça","3 Roupa","4 Detalhes","5 Finalizar"];
+const ROT={homem:"Homem",mulher:"Mulher",menino:"Menino",menina:"Menina",idoso:"Idoso",idosa:"Idosa",gato:"Gato",cachorro:"Cachorro",magro:"Magro",medio:"Médio",largo:"Largo",normal:"Normal",feliz:"Feliz",piscando:"Piscando",malandro:"Malandro",choque:"Em choque",bravo:"Bravo",pensativo:"Pensativo",careca:"Careca",curto:"Curto",degrade:"Degradê",risco:"Risco lateral",topete:"Topete",arrepiado:"Arrepiado",longo:"Longo",coque:"Coque",rabo:"Rabo de cavalo",cacheado:"Cacheado",camiseta:"Camiseta",terno:"Terno",vestido:"Vestido",moletom:"Moletom",jaleco:"Jaleco",macacao:"Macacão",nenhuma:"Nenhuma",borboleta:"Borboleta",nenhum:"Nenhum",chapeu:"Chapéu",bone:"Boné",capacete:"Capacete"};
+
+function opts(campo,lista){return `<div class="opts">${lista.map(v=>`<button data-c="${campo}" data-v="${v}" class="${P()[campo]===v?'on':''}">${ROT[v]||v}</button>`).join('')}</div>`}
+function cores(campo,lista){return `<div class="cores">${lista.map(c=>`<button class="cor ${P()[campo]===c?'on':''}" style="background:${c}" data-c="${campo}" data-v="${c}"></button>`).join('')}<input type="color" data-c="${campo}" value="${P()[campo]}"></div>`}
+function chk(campo,rot){return `<label style="margin-right:14px"><input type="checkbox" data-chk="${campo}" ${P()[campo]?'checked':''}> ${rot}</label>`}
+function codigo(){const d={estilo:estado.tema,personagens:estado.personagens.filter(p=>p.ativo).map(({ativo,...r})=>r)};return "NP2D1:"+btoa(unescape(encodeURIComponent(JSON.stringify(d))))}
+
+function painel(){const g=(t,h)=>`<div class="grupo"><h3>${t}</h3>${h}</div>`;let h="";
+ if(estado.passo===0)h=g("Tipo",opts("tipo",OP.tipo))+g("Corpo",opts("corpo",OP.corpo))+g("Expressão",opts("expressao",OP.expressao));
+ if(estado.passo===1)h=g("Penteado",opts("cabelo",OP.cabelo))+g("Tom de pele",cores("pele",PELES))+g("Cor do cabelo / pelo",cores("cor_cabelo",CABELOS));
+ if(estado.passo===2)h=g("Roupa",opts("roupa",OP.roupa))+g("Cor principal",cores("cor_roupa",ROUPAS))+g("Camisa por baixo",cores("cor_camisa",["#FFFFFF","#BFE3FF","#FFE9A8","#2B2B3A"]))+g("Gravata",opts("gravata",OP.gravata))+g("Cor da gravata",cores("cor_gravata",["#D7263D","#2F6FDE","#111111","#F2A93B"]));
+ if(estado.passo===3)h=g("Acessórios",chk("oculos","Óculos")+chk("bigode","Bigode"))+g("Na cabeça",opts("chapeu",OP.chapeu))+g("Cor do chapéu/boné",cores("cor_chapeu",["#333333","#E2483D","#2F6FDE","#8B5A2B","#FFFFFF"]));
+ if(estado.passo===4)h=g("Nome do personagem",`<input id="nome" value="${P().nome}" style="width:100%">`)+
+  g("Estilo do vídeo",`<div class="opts">${Object.keys(TEMAS).map(k=>`<button data-tema="${k}" class="${estado.tema===k?'on':''}">${NOMES_TEMA[k]}</button>`).join('')}</div>`)+
+  g("Personagens no código",`<p class="dica">Só os marcados entram no código. Desmarque quem não vai aparecer.</p>${estado.personagens.map((p,i)=>`<label style="display:block"><input type="checkbox" data-at="${i}" ${p.ativo?'checked':''}> ${p.nome} (${ROT[p.tipo]})</label>`).join('')}`)+
+  g("Código para o vídeo",`<textarea id="cod" readonly>${codigo()}</textarea><p><button class="pri" id="copiar">📋 Copiar código</button> <span class="dica" id="ok"></span></p><p class="dica">Cole este código no pedido do vídeo (skill criar-video, estilo 2d-criativo). Ele vai no campo <b>criativo.codigo</b> do episodio.json.</p>`);
+ document.getElementById("painel").innerHTML=h;
+ document.getElementById("passos").innerHTML=PASSOS.map((t,i)=>`<button data-passo="${i}" class="${i===estado.passo?'on':''}">${t}</button>`).join('')+(estado.passo<4?`<button class="pri" data-passo="${estado.passo+1}">Próximo →</button>`:'');
+ document.getElementById("lista").innerHTML=estado.personagens.map((p,i)=>`<span class="chip ${i===estado.sel?'on':''}"><a href="#" data-sel="${i}" style="color:inherit;text-decoration:none">${p.nome}</a>${estado.personagens.length>1?`<button data-del="${i}" title="Excluir">✕</button>`:''}</span>`).join('');
+ document.getElementById("poses").innerHTML=["parado","aponta","acena","pensa","choque","comemora"].map(v=>`<button data-pose="${v}" style="${estado.pose===v?'border-color:var(--ac)':''}">${v}</button>`).join('')+`<button data-fala="1">${fala?'🔇 parar fala':'🗣 falando'}</button>`;
+ salvar();}
+let fala=true;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-c],[data-passo],[data-tema],[data-sel],[data-del],[data-pose],[data-fala],#copiar");if(!b)return;e.preventDefault();const d=b.dataset;
+ if(d.c&&b.tagName==="BUTTON")P()[d.c]=d.v;
+ if(d.passo)estado.passo=+d.passo; if(d.tema)estado.tema=d.tema; if(d.sel)estado.sel=+d.sel; if(d.pose)estado.pose=d.pose; if(d.fala)fala=!fala;
+ if(d.del){estado.personagens.splice(+d.del,1);estado.sel=0}
+ if(b.id==="copiar"){const t=document.getElementById("cod");t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(()=>document.execCommand("copy")).finally(()=>document.getElementById("ok").textContent="Copiado!");return}
+ painel()});
+document.addEventListener("input",e=>{const d=e.target.dataset;if(d.c){P()[d.c]=e.target.value;salvar()}if(e.target.id==="nome"){P().nome=e.target.value||"Personagem";document.getElementById("cod").value=codigo();salvar()}});
+document.addEventListener("change",e=>{const d=e.target.dataset;if(d.chk)P()[d.chk]=e.target.checked;if(d.at)estado.personagens[+d.at].ativo=e.target.checked;if(d.c||d.chk||d.at||e.target.id==="nome")painel()});
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+document.getElementById("sortear").onclick=()=>{const p=P();for(const k of["tipo","corpo","expressao","cabelo","roupa","gravata","chapeu"])p[k]=pick(OP[k]);p.pele=pick(PELES);p.cor_cabelo=pick(CABELOS);p.cor_roupa=pick(ROUPAS);p.oculos=Math.random()<.3;p.bigode=Math.random()<.2;painel()};
+document.getElementById("novo").onclick=()=>{estado.personagens.push({...PADRAO,nome:"Personagem "+(estado.personagens.length+1),tipo:"mulher",cabelo:"longo",roupa:"vestido",cor_roupa:"#E2483D"});estado.sel=estado.personagens.length-1;estado.passo=0;painel()};
+
+const tela=document.getElementById("tela"),ctx=tela.getContext("2d");
+function loop(ms){const t=ms/1000,W=tela.width,H=tela.height,tema=TEMAS[estado.tema],chao=H*.86;
+ ctx.clearRect(0,0,W,H);fundo(ctx,W,H,tema,t,chao);
+ ctx.fillStyle="rgba(0,0,0,.18)";ctx.beginPath();ctx.ellipse(W/2,chao,W*.2,14,0,0,7);ctx.fill();
+ const boca=fala?Math.max(0,Math.sin(t*13)*.5+Math.sin(t*7.3)*.5):0;
+ desenhar(ctx,P(),W/2,chao,H*.72,tema,boca>.15?boca:0,(t%3.3)<.12,estado.pose,t);
+ requestAnimationFrame(loop)}
+painel();requestAnimationFrame(loop);
+</script>
+</body>
+</html>

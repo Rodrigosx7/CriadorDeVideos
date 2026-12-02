@@ -1,0 +1,347 @@
+[
+ {
+  "palavra": "Agora,",
+  "inicio": 0.36,
+  "fim": 0.7
+ },
+ {
+  "palavra": "como",
+  "inicio": 0.98,
+  "fim": 1.08
+ },
+ {
+  "palavra": "é",
+  "inicio": 1.08,
+  "fim": 1.18
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.18,
+  "fim": 1.24
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.24,
+  "fim": 1.38
+ },
+ {
+  "palavra": "lado",
+  "inicio": 1.38,
+  "fim": 1.64
+ },
+ {
+  "palavra": "conversa",
+  "inicio": 1.64,
+  "fim": 2.3
+ },
+ {
+  "palavra": "com",
+  "inicio": 2.3,
+  "fim": 2.44
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.44,
+  "fim": 2.58
+ },
+ {
+  "palavra": "outro?",
+  "inicio": 2.58,
+  "fim": 2.72
+ },
+ {
+  "palavra": "O",
+  "inicio": 3.3,
+  "fim": 3.34
+ },
+ {
+  "palavra": "refrigerista",
+  "inicio": 3.34,
+  "fim": 4.0
+ },
+ {
+  "palavra": "abre",
+  "inicio": 4.0,
+  "fim": 4.36
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.4,
+  "fim": 4.52
+ },
+ {
+  "palavra": "furo",
+  "inicio": 4.62,
+  "fim": 4.76
+ },
+ {
+  "palavra": "de",
+  "inicio": 4.76,
+  "fim": 4.92
+ },
+ {
+  "palavra": "sessenta",
+  "inicio": 4.92,
+  "fim": 5.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.4,
+  "fim": 5.54
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 5.54,
+  "fim": 5.74
+ },
+ {
+  "palavra": "milímetros,",
+  "inicio": 5.74,
+  "fim": 6.24
+ },
+ {
+  "palavra": "com",
+  "inicio": 6.5,
+  "fim": 6.5
+ },
+ {
+  "palavra": "uma",
+  "inicio": 6.5,
+  "fim": 6.68
+ },
+ {
+  "palavra": "leve",
+  "inicio": 6.68,
+  "fim": 7.02
+ },
+ {
+  "palavra": "descida",
+  "inicio": 7.02,
+  "fim": 7.46
+ },
+ {
+  "palavra": "pra",
+  "inicio": 7.46,
+  "fim": 7.64
+ },
+ {
+  "palavra": "fora.",
+  "inicio": 7.64,
+  "fim": 7.92
+ },
+ {
+  "palavra": "Por",
+  "inicio": 8.38,
+  "fim": 8.38
+ },
+ {
+  "palavra": "ali",
+  "inicio": 8.38,
+  "fim": 8.62
+ },
+ {
+  "palavra": "passam",
+  "inicio": 8.62,
+  "fim": 9.04
+ },
+ {
+  "palavra": "dois",
+  "inicio": 9.04,
+  "fim": 9.34
+ },
+ {
+  "palavra": "tubos",
+  "inicio": 9.34,
+  "fim": 9.78
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.78,
+  "fim": 9.9
+ },
+ {
+  "palavra": "cobre,",
+  "inicio": 9.9,
+  "fim": 10.24
+ },
+ {
+  "palavra": "um",
+  "inicio": 10.52,
+  "fim": 10.62
+ },
+ {
+  "palavra": "fino",
+  "inicio": 10.62,
+  "fim": 10.96
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.96,
+  "fim": 11.24
+ },
+ {
+  "palavra": "um",
+  "inicio": 11.24,
+  "fim": 11.34
+ },
+ {
+  "palavra": "grosso,",
+  "inicio": 11.34,
+  "fim": 11.6
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.1,
+  "fim": 12.14
+ },
+ {
+  "palavra": "cabo",
+  "inicio": 12.24,
+  "fim": 12.42
+ },
+ {
+  "palavra": "que",
+  "inicio": 12.42,
+  "fim": 12.64
+ },
+ {
+  "palavra": "liga",
+  "inicio": 12.64,
+  "fim": 12.84
+ },
+ {
+  "palavra": "as",
+  "inicio": 12.84,
+  "fim": 12.98
+ },
+ {
+  "palavra": "unidades",
+  "inicio": 12.98,
+  "fim": 13.32
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.32,
+  "fim": 13.72
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.72,
+  "fim": 13.78
+ },
+ {
+  "palavra": "mangueira",
+  "inicio": 13.78,
+  "fim": 14.22
+ },
+ {
+  "palavra": "do",
+  "inicio": 14.22,
+  "fim": 14.34
+ },
+ {
+  "palavra": "dreno.",
+  "inicio": 14.34,
+  "fim": 14.84
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 15.06,
+  "fim": 15.18
+ },
+ {
+  "palavra": "pendura",
+  "inicio": 15.24,
+  "fim": 15.56
+ },
+ {
+  "palavra": "a",
+  "inicio": 15.56,
+  "fim": 15.68
+ },
+ {
+  "palavra": "unidade",
+  "inicio": 15.68,
+  "fim": 16.0
+ },
+ {
+  "palavra": "interna",
+  "inicio": 16.0,
+  "fim": 16.5
+ },
+ {
+  "palavra": "pelos",
+  "inicio": 16.5,
+  "fim": 16.72
+ },
+ {
+  "palavra": "ganchos",
+  "inicio": 16.72,
+  "fim": 17.2
+ },
+ {
+  "palavra": "da",
+  "inicio": 17.2,
+  "fim": 17.36
+ },
+ {
+  "palavra": "placa",
+  "inicio": 17.36,
+  "fim": 17.74
+ },
+ {
+  "palavra": "e",
+  "inicio": 17.74,
+  "fim": 18.0
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 18.0,
+  "fim": 18.22
+ },
+ {
+  "palavra": "a",
+  "inicio": 18.22,
+  "fim": 18.38
+ },
+ {
+  "palavra": "parte",
+  "inicio": 18.4,
+  "fim": 18.6
+ },
+ {
+  "palavra": "de",
+  "inicio": 18.66,
+  "fim": 18.76
+ },
+ {
+  "palavra": "baixo",
+  "inicio": 18.76,
+  "fim": 19.0
+ },
+ {
+  "palavra": "afastada",
+  "inicio": 19.0,
+  "fim": 19.72
+ },
+ {
+  "palavra": "pra",
+  "inicio": 19.72,
+  "fim": 19.88
+ },
+ {
+  "palavra": "alcançar",
+  "inicio": 19.88,
+  "fim": 20.34
+ },
+ {
+  "palavra": "as",
+  "inicio": 20.34,
+  "fim": 20.5
+ },
+ {
+  "palavra": "conexões.",
+  "inicio": 20.5,
+  "fim": 21.0
+ }
+]

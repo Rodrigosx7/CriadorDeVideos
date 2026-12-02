@@ -1,0 +1,247 @@
+[
+ {
+  "palavra": "Com",
+  "inicio": 0.16,
+  "fim": 0.39
+ },
+ {
+  "palavra": "mais",
+  "inicio": 0.39,
+  "fim": 0.61
+ },
+ {
+  "palavra": "carga,",
+  "inicio": 0.61,
+  "fim": 1.03
+ },
+ {
+  "palavra": "fica",
+  "inicio": 1.31,
+  "fim": 1.45
+ },
+ {
+  "palavra": "mais",
+  "inicio": 1.45,
+  "fim": 1.65
+ },
+ {
+  "palavra": "difícil",
+  "inicio": 1.65,
+  "fim": 1.99
+ },
+ {
+  "palavra": "girar",
+  "inicio": 1.99,
+  "fim": 2.39
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.39,
+  "fim": 2.53
+ },
+ {
+  "palavra": "eixo.",
+  "inicio": 2.53,
+  "fim": 2.77
+ },
+ {
+  "palavra": "O",
+  "inicio": 3.43,
+  "fim": 3.465
+ },
+ {
+  "palavra": "regulador",
+  "inicio": 3.465,
+  "fim": 3.89
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.89,
+  "fim": 4.05
+ },
+ {
+  "palavra": "rotação",
+  "inicio": 4.05,
+  "fim": 4.51
+ },
+ {
+  "palavra": "abre",
+  "inicio": 4.51,
+  "fim": 4.77
+ },
+ {
+  "palavra": "mais",
+  "inicio": 4.77,
+  "fim": 5.09
+ },
+ {
+  "palavra": "o",
+  "inicio": 5.09,
+  "fim": 5.23
+ },
+ {
+  "palavra": "acelerador",
+  "inicio": 5.23,
+  "fim": 5.77
+ },
+ {
+  "palavra": "pra",
+  "inicio": 5.77,
+  "fim": 5.97
+ },
+ {
+  "palavra": "segurar",
+  "inicio": 5.97,
+  "fim": 6.37
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.37,
+  "fim": 6.49
+ },
+ {
+  "palavra": "giro.",
+  "inicio": 6.49,
+  "fim": 6.81
+ },
+ {
+  "palavra": "Já",
+  "inicio": 7.37,
+  "fim": 7.47
+ },
+ {
+  "palavra": "o",
+  "inicio": 7.47,
+  "fim": 7.55
+ },
+ {
+  "palavra": "regulador",
+  "inicio": 7.55,
+  "fim": 7.99
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.99,
+  "fim": 8.17
+ },
+ {
+  "palavra": "tensão",
+  "inicio": 8.17,
+  "fim": 8.51
+ },
+ {
+  "palavra": "faz",
+  "inicio": 8.51,
+  "fim": 8.73
+ },
+ {
+  "palavra": "outro",
+  "inicio": 8.73,
+  "fim": 9.07
+ },
+ {
+  "palavra": "trabalho.",
+  "inicio": 9.07,
+  "fim": 9.57
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 10.19,
+  "fim": 10.29
+ },
+ {
+  "palavra": "acompanha",
+  "inicio": 10.29,
+  "fim": 10.79
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.79,
+  "fim": 10.87
+ },
+ {
+  "palavra": "tensão",
+  "inicio": 10.87,
+  "fim": 11.19
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.19,
+  "fim": 11.33
+ },
+ {
+  "palavra": "saída",
+  "inicio": 11.33,
+  "fim": 11.71
+ },
+ {
+  "palavra": "e",
+  "inicio": 11.71,
+  "fim": 12.11
+ },
+ {
+  "palavra": "ajusta",
+  "inicio": 12.11,
+  "fim": 12.57
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.57,
+  "fim": 12.65
+ },
+ {
+  "palavra": "corrente",
+  "inicio": 12.65,
+  "fim": 13.03
+ },
+ {
+  "palavra": "do",
+  "inicio": 13.03,
+  "fim": 13.19
+ },
+ {
+  "palavra": "eletroímã",
+  "inicio": 13.19,
+  "fim": 13.83
+ },
+ {
+  "palavra": "pra",
+  "inicio": 13.83,
+  "fim": 13.95
+ },
+ {
+  "palavra": "manter",
+  "inicio": 13.95,
+  "fim": 14.25
+ },
+ {
+  "palavra": "a",
+  "inicio": 14.25,
+  "fim": 14.39
+ },
+ {
+  "palavra": "tensão",
+  "inicio": 14.39,
+  "fim": 14.71
+ },
+ {
+  "palavra": "perto",
+  "inicio": 14.71,
+  "fim": 15.01
+ },
+ {
+  "palavra": "do",
+  "inicio": 15.01,
+  "fim": 15.23
+ },
+ {
+  "palavra": "valor",
+  "inicio": 15.23,
+  "fim": 15.43
+ },
+ {
+  "palavra": "certo.",
+  "inicio": 15.43,
+  "fim": 15.85
+ }
+]

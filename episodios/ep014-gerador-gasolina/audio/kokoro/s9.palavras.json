@@ -1,0 +1,97 @@
+[
+ {
+  "palavra": "Que",
+  "inicio": 0.32,
+  "fim": 0.42
+ },
+ {
+  "palavra": "aparelho",
+  "inicio": 0.42,
+  "fim": 0.86
+ },
+ {
+  "palavra": "você",
+  "inicio": 0.86,
+  "fim": 1.04
+ },
+ {
+  "palavra": "quer",
+  "inicio": 1.04,
+  "fim": 1.22
+ },
+ {
+  "palavra": "ver",
+  "inicio": 1.22,
+  "fim": 1.44
+ },
+ {
+  "palavra": "por",
+  "inicio": 1.44,
+  "fim": 1.58
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 1.58,
+  "fim": 1.88
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.88,
+  "fim": 2.04
+ },
+ {
+  "palavra": "próximo",
+  "inicio": 2.04,
+  "fim": 2.38
+ },
+ {
+  "palavra": "vídeo?",
+  "inicio": 2.38,
+  "fim": 2.8
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 3.48,
+  "fim": 3.76
+ },
+ {
+  "palavra": "aí.",
+  "inicio": 3.76,
+  "fim": 4.04
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 4.76,
+  "fim": 4.86
+ },
+ {
+  "palavra": "olha",
+  "inicio": 4.86,
+  "fim": 5.14
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.14,
+  "fim": 5.3
+ },
+ {
+  "palavra": "novo",
+  "inicio": 5.3,
+  "fim": 5.56
+ },
+ {
+  "palavra": "pra",
+  "inicio": 5.56,
+  "fim": 5.8
+ },
+ {
+  "palavra": "essa",
+  "inicio": 5.8,
+  "fim": 5.96
+ },
+ {
+  "palavra": "lâmpada.",
+  "inicio": 5.96,
+  "fim": 6.24
+ }
+]

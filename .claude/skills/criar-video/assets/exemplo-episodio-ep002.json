@@ -1,0 +1,23 @@
+{
+  "id": "ep002",
+  "slug": "chuveiro",
+  "titulo": "Como o chuveiro sabe que a água chegou?",
+  "titulo_destaque": "sabe",
+  "variante": "Chuveiro elétrico residencial 127 V, multitemperaturas, até 5.500 W",
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "voz": "kokoro:pm_alex",
+  "pausa_entre_segmentos": 0.22,
+  "cauda_final": 1.2,
+  "segmentos": [
+    {"id": "s1", "cena": "gancho", "texto": "Esse chuveiro não tem nenhum sensor. Mesmo assim, ele sabe a hora exata em que a água chegou.", "etiqueta": ""},
+    {"id": "s2", "cena": "camara_enche", "texto": "Abre o registro: a água enche a câmara e empurra uma borrachinha, o diafragma.", "etiqueta": "● DIAFRAGMA"},
+    {"id": "s3", "cena": "contato_fecha", "texto": "O diafragma sobe e fecha o contato elétrico. Só aí a corrente passa pela resistência.", "etiqueta": "● CONTATO FECHADO"},
+    {"id": "s4", "cena": "aquece", "texto": "A resistência é um fio de níquel-cromo. Ela esquenta, e a água que passa leva esse calor embora.", "etiqueta": "● NÍQUEL-CROMO"},
+    {"id": "s5", "cena": "desliga", "texto": "Fechou o registro? A pressão cai, o diafragma desce, e a corrente para. Quem liga o chuveiro é a própria água.", "etiqueta": "✕ SEM ÁGUA, SEM CORRENTE"},
+    {"id": "s6", "cena": "vazao", "texto": "A temperatura depende da vazão: quanto mais água passa, mais fria ela sai. Por isso, fechar um pouco o registro esquenta o banho.", "etiqueta": "● MENOS VAZÃO = MAIS QUENTE"},
+    {"id": "s7", "cena": "queima", "texto": "Mas sem água em volta, a resistência queima. Por isso, deixe a água correr antes de ligar o disjuntor.", "etiqueta": "✕ QUEIMOU!"},
+    {"id": "s8", "cena": "dr", "texto": "A norma exige um DR de trinta miliampères no circuito do chuveiro. Ele desliga tudo se a corrente fugir pra você.", "cta_tela": "Qual aparelho a gente abre no próximo?", "etiqueta": "● DR 30 mA (NBR 5410)"}
+  ]
+}

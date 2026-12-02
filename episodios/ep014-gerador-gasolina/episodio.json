@@ -1,0 +1,420 @@
+{
+  "id": "ep014",
+  "slug": "gerador-gasolina",
+  "titulo": "Como a gasolina vira eletricidade?",
+  "titulo_destaque": "eletricidade",
+  "variante": "Gerador portátil a gasolina de estrutura aberta, convencional, monofásico e com alternador síncrono de dois polos. Referência: Toyama TG3100CXR-Bivolt (201-025).",
+  "carrossel": false,
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "pausa_entre_segmentos": 0.22,
+  "cauda_final": 1.2,
+  "segmentos": [
+    {
+      "id": "s1",
+      "cena": "gancho",
+      "texto": "Como gasolina acende uma lâmpada? A rua inteira ficou no escuro. No quintal, alguém puxa uma corda, o motor ronca e a lâmpada ligada na tomada do gerador acende. Mas onde, lá dentro, aparece a eletricidade?",
+      "etiqueta": "",
+      "duracao": 13.405,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "gasolina",
+        "lâmpada"
+      ],
+      "textos_tela": [
+        {
+          "texto": "GERADOR",
+          "caixa": [
+            86,
+            850,
+            366,
+            914
+          ],
+          "cor": "laranja",
+          "tam": 34,
+          "de": 0.18,
+          "ate": 2.22
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "clique",
+          "palavra": "puxa",
+          "db": -23,
+          "t": 0.08
+        },
+        {
+          "tipo": "motor",
+          "palavra": "ronca",
+          "db": -29,
+          "t": -0.17,
+          "dur": 2.3
+        },
+        {
+          "tipo": "clique",
+          "palavra": "acende",
+          "db": -26,
+          "t": 0.13
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "cena": "motor",
+      "texto": "A corda dá a partida. Daí pra frente, quem mantém o motor girando é a gasolina. O tanque alimenta o carburador, que mistura combustível com ar. A mistura entra no cilindro por uma válvula. Mas o que empurra o pistão?",
+      "etiqueta": "",
+      "duracao": 13.39,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "carburador",
+        "válvula"
+      ],
+      "textos_tela": [
+        {
+          "texto": "MOTOR A GASOLINA",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 4.44,
+          "ate": 6.540000000000001
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "raiox",
+          "palavra": "gasolina",
+          "db": -25,
+          "t": 0
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "cena": "pistao",
+      "texto": "Olha os quatro tempos. O pistão desce e puxa a mistura. Depois sobe e comprime tudo. Perto do topo, a vela solta uma faísca. Os gases se expandem e empurram o pistão pra baixo. A válvula de escape abre e, na subida seguinte, o pistão expulsa os gases pelo escapamento.",
+      "etiqueta": "",
+      "duracao": 18.13,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "pistão",
+        "faísca"
+      ],
+      "textos_tela": [
+        {
+          "texto": "QUATRO TEMPOS",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 0.82,
+          "ate": 2.92
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "faisca",
+          "palavra": "faísca",
+          "db": -27,
+          "t": 0
+        }
+      ],
+      "whoosh": false
+    },
+    {
+      "id": "s4",
+      "cena": "eixo",
+      "texto": "Mas como esse sobe e desce vira giro? Pensa no pedal da bicicleta. Você empurra pra baixo e a manivela gira. Aqui, a biela liga o pistão a um ponto fora do centro do virabrequim. Quando esse eixo gira, ele leva junto o rotor do alternador.",
+      "etiqueta": "",
+      "duracao": 15.59,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "biela",
+        "virabrequim"
+      ],
+      "textos_tela": [
+        {
+          "texto": "VIRABREQUIM",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 10.73,
+          "ate": 12.98
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s5",
+      "cena": "inducao",
+      "texto": "E se o rotor ficasse parado? Mesmo com o eletroímã ligado, o campo fica parado em relação às bobinas. A lâmpada continua apagada. Volta! Agora deixa o rotor girar. A cada passagem dos polos, muda o fluxo magnético nas bobinas fixas do estator. É aí que aparece a tensão.",
+      "etiqueta": "",
+      "duracao": 18.79,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "rotor",
+        "estator"
+      ],
+      "textos_tela": [
+        {
+          "texto": "✕ ROTOR PARADO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 1.2,
+          "ate": 3.9000000000000004
+        },
+        {
+          "texto": "REBOBINANDO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 9.28,
+          "ate": 10.43
+        },
+        {
+          "texto": "✓ ROTOR GIRANDO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 10.86,
+          "ate": 13.26
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "rebobinar",
+          "palavra": "Volta",
+          "db": -22,
+          "t": 0
+        },
+        {
+          "tipo": "sucesso",
+          "palavra": "girar",
+          "db": -27,
+          "t": 0
+        }
+      ],
+      "whoosh": false
+    },
+    {
+      "id": "s6",
+      "cena": "frequencia",
+      "texto": "Olha uma volta em câmera lenta. Nesse alternador, dois polos dão um ciclo de tensão alternada por volta. A três mil e seiscentas rotações por minuto, isso dá sessenta ciclos por segundo. Com a lâmpada ligada, o circuito fecha e passa corrente. E ligar outra lâmpada muda até o trabalho do motor.",
+      "etiqueta": "",
+      "duracao": 18.84,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "ciclo",
+        "sessenta"
+      ],
+      "textos_tela": [
+        {
+          "texto": "CÂMERA LENTA",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 1.23,
+          "ate": 3.0300000000000002
+        },
+        {
+          "texto": "3.600 RPM · 60 Hz",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 6.99,
+          "ate": 11.39
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "slowmo",
+          "palavra": "lenta",
+          "db": -25,
+          "t": 0
+        },
+        {
+          "tipo": "clique",
+          "palavra": "outra",
+          "db": -24,
+          "t": 0.29
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "cena": "tensao",
+      "texto": "Com mais carga, fica mais difícil girar o eixo. O regulador de rotação abre mais o acelerador pra segurar o giro. Já o regulador de tensão faz outro trabalho. Ele acompanha a tensão de saída e ajusta a corrente do eletroímã pra manter a tensão perto do valor certo.",
+      "etiqueta": "",
+      "duracao": 16.27,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "rotação",
+        "tensão"
+      ],
+      "textos_tela": [
+        {
+          "texto": "REGULADOR DE ROTAÇÃO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 4.05,
+          "ate": 6.15
+        },
+        {
+          "texto": "REGULADOR DE TENSÃO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 8.17,
+          "ate": 10.620000000000001
+        }
+      ],
+      "sfx": [
+        {
+          "tipo": "motor",
+          "palavra": "carga",
+          "db": -33,
+          "t": 0,
+          "dur": 1.25
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "cena": "cuidado",
+      "texto": "O gerador fica sempre ao ar livre, longe de portas, janelas e entradas de ar. O escapamento solta monóxido de carbono, um gás tóxico e sem cheiro. Da gasolina até a luz, o caminho é esse. A combustão move o pistão, o eixo gira e o alternador entrega energia à tomada.",
+      "etiqueta": "",
+      "duracao": 18.38,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "monóxido",
+        "tomada"
+      ],
+      "textos_tela": [
+        {
+          "texto": "SÓ AO AR LIVRE",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 1.74,
+          "ate": 4.14
+        },
+        {
+          "texto": "MONÓXIDO DE CARBONO",
+          "caixa": [
+            90,
+            395,
+            756,
+            473
+          ],
+          "cor": "navy",
+          "tam": 41,
+          "de": 6.52,
+          "ate": 9.07
+        }
+      ],
+      "sfx": [],
+      "whoosh": false
+    },
+    {
+      "id": "s9",
+      "cena": "final",
+      "texto": "Que aparelho você quer ver por dentro no próximo vídeo? Comenta aí. Agora olha de novo pra essa lâmpada.",
+      "etiqueta": "",
+      "cta_tela": "Qual aparelho você quer ver por dentro?",
+      "duracao": 6.511,
+      "legenda_y": 1225,
+      "legenda_destaques": [
+        "comenta"
+      ],
+      "textos_tela": [
+        {
+          "texto": "Segue @napraticaofc",
+          "caixa": [
+            124,
+            520,
+            858,
+            598
+          ],
+          "cor": "navy",
+          "tam": 43,
+          "de": 5.211,
+          "ate": 6.511
+        }
+      ],
+      "sfx": [],
+      "cta_y": 325,
+      "cta_tamanho": 49,
+      "cta_de": 3.2
+    }
+  ],
+  "estilo": "bonecos",
+  "voz_planejada": {
+    "servico": "ElevenLabs",
+    "nome": "Mário - Excited, Constant and Cheerful",
+    "tag": "[excited]",
+    "modelo": "Eleven v3"
+  },
+  "voz": "importada:narracao.mp3",
+  "musica": {
+    "faixa": "cur_uplifting",
+    "db": -27
+  },
+  "titulo_segundos": 3.4,
+  "titulo_tamanho": 69
+}
